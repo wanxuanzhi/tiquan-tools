@@ -10,8 +10,8 @@ APK 大小: 2377712 bytes
 构建日志: build.log（sh build.sh 退出码 0）
 静态 QA: 见 reports/qa-static-0.35.2.md（本轮最终静态 QA）
 签名证书 SHA-256: c5b6f8c22d70a8578a631722466c63b64a70c86f55e55bc367bc56bc54ae8301
-仓库地址: https://github.com/placeholder/root-tools（占位地址，唯一代码来源是 AboutActivity.REPO_URL；正式发布前替换并同步 README/SECURITY/RELEASE）
-官方发布渠道: 尚未上线；上述占位 URL 不是已发布的官方仓库
+仓库地址: https://github.com/wanxuanzhi/tiquan-tools
+官方发布渠道: https://github.com/wanxuanzhi/tiquan-tools/releases
 
 0.35.2 本轮交付:
 - 引擎中心顶部新增“实验性能力（极客模式）”总闸（默认关闭）；开启需 GlassSheet 风险确认 + 滑动确认；关闭/一键全部停用并清理还原会调用 SessionSpoofManager.restoreAll 结束私有挂载/隐藏 helper 并恢复临时属性，失败保留状态供重试。

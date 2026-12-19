@@ -2,7 +2,7 @@
 
 ## 官方发布渠道
 
-- 官方 APK 只从本仓库的 Releases 页面发布。当前使用占位仓库地址 `https://github.com/placeholder/root-tools`，唯一代码来源是 `AboutActivity.REPO_URL`；这只是占位，正式发布前必须替换该常量，并同步 README、SECURITY、RELEASE 中的同一 URL。未配置/占位时应用不会假装已经上线。
+- 官方 APK 只从本仓库的 Releases 页面发布：`https://github.com/wanxuanzhi/tiquan-tools`，唯一代码来源是 `AboutActivity.REPO_URL`。
 - 本应用不提供自动热更新，也不会从第三方网盘、群文件或未知镜像下载并执行代码。
 - 来源不明的 APK、模块 zip、脚本、方案 JSON 都不是官方产物。
 

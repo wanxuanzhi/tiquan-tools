@@ -19,10 +19,9 @@ import android.widget.TextView;
  */
 public class AboutActivity extends Activity {
     /**
-     * 官方仓库 URL 的唯一代码来源。当前使用占位地址，正式发布时只替换这一处；
-     * README / SECURITY / RELEASE 使用同一 URL 并标注“占位仓库地址”。
+     * 官方仓库 URL 的唯一代码来源。
      */
-    static final String REPO_URL = "https://github.com/placeholder/root-tools";
+    static final String REPO_URL = "https://github.com/wanxuanzhi/tiquan-tools";
     static final boolean REPO_URL_IS_PLACEHOLDER = REPO_URL.contains("/placeholder/");
 
     private final Handler handler = new Handler(Looper.getMainLooper());
