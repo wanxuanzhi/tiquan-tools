@@ -1,0 +1,2286 @@
+[
+ {
+  "s": "自建 Root 守护：尚未找到可用的 ksud。没有外部管理器/Shizuku 的新开机，需要先下载官方 ksud 才能启动本应用自己的 Root 通道；下载不会安装任何 App，也不会自动执行。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在下载 ksud…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载官方 ksud（GPL-3.0，6.98MB）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自建通道仍是实验性：app UID 连接已在无 Activity 测试 APK 验证；真实 GhostLock root child 的 SELinux 域、ksud 加载后的守护权限和无管理器新开机尚未在真机验证；失败时会回退到已有的 su/Shizuku 路径（若有）。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 管理器 ksud：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已找到",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未找到（若引擎自检也找不到，可能仅到 uid 0，无法加载模块）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "运行临时 Root 引擎（无需 Shizuku）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "处理中…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "按顺序拉起热启动模块",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前开机内白名单：zygisksu →（必要时一次 Zygote 热重启）→ zygisk_vector → KernelSU-Tuner → FreePPS。未知模块与需要冷重启的模块不执行。热重启不会丢失临时 Root，但会关闭本应用并重启系统界面。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已安装 Xposed 应用模块：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "。这类模块由 Vector 在 system_server 重启后加载，不是 KSU 模块，不能排在 Zygisk/Vector 之前。MIUI 主题扩展需先在 Vector 中启用并设置作用域（系统框架、主题壁纸、智能助理、系统桌面），首次启用按其要求重启；后续开关即时生效。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本地规则引擎（离线）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "联网模型诊断",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先完成本机授权，才能使用联网功能。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "接口地址（Base URL）：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "例：http:\n        baseEdit.setText(eBase);\n        online.addView(baseEdit, Ui.mp(this, 2));\n        online.addView(Ui.tv(this, ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有提供模块 ZIP 文件",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "读取模块 ZIP 失败：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "读取 system/etc/hosts 失败：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块快照为空",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "ZIP 结构提示：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "另有 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 条 ZIP 结构问题未展开，请先人工确认来源。",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "system.prop 存在但文本未读取（超限或不可读），未转换任何属性。",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "system/etc/hosts 存在但未能读取，未转换任何 hosts 条目。",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "识别到超过 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 个不重复动作，已截断为 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 个，丢弃 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "未识别到任何白名单动作：不能生成可执行能力包，仅可预览空的 actions 列表，是否导出请由主线决定。",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "生成能力包 JSON 失败：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "module.prop 缺少 id，无法生成能力包标识",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块 id 原值 “",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "” 不符合能力包格式，已清洗为 “",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "module.prop 缺少可用的 name，已使用能力包 id 作为名称",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块 name 含控制字符或超过 80 字符，已清洗/截断",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块 version “",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "” 不符合 1..4 段数字格式，已回退为 1",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块 description 含控制字符或超过 300 字符，已清洗/截断",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：无法解析的行（缺少 key=value），未转换",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：属性名为空，未转换",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：属性未转换（",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "值含不允许的字符、空格或超过 96 字符",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "值不在该 ro.* 属性的白名单内",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "属性不在白名单（只允许 debug.* 与受限 ro.*）",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "生成 prop.set 动作失败",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：不是合法 IPv4（或为 IPv6），已忽略",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：缺少 host，已忽略",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：host 不合法（需为含点的小写域名），已忽略：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "生成 hosts.add 动作失败",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "脚本 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：文本未读取（超限、二进制或不可读），内容未转换，按可疑处理",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "：可疑/未识别行为，未转换：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "不支持反斜杠续行或转义",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "引号未闭合",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "包含 shell 元字符、通配符或变量/命令展开",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "setprop 仅支持“setprop key value”两个参数",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "resetprop 仅支持“resetprop -n key value”",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "pm 仅支持“pm grant package permission”",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "包名不合法",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "权限名不合法（仅允许 android.permission.<大写>）",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "生成 authorize.package 动作失败",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "只识别 setprop / resetprop -n / pm grant 单行",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "属性未转换：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "未转换的文件（不在支持范围，未读取内容、未执行）：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块还包含 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 个不在支持范围内的文件",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "（如 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "，全部未复制、未转换、未执行；转换结果不等于模块完整行为。",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "模块包含 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 个符号链接，未转换、未解引用。",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "重复动作已合并（保留首次出现）：",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "……可疑/未转换项超过 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 条，后续已省略（请直接审查原模块）",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "……忽略项超过 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 条，后续已省略",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "……警告超过 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "hosts 超过 ",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": " 字节上限",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "hosts 含 NUL 字节",
+  "files": [
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用模块转换",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "模块转能力包",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "只读分析本地模块 ZIP，把白名单内的声明式改动转成受限能力包 JSON。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "不执行模块脚本、不联网、不依赖 Root；转换结果需再由能力包校验器校验。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "选择模块 ZIP",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "只分析 module.prop、system.prop、system/etc/hosts 与 *.sh 文本；",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "脚本本身永远不会被复制进新包。ZIP 上限 64MB。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "选择本地模块 ZIP（只读分析）",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "尚未选择模块 ZIP。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "转换结果",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "转换后会在这里显示动作摘要和能力包 JSON（仅预览，不启用）。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "导出为能力包 JSON（不启用）",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "尚无来源 ZIP。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "可疑 / 未转换（红名单）",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "无法识别或不在白名单内的属性、命令和脚本行为都不会进入能力包；",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "请逐条人工审查，不要因为能导出就信任原模块。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "（尚未分析）",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "警告与忽略项",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "边界：转换器只识别 system.prop 的 debug.* / 受限 ro.*、hosts 条目，",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "以及脚本中单行的 setprop、resetprop -n、pm grant。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "其它一切内容（curl/wget/mount/remount/rm/exec/管道/重定向/su/循环等）",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "都不会进入能力包。转换不代表原模块安全，也不等于完整还原原模块行为。",
+  "files": [
+   "ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "找不到待安装的 ZIP",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道（直接 su / 自建守护 / Shizuku shell su 均不可用）",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "ksud 安装超时；可能在执行模块安装脚本。请稍后检查模块列表，不要重复盲目安装。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "未找到可执行的 ksud（需要 KernelSU 管理器、自建守护或 /data/adb 下的 ksud）",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "未收到 ksud 退出码标记，无法确认安装结果（通道退出码 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "）；请先检查模块列表，不要立即重复安装。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "安装失败（ksud 退出码 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "ksud 已执行安装并返回成功；是否真正出现在模块列表/重启后生效仍需核对，",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "通常需要重启或按模块要求重启相关进程。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "\n已记录最近安装的模块 id：",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "（回滚需用户确认，不会自动执行）。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "\n未建立回滚记录：",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "生成记录时发生异常",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "安装异常：",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "安装必须由用户确认后调用；未执行任何操作。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "预期 SHA-256 缺失或格式错误；强制哈希校验未通过，未执行安装。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "无法计算 ZIP 的 SHA-256；未执行安装。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "ZIP 的 SHA-256 与预期不一致（预期 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "，实际 ",
+  "files": [
+   "ModuleInstaller.java",
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "）；文件可能被替换或损坏，未执行安装。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "禁用/启用模块必须由用户确认后调用；未执行任何操作。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "模块 id 非法",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "核心框架模块已保护，不能用本应用禁用/启用",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道；未修改 disable 标记。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "写入 disable 标记超时；请检查模块列表后再决定，不要重复操作。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "找不到 /data/adb/modules/",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "；未修改任何文件。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "未收到 disable 标记回读结果（通道退出码 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "）；无法确认状态。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "写入 disable 标记后回读仍为启用；未确认禁用成功。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "已写入 disable 标记并回读确认模块 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": " 处于禁用状态；只改标记文件，",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "未删除模块数据，可再次切换撤销。重启后生效/是否完全生效需再核对。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "移除 disable 标记后回读仍为禁用；未确认启用成功。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "已移除 disable 标记并回读确认模块 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": " 处于启用状态；未修改其他文件。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "重启后生效/是否完全生效需再核对。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "核心框架模块已保护，不能用本应用卸载",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "ksud 卸载超时；请检查模块列表，不要重复卸载。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "未找到可执行的 ksud；本应用不会绕过 ksud 直接删除模块目录",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "未收到 ksud 退出码标记，无法确认卸载结果（通道退出码 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "）；请先检查模块列表。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "卸载失败（ksud 退出码 ",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "ksud 已执行卸载并返回成功。模块目录/挂载点是否立即全部清理、",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "是否需要重启才完全生效，需要再核对模块列表。",
+  "files": [
+   "ModuleInstaller.java"
+  ]
+ },
+ {
+  "s": "卸载异常：",
+  "files": [
+   "ModuleInstaller.java",
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "模块日志（已脱敏，不能保证覆盖全部敏感信息）\n",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "\n来源：",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "范围：",
+  "files": [
+   "ModuleLogAggregator.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "不支持的日志来源；只允许 logcat 或 dmesg。未执行任何命令。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "缺少模块 id 或名称，拒绝在无过滤条件下扫描日志；未执行任何命令。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "logcat 仅采集末尾 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 行",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "dmesg 受内核环形缓冲与现有 Root 通道输出上限约束",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "采集失败（",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 执行异常：",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "）；无法判断模块是否有日志。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "采集失败（没有可用的 Root 通道，未执行其他命令）；无法判断模块是否有日志。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 超时）；无法判断模块是否有日志。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 退出码 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "；Root 通道输出达到 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 字符上限",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "缺少模块 id 或名称，拒绝在无过滤条件下扫描日志。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "未发现与模块 id/名称匹配的日志行",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "采集受限：",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "采集受限：输入共 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 行，仅扫描末尾 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "采集受限：输出超过 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 行，已截断",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "采集受限：部分行超过 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 字符，已截断",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "过滤词过短（少于 2 字符），结果可能包含较多无关行",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "范围：仅基于本次提供的 ",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": " 文本按模块 id/名称过滤，",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "不代表该模块的全部日志。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "；范围：仅支持本次固定只读采集的 logcat/dmesg 文本。",
+  "files": [
+   "ModuleLogAggregator.java"
+  ]
+ },
+ {
+  "s": "读取模块目录失败：",
+  "files": [
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": "没有读到已安装模块",
+  "files": [
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": "无返回",
+  "files": [
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": " 采集失败（",
+  "files": [
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": " 采集不完整（脚本/输出可能被截断）",
+  "files": [
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": "没有读到模块快照",
+  "files": [
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": "安装前模块清单不可读，无法判定新装 id；不提供猜测式回滚。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "安装后模块清单不可读，无法判定新装 id；不提供猜测式回滚。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "发现唯一新增模块 id：",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "未发现新增模块 id（可能是更新、重装，或安装后模块列表尚未可见）；",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "不提供猜测式回滚。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "发现多个新增模块 id，无法确定本次安装的是哪一个；不提供猜测式回滚。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "生成回滚记录时发生异常：",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "缺少 Context，未执行回滚。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "回滚必须由用户确认后调用；未执行任何操作。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "没有可回滚的最近安装记录（可能最近一次不是新装，或无法唯一判定新装 id）；",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "未执行卸载，也不会猜测模块 id。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "记录中的模块 id 非法，拒绝回滚。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": " 属于核心保护模块，拒绝卸载。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "通过 ksud 卸载失败：",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "\n记录保留，可在检查模块列表后再确认重试。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "无法确认模块目录已删除",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "ksud 已返回成功，但回读未能确认模块已移除：",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "\n记录保留，请检查模块列表；不要直接删除目录。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "已通过 ksud 卸载最近安装的模块 ",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "，回读确认模块目录不存在；",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "记录已清空。是否完全生效（挂载点/进程）通常需要重启后观察，",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "本应用不会自动重启。",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "回读命令异常：",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "回读没有返回结果",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "回读超时",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "回读命令退出码 ",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "模块目录仍存在于 /data/adb/modules 或 modules_update",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "回读输出缺少确认标记",
+  "files": [
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "module.prop 缺少 id（或为空），只能退回目录名判断；管理器可能无法正确识别。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 的 id 不符合 ^[a-zA-Z][a-zA-Z0-9._-]+$ 或长度为 0/超过 64。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块 ID 与目录名不一致；更新/卸载可能落到不同目录。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "缺少 versionCode，无法参与版本比较。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "versionCode 不是正整数。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "versionCode 不是整数。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个生效模块使用同一个 ID；只能保留一个，否则会覆盖/混淆。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个快照指向同一个模块目录；同一目录只能被一个模块 ID 使用，否则禁用/卸载会互相影响。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块声明依赖自己；这个依赖永远无法满足。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块声明依赖 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "，但已启用的模块里找不到它们；需要先安装并启用这些依赖，",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "或检查依赖名是否写错。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "同时存在多个 Zygisk 提供者，注入层会互相冲突。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "同时存在多个 Xposed 框架（例如 LSPosed 与 Vector），二者不能并存。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "KernelSU 一次只能启用一个 metamodule。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "以下模块含 Zygisk / Xposed 注入内容，但模块列表里没有 Zygisk 提供者；KernelSU 本身不内置 Zygisk，",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "可能导致框架完全不生效。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "KernelSU 的 system 覆盖需要 metamodule；未在模块列表里发现 metamodule，system/ 文件不会挂载。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "trigger 不能为空",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "当前未取得应用侧可用的 root；无法读取真实模块/日志。Shizuku shell 不是 root，",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "也不能直接读取 /data/adb/modules。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "late-load 下安全模式检测、启动日志抓取、initrc/preinit 等机制不可用；不能依赖 KSU 自动安全模式回滚。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "expectedSha256=空",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "未提供预期 SHA-256；强制哈希校验未通过，不能安装。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "预期 SHA-256 不是 64 位十六进制；无法做强制哈希校验，不能安装。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 实际 SHA-256 与预期不一致；文件可能被替换或损坏，禁止安装。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块目录不存在或不是目录",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "目录不可读，审计不完整。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "路径含控制字符",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块内路径含控制字符，可能干扰管理器/脚本。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "无法解析真实路径。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "符号链接指向模块外，审计不跟随；这是 ZIP/目录审计必须人工确认的点。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块内含符号链接，未跟随读取。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "不是普通文件，已跳过。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "文件数超过上限 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "，后续文件未审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本文本超过 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 字节，未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本文本总量超过扫描预算，后续脚本未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "读取失败，脚本未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本文本超过上限，未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "二进制内容",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "期望为脚本/文本的文件实际是二进制，无法按文本审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "计算 SHA-256 失败，无法做内容级叠加比较。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 不存在或不是文件",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 超过 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 字节，跳过内容审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 条目过多，后续未审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 条目名称含控制字符。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 条目含绝对路径或 ..，解压时可能写到模块目录之外。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 中同名条目重复，不同解压器取到的内容可能不同。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 解压后总量过大，后续内容未审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本超过 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本总量超过扫描预算，后续未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本超过上限，未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "读取 ZIP 内文件失败。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "非法模块目录名",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 过大，未解析。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块内含符号链接；审计没有跟随它。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本文本超过上限，未解析。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "期望为脚本/文本的文件是二进制。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块目录不存在（可能刚被删除/更新）。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "root shell 缺少 base64，无法读取脚本内容。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "采集到的文件超过上限，后续未审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "有脚本文本超过采集上限，未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本文本总量超过采集预算，后续未扫描。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 超过采集上限。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "采集脚本报告：",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "root shell 输出不是模块采集格式（失败/超时/输出被截断时常见）；",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "不能把此快照当成真实状态。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块采集输出在 DONE 之前结束（root 通道输出上限/超时）；",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "扫描结果不完整。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "待安装模块与已安装模块 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 指向同一个模块目录；继续安装会覆盖/混淆已有模块。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "同一模块 ID 已安装且版本相同；这是重复安装，会覆盖现有模块文件。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "待安装版本比已安装版本旧；降级可能导致配置不兼容，建议先备份并确认。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "将更新已安装的模块 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "；安装会替换旧文件，模块配置是否保留取决于模块本身。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "同一模块 ID 已安装，但 versionCode 不完整，无法判断是升级、降级还是重复安装。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "late-load 下 preinit 不执行；模块可能完全不生效，或其早期初始化期望落空。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "late-load 下 initrc 注入不可用，其中定义的服务/触发器不会生效。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "late-load 用 late-load.sh 替代 post-fs-data.sh；后者不会执行。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.yaml 声明的 androidMinApi 高于当前 SDK（展示元数据，不构成保证）。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.yaml 声明的 androidMaxApi 低于当前 SDK（展示元数据，不构成保证）。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.yaml 声明的架构与设备支持 ABI 无交集。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.yaml 的 id 与 module.prop 不一致；前者只是展示元数据。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块含该设备不支持的原生库目录；模块可能无法加载。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "同一模块内多个相对路径映射到同一挂载目标，后写者可能覆盖前者。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "叠加层冲突超过上限，其余未列出。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个模块提供内容完全相同的叠加文件（冗余，不一定会冲突）。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " # 内容不同",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " # 缺少 SHA-256，无法确认内容是否相同",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个模块要覆盖同一挂载目标；最终生效内容取决于挂载/安装顺序，可能被意外覆盖。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个模块声明替换同一目录（.replace）。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 覆盖 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "一个模块要替换该目录（.replace），另一个模块仍向其中添加文件；实际效果依赖实现。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个模块给同一个系统属性设置不同值；最终值取决于加载顺序。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "多个模块定义同名 init 服务，可能互相覆盖或启动失败。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 内容未提供或不可读",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "无法校验 module.prop；真实模块可能更危险或已损坏。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 缺失",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "没有 module.prop 的目录不会被视为标准模块；来源/行为不可确认。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 异常大，可能干扰管理器。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 带 BOM；部分管理器可能把首个 key 识别错。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "KernelSU 文档要求 LF 行尾。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 含控制字符。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 重复 key：最终值取决于解析实现。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 含不符合 key=value 的行。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "module.prop 缺少/为空字段：",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "updateJson 不是 https URL。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "图标路径为绝对路径或含 ..，可能指向模块外文件。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "system.prop 修改了安全相关系统属性，请确认是否必要。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "检测到 fork bomb 形态的 shell 代码。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "从网络下载内容后直接管道给 shell 执行。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "把网络下载结果代入 shell/eval 执行。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "chmod 设置 setuid/setgid 位（",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "chmod 对 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "受保护/敏感路径",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "普通路径",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 设置全局可写权限（",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "base64 解码结果为二进制载荷，静态无法确认内容。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "base64 解码(或解压)后出现可疑内容：",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 中同名条目重复。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 条目加密，内容无法审计。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 条目是符号链接；解压器若创建链接，可能指向模块外。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "ZIP 条目带 setuid/setgid 权限位。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "最近 15 分钟内观测到 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 次开机计数增加；可能是重复重启/死机，但无法从计数确认原因。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "开机计数回退；可能读取失败、时区/记录错误或系统被重置。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "未提供进程列表，无法确认预期进程是否存活。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "未在进程列表中看到预期进程；请等待启动宽限期后至少复查两次，不要自动重复拉起。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "日志匹配到 ",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 条相关行；只代表关联，不能证明由某个模块导致。",
+  "files": [
+   "ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "：核心框架模块，跳过",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "：当前未安装或无法读取，跳过",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "：版本已变化（备份 ",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "），跳过",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "将修改 ",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": " 个，跳过 ",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": " 个，无需变更 ",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": " 个。",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "\n…更多变更已省略",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "未命名",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "启用",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "停用",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "\n…更多跳过项已省略",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "\n· 跳过 ",
+  "files": [
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "远端 JSON 缺少 version/versionCode",
+  "files": [
+   "ModuleUpdateCheck.java"
+  ]
+ },
+ {
+  "s": "version 字符串不同，但无法可靠判断新旧",
+  "files": [
+   "ModuleUpdateCheck.java"
+  ]
+ },
+ {
+  "s": "无法比较（远端或本地缺少可用的版本字段）",
+  "files": [
+   "ModuleUpdateCheck.java"
+  ]
+ },
+ {
+  "s": "updateJson 无法解析：",
+  "files": [
+   "ModuleUpdateCheck.java"
+  ]
+ },
+ {
+  "s": "频率 ",
+  "files": [
+   "Monitor.java"
+  ]
+ },
+ {
+  "s": "需要 ADB（Shizuku）或 Root",
+  "files": [
+   "Monitor.java",
+   "ThermalReader.java"
+  ]
+ },
+ {
+  "s": "Root 读取",
+  "files": [
+   "Monitor.java"
+  ]
+ },
+ {
+  "s": "该机型或权限不可读",
+  "files": [
+   "Monitor.java"
+  ]
+ },
+ {
+  "s": "不允许的地址：仅允许 HTTPS 或本机回环 HTTP",
+  "files": [
+   "Net.java"
+  ]
+ },
+ {
+  "s": "接口返回了重定向（不自动跟随）",
+  "files": [
+   "Net.java"
+  ]
+ },
+ {
+  "s": "内置模板：DirtyFrag LKM（未验证）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "内置模板：DFReroot system-UID（未验证）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用持久化编排器",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "0.31 持久化编排器 · 仅契约/模拟，未真机验证",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "声明式持久化路线",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "本页只解析、验签、预览与 Dry-Run 演练：不执行 shell、不挂载、不写系统文件、不联网，",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "也不会自动安装或启用任何东西。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "本版边界",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· 本机 KernelSU 为临时 late-load，重启后不会自动获得 Root。\n",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· 没有真实持久化载体/执行器；冷启动路线一律阻断。\n",
+  "files": [
+   "PersistActivity.java"
+  ]
+ }
+]

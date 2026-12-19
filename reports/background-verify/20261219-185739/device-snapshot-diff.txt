@@ -1,0 +1,20 @@
+# device global snapshot diff
+# before (adb rc=0)
+BGV_BASE hosts_sha 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+BGV_BASE hosts_mode 644
+BGV_BASE hosts_ctx u:object_r:system_file:s0
+BGV_BASE hosts_mount_lines 0
+BGV_BASE test_mount_lines 0
+BGV_BASE capability absent
+BGV_BASE package_perms d44cdf44d5892334da18a681000f0e288802023befea9154e1485ca24e4f2d68
+# after (adb rc=0)
+BGV_BASE hosts_sha 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+BGV_BASE hosts_mode 644
+BGV_BASE hosts_ctx u:object_r:system_file:s0
+BGV_BASE hosts_mount_lines 0
+BGV_BASE test_mount_lines 0
+BGV_BASE capability absent
+BGV_BASE package_perms d44cdf44d5892334da18a681000f0e288802023befea9154e1485ca24e4f2d68
+# diff (- before, + after)
+(no differences)
+# verdict: PASS (before == after)

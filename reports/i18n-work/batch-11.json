@@ -1,0 +1,2287 @@
+[
+ {
+  "s": "[ksud] 下载/校验失败：",
+  "files": [
+   "SelfRootSupport.java"
+  ]
+ },
+ {
+  "s": "[selfroot] 准备失败：",
+  "files": [
+   "SelfRootSupport.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用会话面板",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "只管理本应用自己的临时 Root 会话。外部 KernelSU/APatch/Shizuku 对其他 App 的授权",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "由各自管理器维护，本应用不能列出或撤销，也不冒充管理器。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "本应用当前使用的通道与开关",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "限时清理（本应用自己的 Root 会话）",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "到点只做两件事：停止本应用自建 Root 守护、按快照恢复 SELinux。不清模块、不卸载应用、不改分区；",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已加载的 KernelSU/漏洞链需重启才完全退出。系统省电可能延迟；重启后旧定时失效。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "未设置自动清理。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": " 分钟",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已设置 ",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": " 分钟后自动清理",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "无法设置定时（AlarmManager 不可用）",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "取消定时",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已取消自动清理定时",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "立即清理并退出",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "“立即清理并退出”是本应用能做的一键撤销：停自建守护、恢复 SELinux，并取消本应用的限时清理。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "它不是 Root 管理器；不能收回本应用没有管理的外部授权，也不能撤销已加载内核模块，后者需重启。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "若没有可用的 Root/Shizuku 通道，清理会只能部分完成并按下一次状态读数如实反映。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "服务未运行",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "包名：",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "内存：",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "Root/引擎/SELinux/内存：读取失败\n",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "状态通知：",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "开关已开，但系统未允许通知",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "未开启",
+  "files": [
+   "SessionActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "悬浮球：",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已开启（每次发送前仍需确认）",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已启用能力包：",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "本面板外部授权范围：不列出/不撤销其他 App 的 Root/Shizuku 授权。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "将于 ",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": " 自动清理；剩余 ",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "。到点停自建守护并恢复 SELinux。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "定时已到期（",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "），可能在等待系统省电调度；",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "可点“立即清理并退出”。",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "立即清理本应用的会话？",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动立即清理",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "正在清理：停自建守护并恢复 SELinux…",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已执行清理；KernelSU/漏洞链需重启才完全退出，外部授权未变更",
+  "files": [
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "实验性 · v0.35.0 · 仅会话/隔离命名空间",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "会话级伪装与反检测",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "会话：未探测",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "先读边界",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "属性通过 resetprop -n 改内存值，退出/超时自动恢复；挂载/白化只在独立 root helper 的私有 mount namespace，其他应用和本应用进程都看不到。SELinux 只做语法检查，不 apply。包名和全局挂载不隐藏；反检测隐藏需通过 nsenter 在 helper 内复测。所有写入需滑动确认，失败自动回滚。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "能力与 profile",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "能力未探测…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "重新探测（只读）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "只允许 /system/etc/hosts（bind）与 /system/etc、/vendor/etc（overlay，tmpfs upperdir）。全部在独立 root helper 的私有 mount namespace 内，只有该 helper 及 nsenter 子进程可见；结束会话、应用退出或 30 分钟内无心跳即消失。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "hosts 覆盖（bind，私有命名空间）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "/system/etc 可写 overlay",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "/vendor/etc 可写 overlay",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "应用隔离挂载（滑动确认）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "ro.* / 内存属性伪装",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "只允许白名单属性；禁止 persist.*，不传 -p。隐藏预设覆盖 verified boot、bootloader、debuggable、secure、ADB、build.type/tags；补丁日期由你确认。su 路径/包名/挂载不会被本项隐藏。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "应用隐藏临时 Root 预设",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "同时伪装安全补丁日期",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "自定义白名单属性（可选，键必须在下述列表内）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "值",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "应用属性（滑动确认）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "本机 KernelSU 的 sepolicy patch/apply 会立即修改全局策略，无法可靠按会话撤销；v0.30.1 经实测后仍只调用 sepolicy check 做语法解析，不校验类型/权限是否存在，也不执行 apply。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "例如 allow system_server zygote unix_stream_socket connectto（每条一行，分号可省）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "仅检查规则（不改策略）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "只读检查 su 路径、KernelSU/Magisk/模块目录、挂载痕迹、属性、管理器包名和本应用包名。分数仅代表本地暴露面，不等同于第三方检测结果。一键真实隐藏会在会话 helper 的私有 namespace 内白化 su 路径与 /data/adb，并应用临时属性；包名和全局挂载不隐藏，该 namespace 对其他应用及本应用进程不可见。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "运行自检",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "一键真实隐藏（滑动）",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "结束会话并恢复",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "本功能默认离线；所有写操作只走本页与滑动确认。没有精确 profile 时会明确显示“仅实验性”。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取挂载/resetprop/sepolicy 能力…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "能力未探测",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "当前挂载：",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "当前临时属性：",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": " 项",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "会话：",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "活动",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "隐藏 ",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "临时属性 ",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "私有挂载 ",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "暴露分 ",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在本地自检…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "本会话隐藏 helper 私有 namespace",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "自检失败：",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "自定义属性不在白名单或值非法",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "没有选中的属性",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "真实临时隐藏？",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "会在会话 helper 的私有 mount namespace 内用 overlay 白化 su 路径和 /data/adb，并用 resetprop -n 修改内存属性。退出、结束会话、看门狗或心跳超时后恢复；其他应用和本应用进程看不到该 namespace，包名与全局挂载不隐藏。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在应用真实隐藏…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "独立 root helper 私有 mount namespace（仅该 helper/nsenter 可见） + 全局内存属性",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "overlay 白化 su 路径与 /data/adb；resetprop -n 临时属性",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "应用临时属性？",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "仅 resetprop -n 内存属性；不使用 -p，不写 persist.*；退出/超时自动恢复。每步写前保存旧值并回读校验。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在应用临时属性…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "请选择至少一个白名单目标",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "应用隔离挂载？",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "只在应用私有 mount namespace 中挂载，其他应用不可见；当前会话可能已存在属性伪装。结束会话/退出自动卸载。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在建立隔离挂载…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在检查 SEPolicy 语法…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "结束会话并恢复？",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "会恢复所有临时属性、结束私有挂载命名空间并删除会话快照；不会修改持久属性或分区。",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "正在恢复会话…",
+  "files": [
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "本机没有可用的 OverlayFS/mount namespace/busybox 条件",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "未匹配精确 profile；挂载管理仅实验性，本机不执行",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "已有隔离挂载会话，请先结束当前会话",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "未选择任何白名单目标",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "无法创建会话快照目录",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "无法启动私有 mount namespace（unshare 失败）",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "写入 hosts 快照失败",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "hosts bind 挂载失败，已回滚",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "/system/etc overlay 失败，已回滚",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "/vendor/etc overlay 失败，已回滚",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "无法启动自动恢复看门狗，已回滚本次挂载",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "隔离挂载会话已启动：",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "（独立 helper 私有 mount namespace）",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "本机没有可用的 resetprop 或 SELinux 不是 Enforcing",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "未匹配精确 profile；真实隐藏仅实验性，本机不执行",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "已有隐藏会话，请先恢复",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "已有属性伪装，请先恢复属性",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "没有隐藏预设",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "无法启动隐藏 helper（unshare 失败）",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "隐藏挂载/白化校验失败，已回滚",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "属性隐藏失败，已回滚隐藏挂载：",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "无法启动自动恢复看门狗，已回滚真实隐藏",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "真实隐藏已应用：su 路径/root 目录在当前会话 helper 内白化 + 内存属性；仅该 helper namespace 可见",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "没有可用的 resetprop 或 SELinux 不是 Enforcing",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "未匹配精确 profile；属性伪装仅实验性，本机不执行",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "属性伪装已生效，请先恢复属性再修改",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "没有要应用的属性",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "拒绝非白名单/非法属性值：",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "没有可应用的合法属性",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "读取旧属性失败，未修改",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "当前属性已符合目标，无需修改",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "属性写入失败，已回滚",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "属性回读不一致，已回滚：",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "无法启动自动恢复看门狗，已回滚本次属性",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": " 项临时属性；退出/超时自动恢复",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "当前没有活动会话",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "属性恢复校验失败，保留会话供重试：",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "helper 未退出，保留会话供重试/看门狗恢复",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "会话已结束，临时属性/私有挂载已恢复（helper 已退出）",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "没有规则文本",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "规则文本过长",
+  "files": [
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "已到期",
+  "files": [
+   "SessionWindow.java"
+  ]
+ },
+ {
+  "s": " 分 ",
+  "files": [
+   "SessionWindow.java"
+  ]
+ },
+ {
+  "s": "设置",
+  "files": [
+   "SettingsActivity.java",
+   "TabBar.java"
+  ]
+ },
+ {
+  "s": "安全 · 主题 · AI · 合规",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "显示与语言",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "当前主题",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "默认",
+  "files": [
+   "SettingsActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "高对比",
+  "files": [
+   "SettingsActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "普通文字",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "打开主题设置",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "应用内字号 85%–135%，不改系统显示设置。",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "Switch shell language: 简体中文",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "切换外壳语言：English",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "目前四 Tab、引擎中心、锁频台与设置页为双语；旧工具页仍为中文。",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "安全与授权",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "磁贴/悬浮球共用的预设、锁频台与清理面板",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "息屏/游戏/高温/充电时自动切换频率",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "协议与本机授权",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "查看/重新完成两道门禁",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "安全清理中心",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "SELinux、清理并退出、通知与悬浮球",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "只列出本应用拥有的会话",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "只还原本应用记录的状态",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "默认关闭 · 不执行漏洞链",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "AI 与诊断",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "可选联网 · 默认关闭",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "粘贴日志，用内置规则定位",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "只读匹配内核/profile",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "只读展示 · 临时伪装另开",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "开源与合规",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "构建审计与许可证",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "APK/证书哈希、第三方许可证、SECURITY",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "安全策略",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "边界、报告流程与不实现的能力",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "v0.30 起提供默认关闭的实验性会话伪装：仅私有挂载命名空间/内存属性，SELinux 不 apply；不持久化改分区、不静默安装、不自动关闭安全机制。",
+  "files": [
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "\n[输出超过 ",
+  "files": [
+   "ShellService.java"
+  ]
+ },
+ {
+  "s": " 字符，已截断]",
+  "files": [
+   "ShellService.java"
+  ]
+ },
+ {
+  "s": "root 脚本结果帧损坏/截断，无法确认结果",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "命令过长（上限 65536 字符）",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku 不可用或未授权",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku 当前以 root 身份运行，无法保证 ADB(uid 2000)；请使用 Root 模式",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku 身份不是 ADB shell(uid 2000)，无法使用 ADB 模式",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "等待 Shizuku 服务被中断",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku 服务尚未就绪，请稍后重试",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku 服务不可用",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "shell 结果帧损坏/截断，无法确认结果",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku 返回了无法识别的结果（可能仍是旧版服务，请重试）",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "ADB 执行失败: ",
+  "files": [
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "免内核注入的 shell/ADB 通道；可降级使用模块读取、终端和日志，不是完整 Root。",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "未安装 Shizuku",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "Shizuku 服务未运行",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "本应用未授权 Shizuku",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "已授权，uid 2000 shell 通道可用",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "[shizuku] 该引擎不执行内核注入，仅作为降级通道。",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "Shizuku/ADB 是降级通道，不执行内核注入",
+  "files": [
+   "ShizukuEngine.java"
+  ]
+ },
+ {
+  "s": "危险操作：请按住圆点向右滑动到底；松手前可随时取消。",
+  "files": [
+   "SlideConfirmDialog.java"
+  ]
+ },
+ {
+  "s": "向右滑动确认",
+  "files": [
+   "SlideConfirmView.java"
+  ]
+ },
+ {
+  "s": "危险操作：",
+  "files": [
+   "SlideConfirmView.java"
+  ]
+ },
+ {
+  "s": "。需要向右滑动到底，或点取消。",
+  "files": [
+   "SlideConfirmView.java"
+  ]
+ },
+ {
+  "s": "松开确认",
+  "files": [
+   "SlideConfirmView.java"
+  ]
+ },
+ {
+  "s": "继续向右滑动…",
+  "files": [
+   "SlideConfirmView.java"
+  ]
+ },
+ {
+  "s": "采样中…",
+  "files": [
+   "SparkView.java"
+  ]
+ },
+ {
+  "s": "控制台",
+  "files": [
+   "TabBar.java"
+  ]
+ },
+ {
+  "s": "无法打开页面",
+  "files": [
+   "TabBar.java"
+  ]
+ },
+ {
+  "s": "已有临时 Root 通道",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "当前开机已经可用；只做探测与校验，不重复执行漏洞链。",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "Shizuku 未运行",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "未授权 Shizuku",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "shell su 可用，当前开机",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "未检测到 shell su",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "[temp-root] 当前已有临时 Root，不重复执行注入。",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "当前已有临时 Root，无需注入",
+  "files": [
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "联网下载/上传命令（curl、wget、nc、ssh、scp 等）",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "把内容通过管道直接交给 shell/解释器执行",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "安装、卸载或修改应用权限（pm/cmd package）",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "修改系统设置（settings put/delete）",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "删除/覆盖数据、改系统权限或重启（dd/rm -rf/mkfs/reboot/chmod 等）",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "从内存或编码数据执行程序（app_process/dalvikvm/eval/base64）",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "结束系统/界面相关进程（killall/pkill/kill）；可能造成黑屏或系统服务重启",
+  "files": [
+   "TerminalGuard.java"
+  ]
+ },
+ {
+  "s": "文档",
+  "files": [
+   "TextAssetActivity.java"
+  ]
+ },
+ {
+  "s": "文档路径无效",
+  "files": [
+   "TextAssetActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取内置文档：",
+  "files": [
+   "TextAssetActivity.java"
+  ]
+ },
+ {
+  "s": "复制全文",
+  "files": [
+   "TextAssetActivity.java"
+  ]
+ },
+ {
+  "s": "剪贴板不可用",
+  "files": [
+   "TextAssetActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用主题设置",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools · 显示主题",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "纯黑 OLED / 高对比度",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "只影响本应用界面，不修改系统主题、无障碍设置或任何系统文件。默认关闭。",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "切换后本页立即重建；其他已经打开的页面重新进入后生效。",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "纯黑 OLED 背景（不绘制弥散光晕）",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "开启后页面背景使用纯黑；卡片仍是本应用自己的深色玻璃层。可减少 OLED 发光面积，",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "但不保证省电比例。",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "高对比度文字与描边",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "主要文字改为纯白，次要文字/描边更亮。它只改变几个通用颜色，不保证所有硬编码颜色",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "都达到 WCAG 对比度；系统字体放大仍由系统设置控制。",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": "应用内字号在“设置”页单独调节（85%–135%）；完整英文界面仍未覆盖所有旧工具页。系统字体缩放也会影响本应用使用的 sp 文本。",
+  "files": [
+   "ThemeActivity.java"
+  ]
+ },
+ {
+  "s": " · 取最热区",
+  "files": [
+   "ThermalReader.java"
+  ]
+ },
+ {
+  "s": "全部",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电池与充电",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "屏幕显示",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "相机传感器",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "运行与工具",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "应用与安装",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "日志诊断",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "需 Root",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "未启用",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "82 个 profile",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "Camera2 · 只读",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "仅本应用",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只读 · 依赖机型",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只读记录",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "可选 · 默认关闭",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "最多 2000 行",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "未知来源 · 系统确认",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "本地汇总",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "白名单 · 可回滚",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "仅模拟",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "受限转换",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "离线规则",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "私有目录",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "系统 / 用户",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "需 Phoenix 运行",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "APK 安装成功",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "APK 安装未完成：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用工具箱",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "没有选择 APK",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "APK 安装助手",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "仍未允许本应用安装未知应用。请再次点击“APK 安装助手”，在设置页允许后重新选择文件。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "返回",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "说明与风险标签",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "本地读取 · 不上传 · 提权tools 0.35.0",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "搜索设备信息、日志、工具",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "分类：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "长按卡片可复制标题、当前指标与说明。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "本机会话 / 限时清理",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只列出本应用自己的 Root 通道与可选开关；可设 15/30/60 分钟后自动清理（停自建守护、恢复 SELinux），或立即清理并退出。不能列出或撤销 KernelSU/APatch/Shizuku 对其他 App 的授权。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "Phoenix 通道热备与守护",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "可选的常驻前台守护：按 rootd → Shizuku shell su → 直接 su 顺序探测和切换通道；rootd 心跳与死亡原因分类；备用 Root 通道可用时才尝试 daemon-only 重启 rootd。默认关闭，不执行漏洞链。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "记录每次启动是否稳定；连续失败只给“建议安全模式”，不自动修改模块。一键恢复只还原本应用记录的 SELinux、CPU/GPU、能力包属性和 Root 偏好，逐项报告成功/失败/跳过。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "充电 / 过温触发脚本",
+  "files": [
+   "ToolboxActivity.java",
+   "TriggerActivity.java"
+  ]
+ },
+ {
+  "s": "仅在 Phoenix 前台守护运行时检查：充电/断开或温度达到阈值/冷却时，执行本地脚本库中用户确认过的非高风险脚本。不内置 CPU/GPU 写入，不偷偷申请授权；可全部关闭。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "逐项检查 su/管理器路径、模块挂载痕迹、系统属性、SELinux、调试开关和包名；本页只读展示暴露面。v0.30 的会话级临时伪装/隐藏需到独立“会话伪装”功能，滑动确认并自动恢复。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "显示本机 APK/签名证书 SHA-256、第三方依赖与许可证入口、可复现构建说明和安全策略。只读；仓库链接由维护者配置，未配置时不会猜测跳转。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只改本应用界面颜色：纯黑背景（关闭动态光晕）与更亮的高对比度文字/描边；不修改系统主题或无障碍设置。默认关闭，其他已打开页面需重新进入后生效。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "终端（ADB / Root）",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "应用内命令终端：Root 默认优先临时 Root（Shizuku shell su / 自建守护 / su），ADB 模式通过 Shizuku（uid 2000）；支持管道、快捷命令、历史、复制输出和清屏。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "解析本地能力包 JSON/YAML：只允许白名单动作（debug 与受限 ro 属性、调度、hosts 合并挂载、白名单 bind 挂载、pm grant 授权），严格校验、哈希展示、环境检查、滑动二次确认后真实执行并回读。应用前强制快照，失败自动回滚、可逐项撤销；不执行任意脚本。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "模块转能力包（受限）",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只读选择一个模块 ZIP，把它转成受限声明式能力包：识别 system.prop、hosts 与脚本中的白名单 setprop/pm grant；任意脚本只扫描不复制，可疑命令标红。只生成 JSON 预览/导出，不启用、不安装、不执行。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "持久化编排器（仅契约/模拟）",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "声明式持久化路线：本地导入 JSON、哈希/签名校验、条件检查与 Dry-Run 推演。只做条件匹配与步骤模拟，不执行任何注入；当前本机没有冷启动 Root 载体，真实执行与一键撤销入口仅为占位。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "CPU / GPU 调频",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "四档预设 + 每个 CPU 簇的调度器/最小/最大频率 + GPU 上限；需要 Root，写入前自动备份并可一键恢复。检测到其它调频工具时会提示冲突。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "读取 getprop 全量键值，适合排查机型/系统差异。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只读展示 swappiness、vfs_cache_pressure、ZRAM 与块设备调度器/预读；可应用三档内存模板、切换调度器和预读。需要 Root，首次修改前保存旧值，写入后回读确认，可恢复快照；只影响本次开机。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电池信息",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电量、电压、温度、健康状态、充电与技术；循环次数/满充容量可用时显示并标注来源。点击打开底部抽屉，实时刷新并可复制全部。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "枚举 thermal_zone 类型与温度；无 Root/Shizuku 时仅尝试本应用可读节点，不保证全部机型。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "屏幕信息",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "分辨率、密度、刷新率、支持的显示模式与可用的 HDR 能力。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "相机能力",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "相机 ID、前后朝向、像素阵列、传感器尺寸、焦距、闪光灯等标准 Camera2 字段；部分字段受系统相机权限与机型限制。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "内存与存储",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "内存总量/可用量、/proc/meminfo 摘要；内部存储总量/可用量。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "【内存】",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "【存储】",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "启动 / 关机信息",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "当前开机时间、运行时长、可用的 boot reason 系统属性和构建信息；不同厂商提供的字段不同。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "启动历史与风暴提示",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只读查看本机成功启动记录；最近 20 分钟达到 3 次时给出启动风暴提醒（非诊断）。不能发现卡在开机早期的故障，不会自动禁用模块或重启。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "最近成功启动记录（最多 10 条）：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "提示：如果怀疑最近安装的模块导致异常，请到模块页查看手工快照与兼容性，按需恢复；本工具不会自动停用模块或重启。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "应用管理",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "列出全部/系统/用户应用，按名称搜索，查看详情或启动；不申请包管理权限，不提取 APK。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "选择 .apk 或微信 .apk.1；应用仅复制并通过系统 PackageInstaller 提交，最终由系统界面确认，不静默安装。首次需要允许“安装未知应用”。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "抓取系统日志",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "通过已授权的 Shizuku 或 Root 执行系统 logcat，最多 2000 行/512KB；保存前自动脱敏设备标识，没有权限或日志为空会明确报错。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "已抓取的日志",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "查看、复制或删除本工具抓取的日志文件；常见设备标识已自动脱敏，仍建议分享前复核。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "诊断摘要（支持包）",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "汇总设备、Shizuku、Root、模块、引擎账本、启动历史和工具箱状态；不联网、不含 API Key/token，可复制给他人排查。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "本地诊断（规则矩阵）",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "粘贴 dmesg/logcat/SELinux/引擎日志，用 APK 内置的规则矩阵离线定位 offset、符号、SELinux、权限、驱动或补丁问题；并按本机成功记忆排序候选 profile。全程不联网，不调用 API。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "展示本机 profile 精确匹配、内置 82 个 profile 的内核族/Android 代际/补丁范围，以及本地设备与 SoC/代号线索；只读、不联网，不把相近 profile 当成支持。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "使用你自己填写的 OpenAI 兼容接口复核复杂日志、审计能力包摘要、给出候选 profile 核对建议；每次发送前显示将发送内容并需手动确认，支持 token/费用预估与调用日志；失败/断网/未开启时保留本地结果。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "这里的设备/应用信息读取均在本地展示，不上传；抓取的日志只保存在应用私有目录；APK 安装由你选择文件并交给系统确认。日志会自动隐藏 serial/IMEI/MAC/IP 等，仍建议分享前人工复核。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n风险标签：只读 / 临时提权 / 系统修改 / 实验性 / 可选联网。标签只是快速提示，具体写入、Root 需求与回滚能力以描述和每个确认框为准。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n未加入：阻止系统更新、广告开关、SQLite 查看、灵动岛/超级岛胶囊（实验/待办，未实现）、CIT/拨号、5QI/QCI、亮屏时间等。它们依赖厂商私有接口、特殊权限或具有破坏性；不适合为保证通用而默认放进本工具箱。可选悬浮球在首页安全清理卡片中开启。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "没有匹配的工具，试试“电池”“日志”或“屏幕”。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "该分类暂时没有工具。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "\n当前：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "已复制：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "守护中",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "即将清理",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "剩 ",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": " 分",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "OLED+高对比",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "时",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "暂无",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": " 份",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "存储 ",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "启动 0 次",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "启动 ",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "充电状态不可用",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电池端功率 = |电压×电流| 粗算，非 SoC 功耗",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电压",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电池温度",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "健康度",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "循环次数",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "瞬时电流",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "充电计数器",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电池技术",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "外接电源",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "查看原始数据  ▾",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "复制全部",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "收起原始数据  ▴",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "展开原始数据",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电量",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电量不可用",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "已复制电池信息",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "‹ 返回工具箱",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "系统应用/用户应用清单来自本机 PackageManager；点击打开系统应用详情。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "搜索应用名或包名",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只显示系统/预装应用",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取应用列表…",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开应用详情：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开应用详情",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "已复制包名：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "共 ",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": " 个应用",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": " 个读取失败）",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "显示 ",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": " / 共 ",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开文件选择器：",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "正在准备安装，请稍候",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取并准备安装所选 APK…",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "需要在系统设置中允许本应用安装未知应用，但找不到对应设置页。",
+  "files": [
+   "ToolboxActivity.java"
+  ]
+ }
+]

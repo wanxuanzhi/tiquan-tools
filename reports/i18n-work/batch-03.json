@@ -1,0 +1,2350 @@
+[
+ {
+  "s": "缺少必填字段：format",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "format 必须是整数",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "format 必须为 ",
+  "files": [
+   "CapabilityPack.java",
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "缺少必填字段：id",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "id 必须是字符串",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "id 格式不合法：需以小写字母开头，3..64 位，",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "仅含小写字母、数字、点、下划线、连字符",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "缺少必填字段：name",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "name 必须是字符串",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "name 长度必须为 1..80 个字符",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "name 不得包含控制字符、换行或制表符",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "缺少必填字段：version",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "version 必须是字符串",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "version 格式不合法：需形如 1、1.0 或 1.0.0，最多四段数字",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "description 必须是字符串",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "description 最长 300 个字符",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "description 不得包含控制字符、换行或制表符",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "minSdk 必须是整数",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "minSdk 必须在 1..1000 之间",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "maxSdk 必须是整数",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "maxSdk 必须在 1..1000 之间",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "minSdk 不能大于 maxSdk",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "需要 Android SDK ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "，当前 ",
+  "files": [
+   "CapabilityPack.java",
+   "ModuleStateSnapshot.java"
+  ]
+ },
+ {
+  "s": "缺少必填字段：actions",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "actions 必须是数组",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "actions 至少需要 1 个动作",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "actions 最多允许 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": " 个动作，当前 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "无法计算能力包内容的 SHA-256",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "JSON 末尾有多余内容",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "YAML 校验失败",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "YAML 解析失败：输入格式不受支持或已损坏",
+  "files": [
+   "CapabilityPack.java",
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "必须是对象",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "缺少字段 type",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "type 必须是字符串",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "不支持的动作类型：",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "未知字段：",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "属性 value 含不允许的字符、",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "换行/空格，或长度超过 96",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "只读属性 value 不在该属性的白名单取值内",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "属性 key 不在白名单内：",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "只允许 debug. 前缀或只读属性白名单（ro.boot.* / ro.debuggable 等 9 项）",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "调度节点路径不在白名单内",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "scaling_governor 的 value 格式不合法",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "pwrlevel 的 value 必须是 1..2 位十进制数字",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "频率节点的 value 必须是 1..12 位十进制数字",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "hosts ip 必须是合法 IPv4 地址，且不允许前导零",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "hosts host 必须是 1..253 字符的小写域名，",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "至少含一个点，每个 label 为 1..63 且首尾不能是连字符",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "mount source 必须是 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "/data/adb/capability/<当前 id>/ 下的受限路径，",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "且不能包含 ..",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "mount target 只允许 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "authorize package 必须是合法包名，",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "且长度不超过 127",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "authorize permission 必须匹配 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "android.permission.<大写> 白名单格式",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "缺少字段 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": " 必须是字符串",
+  "files": [
+   "CapabilityPack.java",
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "存在重复动作：",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": " 的目标 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "能力包诊断报告（脱敏）",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "能力包执行/回滚报告",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "操作：",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "能力包：",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "时间：",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "结论：",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "存在警告或失败，不能声称完全还原",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "完成",
+  "files": [
+   "CapabilityReport.java",
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "统计：OK ",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "基线: ",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "执行前: ",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "回滚后: ",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "执行后: ",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "      说明: ",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "警告：\n",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "说明：本报告已脱敏，不包含 hosts 原始字节、属性/调度原值或令牌；仅保留哈希、模式、上下文、状态与错误摘要。\n",
+  "files": [
+   "CapabilityReport.java"
+  ]
+ },
+ {
+  "s": "尚无能力包执行/回滚报告。\n",
+  "files": [
+   "CapabilityReportStore.java"
+  ]
+ },
+ {
+  "s": "能力包报告读取失败：",
+  "files": [
+   "CapabilityReportStore.java"
+  ]
+ },
+ {
+  "s": "无法创建能力包报告目录",
+  "files": [
+   "CapabilityReportStore.java"
+  ]
+ },
+ {
+  "s": "能力包最近执行/回滚报告（最新在前，最多 ",
+  "files": [
+   "CapabilityReportStore.java"
+  ]
+ },
+ {
+  "s": " 条；均为脱敏文本）\n\n",
+  "files": [
+   "CapabilityReportStore.java"
+  ]
+ },
+ {
+  "s": "YAML 内容为空",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "无法按 UTF-8 读取 YAML 内容",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "第",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：不允许使用制表符（缩进只能用空格）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：包含非法控制字符",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：不支持在文档标记 --- 后写内容",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：不支持多文档 YAML（只允许一个文档）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：文档结束标记 ... 位置不正确",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：不支持 YAML 指令（%...）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：文档结束标记 ... 之后不能再有内容（不支持多文档）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "YAML 内容为空，缺少顶层映射",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：顶层缩进必须从第 0 列开始",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "顶层必须是映射（key: value）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "行：",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "缩进不一致或存在多余内容",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "嵌套层级过深（最多 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 层）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "内容意外结束",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "缩进不一致：第 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 列缩进与预期 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 列不符",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "缩进不一致：多余缩进（映射应为 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 列，实际 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 列）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "缩进不一致：映射位置出现了序列项 “-”",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "键的引号未闭合",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "缺少 “:” 分隔符，无法解析为映射项",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "重复的键 “",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "”（首次出现在第 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 行）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "缩进不一致：序列项前出现多余缩进（序列为 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "键的引号后有多余内容",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "键不能为空",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "值为空",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "不支持锚点/别名（& 或 *）；如确需该字符请使用引号字符串",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "不支持标签或自定义类型（!）；如确需该字符请使用引号字符串",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "不支持块标量（| 或 >）；请使用单行字符串",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "包含不支持的保留字符（@ 或 `）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "不支持 YAML 指令或 % 开头的未加引号值",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "不支持显式键/复杂键（?）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "值以不支持的保留字符开头",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "不支持的序列/标量写法",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "流式写法缺少值",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "流式嵌套层级过深（最多 ",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "流式映射未闭合（缺少 }）",
+  "files": [
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "免 Root，ADB 授权后可做 shell 级操作；需自行安装并激活。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "经典 Root 管理器；通常需要解锁 Bootloader / 修补 boot。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "锁定 Bootloader 的临时 Root 项目/机型清单（GhostLock、DirtyFrag 等）。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "OPPO/ColorOS 锁定 Bootloader 临时 Root（RootNow），已验证 Find X8s。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "已有临时 Root 时，通过 Shizuku 一键 late-load KernelSU（仅当前开机有效）。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "CVE-2026-98260 示例（小米 17 Pro Max）",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "按内核串/构建号白名单的一键临时 Root 示例。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "MediaTek 平台底层工具；多在电脑/研究环境使用，刷机有风险。",
+  "files": [
+   "Catalog.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用通道探测",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "通道为空",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "不支持的通道",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "rootd 未配置",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "rootd id 超时",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "rootd 连接失败: ",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku 未安装",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku binder 不可用",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku 未授权",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku shell su 不可用或服务未就绪",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku su id 超时",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "rootd 已可用，跳过直接 su 探测",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku shell su 已可用，跳过直接 su 探测",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "直接 su 不可用",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "直接 su uid=0",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "直接 su id 超时",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "启动失败",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "没有可用的 su",
+  "files": [
+   "ChannelRuntime.java",
+   "ModuleInstaller.java",
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "su 未授权或返回 code=",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku shell 不可用",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "不可用或未授权",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "身份不是",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "尚未就绪",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "应用上下文不可用",
+  "files": [
+   "ChannelRuntime.java",
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "无法保证",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "无法使用",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "等待 Shizuku",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "Shizuku shell id 超时",
+  "files": [
+   "ChannelRuntime.java"
+  ]
+ },
+ {
+  "s": "自建 rootd",
+  "files": [
+   "ChannelSupervisor.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "直接 su",
+  "files": [
+   "ChannelSupervisor.java"
+  ]
+ },
+ {
+  "s": "无可用通道",
+  "files": [
+   "ChannelSupervisor.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用兼容矩阵",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "离线兼容矩阵",
+  "files": [
+   "CompatActivity.java",
+   "SettingsActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "数据来自 APK 内的 profile 索引与本地方案文档快照；只做分类和线索展示，不联网。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "只有完整 uname release 精确匹配的内置 profile 才能执行。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "本机分类",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "内置内核族（82 个 profile）",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "设备线索（完整 release）",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "短版本 / SoC 线索（非精确）",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "查看全部设备线索",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "复制矩阵 JSON（只含本地线索）",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "边界",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "正在加载…",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "本机 profile 匹配：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取",
+  "files": [
+   "CompatActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n矩阵加载失败：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n请重新安装官方 APK；此页不会联网补数据。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "无数据",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "矩阵文件缺失或解析失败；没有执行任何操作。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n内置 profile：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个；有完整 release 设备线索：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个；尚无设备线索：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个\n",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "矩阵 SHA-256：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "短版本线索不是 profile 支持证明；设备名/证据来自本地方案文档，未经本应用逐机验证。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "不同机型即使 release 相同，也不保证同一链可用；永远以精确 release + 本机验证为准。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "品牌/型号：",
+  "files": [
+   "CompatActivity.java",
+   "DeviceInfo.java",
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "代号/产品：",
+  "files": [
+   "CompatActivity.java",
+   "DeviceInfo.java",
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " · 安全补丁 ",
+  "files": [
+   "CompatActivity.java",
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "内核：",
+  "files": [
+   "CompatActivity.java",
+   "DeviceInfo.java",
+   "DeviceTools.java",
+   "DiagnosticActivity.java",
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "内置 profile：精确匹配\n",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "GhostLock 条件：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "满足",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "内置 profile：无精确匹配\n",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "当前内核不在内置 profile 中",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个 profile",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " · 设备线索 ",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n分类依据：内置 uname release 的主/次版本、android 代际、补丁号范围。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "族只是索引；同族不同补丁不保证 KMI/offset 兼容。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "本地方案文档中没有与内置 profile 精确 release 对应的设备线索。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "…还有 ",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个，点“查看全部设备线索”。\n",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n共 ",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个设备线索；证据文字来自本地方案快照，不是本应用实测。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "没有短版本/SoC 线索。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " 个。\n",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n这些只有 kernel 短版本（如 6.1.138），没有匹配到某个内置 release；只能用来找 SoC/代号的线索，绝不能当作可执行 profile。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": " · 证据：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "  内置 release（",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "；等",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "  短内核：",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "来源标注 User Reported",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "来源标注 Tested（非本应用验证）",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "来源标注 Experimental",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "来源文档列出",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "完整 release 线索（",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n短版本 / SoC 线索（",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "\n…内容过长，已截断；请复制 JSON 获取全部。",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "设备线索",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "兼容矩阵 JSON",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "已复制矩阵 JSON（只含本地兼容线索）",
+  "files": [
+   "CompatActivity.java"
+  ]
+ },
+ {
+  "s": "复制失败",
+  "files": [
+   "CompatActivity.java",
+   "DataSheet.java",
+   "MainActivity.java",
+   "TextAssetActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "CPU GPU 锁频台",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "CPU / GPU 锁频台",
+  "files": [
+   "CpuGpuBench.java",
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "实时",
+  "files": [
+   "CpuGpuBench.java",
+   "GpuClockPolicy.java"
+  ]
+ },
+ {
+  "s": "CPU 当前最高",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "读取中",
+  "files": [
+   "CpuGpuBench.java",
+   "GpuClockPolicy.java",
+   "MainActivity.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "最高温度",
+  "files": [
+   "CpuGpuBench.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "电池 / 功率",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "采样线程读取中…",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权，才能显示完整采样",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "打开锁频台 · 写前备份",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "先授权本机",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "各簇：",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用调频",
+  "files": [
+   "CpuGpuBench.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "请先完成协议与本机授权",
+  "files": [
+   "CpuGpuBench.java",
+   "FeatureUi.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "正在读取 CPU / GPU 频率节点…",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "读取频率失败：",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "已读取真实节点；写入前自动保存备份，只影响本次开机。",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root；可只读查看当前频率，不能写入。",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "未发现可读调频节点",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "请先在 KernelSU/APatch/Magisk 或 Shizuku shell 授权 Root；",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "本页不会尝试绕过。",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "性能预设（滑动确认后写入）",
+  "files": [
+   "CpuGpuBench.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "恢复调频备份",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "暂无调频备份",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "恢复调频备份？",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "将把本应用保存的 CPU/GPU 调度器、最小/最大频率写回当前设备；",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "写后回读，失败会报告但不伪装成功。",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "向右滑动恢复",
+  "files": [
+   "CpuGpuBench.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "应用「",
+  "files": [
+   "CpuGpuBench.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "」预设？",
+  "files": [
+   "CpuGpuBench.java",
+   "ToolboxActivity.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "将写入 CPU 簇与 GPU 的实际频率档位（不发明设备不支持的频率）；",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "写入前自动备份，写后立即回读。只影响本次开机，可一键恢复。",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "向右滑动应用",
+  "files": [
+   "CpuGpuBench.java",
+   "SessionSpoofActivity.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "正在写入并回读…",
+  "files": [
+   "CpuGpuBench.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "正在恢复并回读…",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "已完成",
+  "files": [
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "（原始日志片段，不构成 OOM 结论）\n",
+  "files": [
+   "DaemonSupervisor.java"
+  ]
+ },
+ {
+  "s": "安全操作确认",
+  "files": [
+   "DangerActionActivity.java"
+  ]
+ },
+ {
+  "s": "需要你确认",
+  "files": [
+   "DangerActionActivity.java"
+  ]
+ },
+ {
+  "s": "从通知栏/悬浮球触发的危险动作不会静默执行。请在底部抽屉中滑动确认。",
+  "files": [
+   "DangerActionActivity.java"
+  ]
+ },
+ {
+  "s": "清理并退出？",
+  "files": [
+   "DangerActionActivity.java"
+  ]
+ },
+ {
+  "s": "将停止本应用自建 Root 守护、按已保存快照恢复 SELinux，并取消本应用的限时清理。\n\n",
+  "files": [
+   "DangerActionActivity.java",
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "不会卸载模块，不会撤销 KernelSU/APatch/Shizuku 对其他 App 的授权；",
+  "files": [
+   "DangerActionActivity.java",
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已加载的 KernelSU/漏洞链需要重启后才完全退出。",
+  "files": [
+   "DangerActionActivity.java",
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动清理并退出",
+  "files": [
+   "DangerActionActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已尝试清理 SELinux/自建守护；KernelSU/漏洞链需重启后完全退出",
+  "files": [
+   "DangerActionActivity.java"
+  ]
+ },
+ {
+  "s": "未知动作",
+  "files": [
+   "DangerActionActivity.java"
+  ]
+ },
+ {
+  "s": "查看原始数据",
+  "files": [
+   "DataSheet.java",
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "收起原始数据",
+  "files": [
+   "DataSheet.java",
+   "FeatureUi.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "数据",
+  "files": [
+   "DataSheet.java"
+  ]
+ },
+ {
+  "s": "复制原文",
+  "files": [
+   "DataSheet.java"
+  ]
+ },
+ {
+  "s": "已复制",
+  "files": [
+   "DataSheet.java",
+   "TextAssetActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "错误",
+  "files": [
+   "DataSheet.java"
+  ]
+ },
+ {
+  "s": "\n…（内容过长，仅显示前 ",
+  "files": [
+   "DataSheet.java"
+  ]
+ },
+ {
+  "s": " 字）",
+  "files": [
+   "DataSheet.java"
+  ]
+ },
+ {
+  "s": "强制 (Enforcing)",
+  "files": [
+   "DeviceInfo.java",
+   "EngineGuard.java",
+   "MainActivity.java",
+   "RecoveryCoordinator.java",
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "宽容 (Permissive)",
+  "files": [
+   "DeviceInfo.java",
+   "EngineGuard.java",
+   "MainActivity.java",
+   "RecoveryCoordinator.java",
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "锁定",
+  "files": [
+   "DeviceInfo.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已解锁",
+  "files": [
+   "DeviceInfo.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未知(",
+  "files": [
+   "DeviceInfo.java"
+  ]
+ },
+ {
+  "s": "安全补丁：",
+  "files": [
+   "DeviceInfo.java"
+  ]
+ },
+ {
+  "s": "页大小：",
+  "files": [
+   "DeviceInfo.java"
+  ]
+ },
+ {
+  "s": " B　构建显示：",
+  "files": [
+   "DeviceInfo.java"
+  ]
+ },
+ {
+  "s": "系统指纹：",
+  "files": [
+   "DeviceInfo.java"
+  ]
+ },
+ {
+  "s": "不可读",
+  "files": [
+   "DeviceMetrics.java",
+   "IsolationAudit.java",
+   "KernelPulse.java",
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "直接读取",
+  "files": [
+   "DeviceMetrics.java",
+   "GpuClockSampler.java",
+   "Monitor.java"
+  ]
+ },
+ {
+  "s": "守护运行中",
+  "files": [
+   "DeviceMetrics.java"
+  ]
+ },
+ {
+  "s": "守护：",
+  "files": [
+   "DeviceMetrics.java"
+  ]
+ },
+ {
+  "s": "守护未开启",
+  "files": [
+   "DeviceMetrics.java"
+  ]
+ },
+ {
+  "s": "系统属性：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "系统属性（来源：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "，共 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": " 项，按 key 排序）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "说明：getprop 调用未完全成功，已回退到不依赖私有 API 的读取方式（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "系统属性",
+  "files": [
+   "DeviceTools.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "电池：不可用（Context 为空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "BatteryManager 为空",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "ACTION_BATTERY_CHANGED 粘性广播 + BatteryManager",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "ACTION_BATTERY_CHANGED 粘性广播（BatteryManager：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池（来源：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "%（广播未提供 level/scale，使用 BatteryManager capacity 属性）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电量：不可用（广播未提供有效的 level/scale）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "%（BatteryManager capacity 属性；",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电量：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "容量读数（BatteryManager capacity 属性）：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "容量读数（BatteryManager capacity 属性）：不可用（返回异常值 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "容量读数（BatteryManager capacity 属性）：不可用（设备未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "充电状态：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "充电状态：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池健康：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池健康：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池健康：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（广播原始值 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电压：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电压：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "，单位 0.1°C）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池技术：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池技术：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "外接电源：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "外接电源：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池在位：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池在位：不可用（广播未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池在位：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（BatteryManager charge counter 属性，原始 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "充电计数器：不可用（BatteryManager 返回异常值 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "充电计数器：不可用（BatteryManager 未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（BatteryManager current now 属性，原始 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": " µA；正值=充电，负值=放电）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "瞬时电流：不可用（BatteryManager 未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "结论：未读取到可用的电池数据（请查看以上各字段原因）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池",
+  "files": [
+   "DeviceTools.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "显示：不可用（Context 为空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "DisplayManager 为空",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "DisplayManager 获取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "默认显示为空",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "默认显示获取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "getRealMetrics 失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "getMetrics 失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "应用 DisplayMetrics 获取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "显示信息",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "物理/全屏分辨率：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "应用可用区域：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "密度：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "分辨率/密度：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未取得显示信息",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "刷新率/显示模式/HDR：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未取得默认显示",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "当前刷新率：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "当前刷新率：不可用（返回 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "当前刷新率：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "当前显示模式：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "当前显示模式：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "支持的显示模式：不可用（Display.getSupportedModes 返回空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "支持的显示模式（Display.getSupportedModes，共 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": " 个）：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "…其余 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": " 个模式省略",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（当前）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "支持的显示模式：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "显示",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机：不可用（Context 为空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "CameraManager 为空",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "CameraManager 获取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机：不可用（权限不足：SecurityException，",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "无详细信息",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "；需要 CAMERA 权限）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机：不可用（CameraAccessException：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ }
+]

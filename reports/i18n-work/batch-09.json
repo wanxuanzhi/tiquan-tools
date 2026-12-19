@@ -1,0 +1,2292 @@
+[
+ {
+  "s": "· 所有路线都只是模板/契约，未真机验证；本版不接受 VERIFIED。\n",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· “执行持久化”和“一键撤销持久化”只是置灰占位。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "载入路线",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "选择本地 .json（原始 UTF-8 最大 64KB）或内置模板。只接受 format=1 的严格 schema；",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "未知字段、超限、未知适配器、非法条件参数一律拒绝。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "导入本地 JSON 文件（≤64KB）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "尚未导入有效路线。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "结构、哈希与签名",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "还没有选择路线。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "导出模板（不安装）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "导出只把当前已校验的原始 JSON 写到 ",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "getExternalFilesDir(null)/persist-templates/<id>.json；不会安装、启用或执行。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "Dry-Run 演练与步骤级推演报告（只读事实，不执行）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "后台只读采集 boot_id、内核版本、KMI、SoC、Bootloader 状态、缓存的通道探测结果、",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "Boot Guard 与 /data/adb/modules；不会重新探测通道或执行 Root 命令。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "USER_CONFIRM 只标 WAIT，不算通过。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "Dry-Run 演练",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "尚未演练。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "演练后可导出步骤级推演报告（前置条件、步骤、快照、预计恢复点、风险等级与脱敏设备事实），",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "供社区验证。报告只写到 getExternalFilesDir(\"persist-reports\")/",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "<id>-<timestamp>.md 与 .json；不会自动发送、不联网，",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "也不包含 boot_id 原值、通道探测 detail 或已安装模块列表。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "导出推演报告（社区验证用）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "尚未生成推演报告：先运行 Dry-Run 演练。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "持久化执行（占位）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "占位：当前无真实载体/执行器，未启用。\n",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "本机 KernelSU 为临时 late-load，重启后不会自动获得 Root；冷启动路线一律阻断。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "只有在本机存在真实持久化载体，且导入通过验签的实测路线后，才会开放",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "“执行持久化”与“一键撤销持久化”；当前两者都不满足，因此继续置灰。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "没有真实载体前，任何执行/撤销入口都可能造成 bootloop 或变砖。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "执行持久化（占位：未启用）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "一键撤销持久化（占位：未启用）",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "本地校验、哈希与签名只证明文件与模板一致，不证明路线能在本机工作，也不构成安全承诺。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "不要导入来源不明的路线；本页不联网拉取路线，也不执行路线里的任何脚本。",
+  "files": [
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "仅模板/契约，未真机验证",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "本版没有真实持久化执行器：Dry-Run 只读取声明与外部 Facts，不执行任何 shell、挂载或写文件。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "COLD_BOOT 冷启动路线在本机无法成立：本机 KernelSU 为临时 late-load，",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "重启后不会自动获得 Root；当前没有可验证的冷启动载体。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "存在阻断项，不能执行。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "条件尚未齐备（WAIT 不算通过），不能视为可执行。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "声明的条件全部通过，但仍仅模拟，没有执行器。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " 通过 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " · 失败 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " · 等待 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " · 模拟 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "：本版没有 VERIFIED 路线，也没有真机验证载体/公钥。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "USER_CONFIRM 只标记 WAIT，不算通过；Dry-Run 不代替用户确认。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "路线",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "路线为空或校验失败。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "重新导入并通过结构/签名校验后再演练。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "证据",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "证据等级 BLOCKED",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "路线自身标记为 BLOCKED：已知缺失载体或实现，不能视为可执行路线。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "先实现并验证载体，修正路线声明后再演练。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "证据等级 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "；证据等级 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " 只表示有文档或模板来源，不代表本机可执行。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "取得可复核来源与真机证据后再升级；本版不接受 VERIFIED。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "仅模拟：本版没有真实持久化执行器，不会执行 shell、挂载或写文件。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " 备注：",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "步骤",
+  "files": [
+   "PersistDryRun.java",
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "步骤 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "无需操作；等待后续版本的白名单执行器与证据回读。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "作用域/载体",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "作用域",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "不要在锁定 BL 的设备上刷写 boot 或写入持久化；先取得真实、可回滚的冷启动载体。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " 声明要跨重启，但 carrier=NONE，没有持久化载体。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "把 carrier 改成实际存在的载体，或把 scope 降为 CURRENT_BOOT。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "scope=CURRENT_BOOT 只对本次开机有效，但 requiresReboot=true 自相矛盾。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "修正 scope 或 requiresReboot。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": " 表示跨重启，但 requiresReboot=false 自相矛盾。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "：声明自洽，但载体是否真实存在尚未验证。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "继续检查内核要求与前置条件。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "内核版本",
+  "files": [
+   "PersistDryRun.java",
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "补丁状态",
+  "files": [
+   "PersistDryRun.java",
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "Bootloader 状态",
+  "files": [
+   "PersistDryRun.java",
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "内核",
+  "files": [
+   "PersistDryRun.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "要求 ANY（不限制）。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "无。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "未采集到 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "，无法核对要求 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "补充只读采集该字段后再演练。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "要求 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "，匹配。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "，不匹配。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "不要在该设备上尝试此路线；确认内核/系统版本是否在支持范围内。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "条件 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "条件",
+  "files": [
+   "PersistDryRun.java",
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "不限制 boot_id。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "未采集到 boot_id，无法核对。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "读取 /proc/sys/kernel/random/boot_id 后再演练。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "boot_id 前缀匹配 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "boot_id 不匹配要求 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "设备可能已重启；旧 boot 的记录视为失效，不要继续。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "文件存在（应用可读的只读检查）。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "文件不存在或应用无权读取。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "确认路径与读取权限；该检查只做 File.exists，不执行 shell。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "无法读取 /data/adb/modules，不能判断模块是否存在。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "确认模块目录可读后再演练；不可读时不要当作已安装。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "在 /data/adb/modules 中找到模块 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "未找到模块 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "先通过白名单模块安装流程安装并验证模块，或更换路线。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "不限制 Boot Guard 状态。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "未采集到 Boot Guard 状态。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "读取 Boot Guard 记录后再演练。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "Boot Guard 状态为 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "，不满足 ",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "先处理连续启动失败/安全模式提示，不要继续尝试。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "需要用户明确确认；Dry-Run 只做演练，WAIT 不算通过。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "执行前必须由用户在界面逐次确认；本版没有执行入口。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "未知条件类型。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "修正路线 JSON。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "通道状态：",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "。至少一个候选通道可用。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "。存在未探测或探测失败项，不能确认可用。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "在界面中重新探测并授权通道后再演练；Dry-Run 不会自行探测。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "。没有候选通道可用。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "先通过界面启用并授权 Root 通道（rootd/Shizuku/su），或选择不需要该通道的路线。",
+  "files": [
+   "PersistDryRun.java"
+  ]
+ },
+ {
+  "s": "仅推演，不执行，未真机验证",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "本版没有真实持久化执行器：报告只描述声明与外部只读 Facts，不执行任何 shell、挂载、写文件或联网操作。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "Dry-Run 未返回该条件的结果。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "重新运行 Dry-Run 后再导出报告。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读探测 ROOTD/SHIZUKU_SU/DIRECT_SU/SHIZUKU_SHELL 通道可用性；",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "白名单语义：仅允许固定探测，不接受任意命令。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读读取 boot_id 与启动状态；报告只保留是否匹配的结果，不导出 boot_id 原值。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读列出 /data/adb/modules 目录；报告不包含已安装模块列表内容。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读读取目标模块的声明信息；不修改模块目录。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读记录 SELinux 状态与策略版本作为快照基线。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读回读本次开机的 Root 状态与证据；不写入任何状态。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "按路线声明的白名单能力表应用变更（当前没有执行器，本版不实现任何变更）。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "按路线声明的白名单能力表回滚变更（当前没有执行器，本版不实现任何回滚）。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "未知适配器：不属于白名单，预计不会执行。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "停止后续步骤；预计恢复动作 = 按路线 rollback 逐项回滚",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "（仅声明，不执行）。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "停止回滚并保留现场状态；依据 monitor 与快照人工核对，不自动重试",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "视为验证未通过；预计恢复动作 = 按路线 rollback 逐项回滚",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "，并重新读取快照核对（仅声明，不执行）。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "只读步骤失败：停止后续步骤，不产生需要回滚的状态；已读取的快照保留在报告中供核对。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "（rollback 为空，路线未声明预计恢复点）",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "（共 ",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": " 项，首项 ",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "（已脱敏）",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "Boot Guard 状态",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "通道可用性（仅状态）",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "不可读（按未知处理；不导出模块列表）",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "可读；共 ",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": " 个目录（不导出模块列表内容）",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "低：路线以只读检查或本次开机内可逆操作为主，仍需完整快照与恢复点。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "中：可能修改系统状态，需要完整快照与可验证的恢复点。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "高：涉及内核/安全边界或跨重启持久化，失败可能导致 bootloop 或安全状态变化。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "极高：涉及系统分区、系统 UID 或启动链，失败可能导致无法启动或数据损坏。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "未知：路线未声明可识别的风险等级。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": " 当前没有真实载体/执行器，实际风险未经真机验证。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "仅推演：本报告由契约级 Dry-Run 生成，只读取路线声明与外部只读 Facts，",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "不执行任何 shell、挂载、写文件或联网操作。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "未真机验证：本版没有真实持久化载体、执行器或可信实测路线，",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "所有路线均为模板/契约，不能声明 VERIFIED。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "模板声明：evidenceLevel=TEMPLATE，仅表示来源为模板，不代表真机验证。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "文档声明：evidenceLevel=DOCUMENTED，仅有文档来源，不代表真机验证。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "阻塞声明：evidenceLevel=BLOCKED，路线已知缺失载体或实现，不能视为可执行路线。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "冷启动阻塞：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "载体声明：carrier=NONE，路线没有持久化载体。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "推演结论：存在阻断项，不能执行；需先消除阻断并重新演练。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "推演结论：存在 WAIT 项，WAIT 不算通过，不能视为可执行。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "推演结论：声明的条件全部通过，但仍仅模拟，本版没有执行器。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "签名声明：路线带签名对象，验签结果见“签名状态/验签结果”；",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "签名通过只证明 canonical 内容与固定公钥一致，不证明路线安全或真机可用。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "签名声明：路线无签名，仅模板/契约，不能作为可信来源。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "脱敏声明：报告不包含 boot_id 原值、通道探测 detail、已安装模块列表内容",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "或其它设备标识；boot_id 统一替换为 ",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "导出声明：报告由用户手动导出到应用外部文件目录，不自动发送、不联网。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "重启影响：CURRENT_BOOT 路线仅对本次开机有效；重启后 boot_id 变化，",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "快照与预计恢复点全部失效，旧记录不可复用，需重新采集并演练。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "重启影响：WARM_REBOOT 路线要求重启后仍存在真实载体；本版没有真实载体，",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "重启后预计恢复点不可依赖。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "重启影响：COLD_BOOT 路线在本机被阻断；重启后 KernelSU 临时 late-load 不会",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "自动恢复，预计恢复点不可依赖。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "进程退出影响：本版只推演，不创建任何真实恢复点；未来即使有执行器，",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "进程内状态在退出后即丢失，恢复必须依赖路线声明的快照与 rollback；",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "本版不会执行 rollback。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "# 持久化路线步骤级推演报告\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "。** 本报告由契约级 Dry-Run 生成，",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "不执行任何 shell、挂载、写文件或联网操作。\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- 生成时间：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- 报告类型：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- Dry-Run 结论：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- 计数：PASS ",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- 风险等级：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- signatureVerified（验签通过）：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 路线元数据\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| 字段 | 值 |\n| --- | --- |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "### 来源\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 前置条件（逐项）\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "结果使用 PASS/FAIL/WAIT/SIM；WAIT 不算通过，SIM 仅模拟。\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| # | type | arg | detail | 结果 | 原因 | 下一步 |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| - | （无前置条件） |  |  |  |  |  |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 步骤推演（逐项）\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "所有步骤均为模拟状态，仅在报告中说明，不执行。",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "“预计操作”是白名单适配器的语义说明。\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| 序号 | adapter | label | note | 预计操作（白名单语义，仅报告不执行） | 模拟状态 | 若失败预计恢复动作 |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| - | （无步骤） |  |  |  |  |  |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 快照项\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| # | 快照项（route.snapshot） |\n| --- | --- |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| - | （未声明快照项） |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 预计恢复点（rollback 逐项）\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "| - | （未声明预计恢复点） |  |  |\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 重启与进程退出的影响\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 风险等级与说明\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "- 风险说明：",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 设备事实（脱敏）\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 未验证 / 模板 / 阻塞声明\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## Dry-Run 说明\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "## 声明\n\n",
+  "files": [
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "本版没有真机验证载体/公钥，不能声明 VERIFIED",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "输入为空",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "文件超过 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 字节上限（实际 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "不是合法的 UTF-8 文本",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "不允许 UTF-8 BOM",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "JSON 解析失败：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "顶层",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "（实际 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "id 必须为 1-64 位小写字母/数字/._-，以字母或数字开头和结尾",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "version 必须为正整数",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "evidenceLevel 只允许 DOCUMENTED|TEMPLATE|BLOCKED（实际 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "缺少字段 signature（可为 null）",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "无签名：仅模板/契约，不能作为可信来源。",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "signature 必须是 null 或对象",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "signature.alg 只支持 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "签名 keyId 不受信任：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "；已拒绝导入",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "signature.sig 必须是十六进制 DER",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "签名校验失败：公钥不匹配或签名内容被改动",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "kernel.release 只允许 ANY 或形如 6.1.* / 6.1.145",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "kernel.kmi 只允许 ANY 或形如 android14-6.1",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "kernel.patch 只允许 ANY|UNPATCHED|PATCHED",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "kernel.soc 只允许 ANY 或形如 SM8650",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "kernel.bl 只允许 ANY|green|orange|yellow|red",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "kernel.gki 只允许 ANY|TRUE|FALSE",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "sources 必须是数组",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "sources 超过 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 条上限（实际 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 必须是对象",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": ".sha256 必须是空串或 64 位十六进制",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "preconditions 必须是数组",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "preconditions 超过 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": ".type 不支持：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 必须是数组",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 超过 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": ".adapter 不支持：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "] 必须是字符串",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "] 不能为空",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "）只允许 ROOT|ROOTD|SHIZUKU_SU|DIRECT_SU|SHIZUKU_SHELL",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "）只允许 ANY 或 8-64 位十六进制",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "）必须是绝对安全路径（禁止 ..、\n            }\n        } else if (",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 包含未知字段：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 不能为空",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 必须是布尔值 true/false",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 必须是整数",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 不支持：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "非法字符 '",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "'（位置 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "字符串包含不成对的 UTF-16 代理项",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "字符串转义不完整",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "\\u 转义不完整",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "\\u 转义不是十六进制",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "不支持的转义 \\",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "字符串包含未转义控制字符",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "字符串未闭合",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "数字不完整",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "数字不允许前导零",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "数字格式非法",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "小数点后缺少数字",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "指数缺少数字",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "数字过长或指数过大",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "数字超出范围：",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "非法字面量（位置 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "JSON 嵌套超过 ",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": " 层",
+  "files": [
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用运行中心",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools · Phoenix 运行中心",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "通道热备与守护",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "主通道按 rootd → Shizuku shell su → 直接 su 的顺序选择；Shizuku shell(uid 2000) 只是降级 shell。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "主通道失效时切换并记录；只有备用 Root 通道可用时才尝试以 daemon-only 方式重启 rootd，",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "不会再次执行漏洞链。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "Phoenix 前台守护",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "开启 Phoenix 守护",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "默认关闭。开启后需通知权限，以低重要性常驻通知运行；每 15–120 秒探测一次。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "服务不做开机自启、不使用精确闹钟、不保证进程被系统杀死后仍存活；",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "重新打开本应用且开关仍开启时会尝试恢复。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": " 秒",
+  "files": [
+   "PhoenixActivity.java",
+   "SessionWindow.java"
+  ]
+ },
+ {
+  "s": "立即探测并尝试自愈",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "只在你点击后执行一次：探测四条通道、切换主通道、检查 rootd 心跳，并在有备用 Root 通道时",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "最多做一次有限重启（失败按退避，不会无限重试）。可能触发 Shizuku/su 授权提示。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "立即探测（可能弹出授权）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "通道状态（最近一次探测）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "尚未探测。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "rootd 健康与死亡原因",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "“killed-or-oom”表示有 pid/socket/心跳痕迹但没有干净退出标记，可能是被杀、OOM 或突然终止，",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "不是已确认的 OOM 结论；日志证据取不到时不会编造。被杀原因会写入脱敏安全日志，供诊断包使用。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "最近切换事件",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "（暂无）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "边界：不承诺重启后保持 Root；不列出/撤销外部管理器授权；不执行 OverlayFS、属性伪装或 SELinux 策略改写；",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "所有 Root 通道都失效时只复位本应用偏好并尽力按快照恢复 SELinux，不杀进程/卸载模块/改分区。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "已关闭 Phoenix 守护",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "Phoenix 守护以前台服务运行，必须显示一条低重要性常驻通知。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "请在系统设置中允许本应用通知，再回来开启；拒绝通知不影响其他功能。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "去系统设置",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "前台服务启动失败；未保持开启",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "Phoenix 守护已开启",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "探测没有结果",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "已切换/探测，并尝试重启 rootd：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "所有 Root 通道不可用；已记录并保留降级通道",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "主通道：",
+  "files": [
+   "PhoenixActivity.java",
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "开关：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "已关闭",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "通知权限：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "已允许",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "未允许（前台服务不会启动）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "探测间隔：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": " 秒（15–120）\n",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "运行方式：可选前台服务；不是开机自启；不使用精确闹钟。\n",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "当前：开关为开但通知被拒绝，守护未运行；请允许通知后重开。\n",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "关闭 Phoenix 守护",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "正在探测…",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "   可用性失败=",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": " 命令失败=",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "（暂无切换事件；首次探测/切换后出现）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "健康状态不可用",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "进程存活：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "在",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "不在",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "；心跳：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": " 秒前",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "健康（pid+socket+45s 内心跳）：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "退出标记：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "判定：",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "说明：判定只依据本应用私有目录中的 pid/socket/心跳/退出标记；",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "日志证据在后台自愈时尽力采集，未采集时不会臆测。",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "正常结束（有 clean 退出标记）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "主动关闭（有 shutdown/token 变更标记）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "可能被系统/其他进程终止（并非已确认 OOM）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "未知（证据不足）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "命令失败（通道可能仍在）",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "未探测/未知",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开系统设置，请手动到应用信息允许通知",
+  "files": [
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "主通道：初始化中…",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": " · 最近探测 ",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "提权tools · Phoenix 通道守护",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "\n固定间隔探测通道；不使用精确闹钟，不自动开机启动。",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "停止守护",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "尚未探测",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "Phoenix 通道守护",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "后台按固定间隔探测 Root 通道并显示最近探测时间",
+  "files": [
+   "PhoenixService.java"
+  ]
+ },
+ {
+  "s": "点击打开快捷控制",
+  "files": [
+   "PinnedTileService.java"
+  ]
+ },
+ {
+  "s": "，打开快捷控制",
+  "files": [
+   "PinnedTileService.java"
+  ]
+ },
+ {
+  "s": "临时",
+  "files": [
+   "PinnedTileService.java"
+  ]
+ },
+ {
+  "s": "R临时",
+  "files": [
+   "PinnedTileService.java"
+  ]
+ },
+ {
+  "s": "均衡（100/100）",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "少换出（60/50）",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "积极回收（150/150）",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用调校页",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools · 系统修改（临时）",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "内存回收与 IO 调度",
+  "files": [
+   "PlatformTuneActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "只写固定白名单节点：swappiness、vfs_cache_pressure，以及指定块设备的 scheduler/read_ahead_kb。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "即时生效，只影响本次开机；重启后由内核重置。ZRAM 只读展示，不修改压缩算法/容量/swap。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "需要可用的 Root 通道（会走现有 RootBridge，可能触发 su/Shizuku 授权提示）。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "首次修改前会保存旧值；每次写入后回读确认，不一致会尝试恢复旧值；",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "“恢复快照”按已保存旧值写回，若回读不一致会保留备份并明确失败。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "修改 IO 调度器可能影响存储性能/兼容性；不保证提升，也不替代厂商调校。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "内存回收参数",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取（可能需要 Root 授权）…",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "块设备 IO 调度",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "调整某个设备的调度器/预读…",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "只列出 /sys/block 下实际暴露 queue/scheduler 的块设备，并排除 loop/ram/zram。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "选项来自设备当前支持列表；调度器与预读逐个写入并回读。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "刷新与恢复",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "重新读取",
+  "files": [
+   "PlatformTuneActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "恢复本页快照",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "风险：内存回收阈值过高可能导致更频繁换出/卡顿；过低可能让缓存回收不及时。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ }
+]

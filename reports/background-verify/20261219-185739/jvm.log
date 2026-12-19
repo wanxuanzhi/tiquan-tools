@@ -1,0 +1,15 @@
+# background JVM verification (host javac/java; NOT device writes)
+# time: 2026-12-19 18:57:49 CST
+
+===== capability: exit=0 =====
+通过项数：1753
+AppliedPackTest: 63 项通过
+CapabilityExecutorTest: 107 项通过
+CapabilityRollbackTest: 102 项通过
+
+===== convert: exit=0 =====
+CapabilityYamlTest 通过项数：371
+ModuleCapabilityConverterTest 通过项数：107
+
+===== selfheal: exit=0 =====
+SelfHealPlanTest: 289 项通过

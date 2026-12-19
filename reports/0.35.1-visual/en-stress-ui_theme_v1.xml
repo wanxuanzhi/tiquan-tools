@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="high_contrast" value="true" />
+    <float name="font_scale" value="1.35" />
+    <string name="language">en</string>
+    <boolean name="oled_black" value="true" />
+</map>

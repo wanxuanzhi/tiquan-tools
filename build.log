@@ -1,0 +1,95 @@
+== aidl
+== compile-only tile stub (API 24; not packaged)
+== javac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+== diag rules self-test
+DiagEngineTest: 11651 项通过
+== self-heal plan self-test
+SelfHealPlanTest: 289 项通过
+== wizard state-machine self-test
+PASS 正常路径
+PASS SNAPSHOT 失败
+PASS 超时重试
+PASS INJECT 失败不重试
+PASS 重试耗尽
+PASS 步骤抛异常
+PASS 清理抛异常
+PASS timeoutMs<=0 不设外部超时
+PASS 默认策略
+PASS Observer 为 null
+PASS 取消不重试
+PASS 线程池关闭
+WizardStateMachineTest 通过 12 项
+== capability pack self-test
+通过项数：1753
+AppliedPackTest: 63 项通过
+CapabilityExecutorTest: 118 项通过
+CapabilityRollbackTest: 102 项通过
+== persist route contract self-test
+PersistRouteTest: 190 checks passed
+PersistDryRunTest: 186 checks passed
+PersistReportTest: 582 checks passed
+== yaml and module conversion self-test
+CapabilityYamlTest 通过项数：371
+ModuleCapabilityConverterTest 通过项数：107
+== compatibility matrix self-test
+兼容矩阵校验通过
+CompatMatrixTest: 803 项通过
+== ai budget self-test
+AiBudgetTest: 18 项通过
+== session window self-test
+SessionWindowTest: 15 项通过
+== resilience self-test
+passed=68 failed=0
+== boot guard self-test
+BootGuardCoreTest OK (72 checks)
+RecoveryPlanTest OK (34 checks)
+== module rollback/export self-test
+ModuleRollbackTest: 39 项通过
+ModuleLogAggregatorTest: 66 项通过
+CapabilityExporterTest: 64 项通过
+CapabilityConflictTest: 21 项通过
+== feature registry self-test
+feature registry checks: 21 passed
+== spoof property policy self-test
+SessionSpoofPolicyTest: 17 checks passed
+SessionHideMaskTest: 14 checks passed
+FeatureDefaultTest: 5 checks passed
+== experimental gate self-test
+ExperimentalTest: 87 checks passed
+== automation policy self-test
+automation policy checks: 22 passed
+AutomationFailureTest: 19 checks passed
+== GPU clock policy self-test
+GpuClockPolicyTest: 50 checks passed
+== language policy self-test
+LanguagePolicyTest: 9 checks passed
+PhraseCatalogTest: 7 checks passed
+== MetricBus single-sample self-test
+MetricBusSingleSampleTest: 5 checks passed
+== module safety self-test
+ModuleSafetyTest OK (140 checks)
+ModuleStateSnapshotTest OK (roundtrip, diff, escaping, schema)
+BootStormTest OK (threshold, fingerprints, disclaimers)
+RootScriptFrameTest OK (roundtrip, failure, truncation)
+ModuleUpdateCheckTest OK (compare, sources, errors)
+== scheme/profile self-test
+passed=162 failed=0
+== isolation audit self-test
+KernelPulseTest OK (69 checks)
+IsolationAuditTest OK (1008 checks)
+== background verification harness static self-test
+background static tests: 63 passed, 0 failed
+== platform policy self-test
+PlatformPolicyTest OK (17 checks)
+== terminal guard self-test
+TerminalGuardTest OK (10 checks)
+SlidePolicyTest OK (7 checks)
+TriggerPolicyTest OK (6 checks)
+== d8 (1272 个 class)
+== aapt
+== dex into apk
+== align+sign
+-rw-------. 1 root root 2377712 Dec 19 20:10 out/root.apk
+c12eda98640fd27d3a5c9340231f3e00dfb0ecb41b80744f5b6b723dc34ce334  out/root.apk

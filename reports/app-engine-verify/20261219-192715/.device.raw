@@ -1,0 +1,44 @@
+AEV_INNER namespace begin
+AEV_APK path=/data/app/~~6JQdYiVMmrwUKc0QlMhEnw==/com.dsh.perf.root-mJlR-h3zfEY3wh5zL2Ts5Q==/base.apk sha=0eb8b7286de2545517388a020e70c9e3eff7e39c0ad6a2d16c526c3acc36ff4e
+AEV_APP_PROCESS /system/bin/app_process
+AEV_ID uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+AEV_CASE hosts_add start kind=hosts
+AEV_RESULT apply PASS 已应用 1 项动作并逐项回读。 · hosts 挂载 /system/etc/hosts 能力包执行/回滚报告 操作：apply 能力包：aev.verify.hosts.1797679636-8750 时间：2026-12-19 19:27:18 结论：完成 统计：OK 1，RESTORED 0，SKIPPED 0，WARN 0，FAIL 0 [应用]   OK | hosts 挂载 /system/etc/hosts       执行前: sha256=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode…
+AEV_RESULT snapshot_dir_0700 PASS 700 0:0
+AEV_RESULT snapshot_file_0600 PASS 600 0:0
+AEV_RESULT snapshot_original_bytes PASS before=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 snapshot=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+AEV_RESULT apply_readback PASS hosts_contains_expected=true
+AEV_RESULT apply_mount_source PASS 16543 4501 254:61 /adb/capability/aev.verify.hosts.1797679636-8750/hosts /system/etc/hosts rw,nosuid,nodev,noatime - f2fs /dev/block/dm-61 rw,lazytime,seclabel,background_gc=on,gc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,…
+AEV_RESULT rollback PASS 回滚完成：恢复 1 项，跳过 1 项。 能力包执行/回滚报告 操作：rollback 能力包：aev.verify.hosts.1797679636-8750 时间：2026-12-19 19:27:18 结论：完成 统计：OK 0，RESTORED 1，SKIPPED 1，WARN 0，FAIL 0 [1 卸载挂载]   RESTORED | hosts 挂载 /system/etc/hosts       基线: sha256=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=0644 owner=0…
+AEV_RESULT rollback_no_fail PASS fail=0
+AEV_RESULT rollback_no_warn PASS warn=0
+AEV_RESULT hosts_baseline_equal PASS sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 owner=0:0 ctx=u:object_r:system_file:s0 -> sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 owner=0:0 ctx=u:object_r:system_file:s0
+AEV_RESULT post_rollback_unmounted PASS null
+AEV_RESULT snapshot_hash_metadata PASS 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+AEV_SUMMARY fail=0
+AEV_CASE hosts_add exit=0
+AEV_CASE mount_bind start kind=mount
+AEV_RESULT apply PASS 已应用 1 项动作并逐项回读。 · bind 挂载 /system/etc/hosts 能力包执行/回滚报告 操作：apply 能力包：aev.verify.mount.1797679636-8750 时间：2026-12-19 19:27:21 结论：完成 统计：OK 2，RESTORED 0，SKIPPED 0，WARN 0，FAIL 0 [应用]   OK | bind 挂载 /system/etc/hosts       执行前: sha256=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=0…
+AEV_RESULT snapshot_dir_0700 PASS 700 0:0
+AEV_RESULT snapshot_file_0600 PASS 600 0:0
+AEV_RESULT snapshot_original_bytes PASS before=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 snapshot=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+AEV_RESULT apply_readback PASS hosts_contains_expected=true
+AEV_RESULT apply_mount_source PASS 16543 4501 254:61 /adb/capability/aev.verify.mount.1797679636-8750/verify-hosts /system/etc/hosts rw,nosuid,nodev,noatime - f2fs /dev/block/dm-61 rw,lazytime,seclabel,background_gc=on,gc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent…
+AEV_RESULT apply_bind_readback PASS hosts_equals_source
+AEV_RESULT rollback PASS 回滚完成：恢复 2 项，跳过 1 项。 能力包执行/回滚报告 操作：rollback 能力包：aev.verify.mount.1797679636-8750 时间：2026-12-19 19:27:21 结论：完成 统计：OK 0，RESTORED 2，SKIPPED 1，WARN 0，FAIL 0 [1 卸载挂载]   RESTORED | bind 挂载 /system/etc/hosts       基线: sha256=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=0644 owner=0:…
+AEV_RESULT rollback_no_fail PASS fail=0
+AEV_RESULT rollback_no_warn PASS warn=0
+AEV_RESULT hosts_baseline_equal PASS sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 owner=0:0 ctx=u:object_r:system_file:s0 -> sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 owner=0:0 ctx=u:object_r:system_file:s0
+AEV_RESULT post_rollback_unmounted PASS null
+AEV_RESULT bind_source_restored PASS sha=7d3b1fdd0208a9cc26b3e340d6a49eca14e7442428ebedbeb58dfe4c97171e3b mode=600 owner=0:0 ctx=u:object_r:adb_data_file:s0 -> sha=7d3b1fdd0208a9cc26b3e340d6a49eca14e7442428ebedbeb58dfe4c97171e3b mode=600 owner=0:0 ctx=u:object_r:adb_data_file:s0
+AEV_RESULT snapshot_hash_metadata PASS 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+AEV_SUMMARY fail=0
+AEV_CASE mount_bind exit=0
+AEV_RESULT inner_hosts_mount_clean PASS
+AEV_INNER_SUMMARY done
+AEV_INNER_DONE rc=0
+AEV_OUTER_EXIT 0
+AEV_CLEANUP begin
+AEV_CLEANUP capability_root_removed=yes
+AEV_CLEANUP tmp_removed=yes
+AEV_CLEANUP done rc=0

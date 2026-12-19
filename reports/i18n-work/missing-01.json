@@ -1,0 +1,1346 @@
+[
+ {
+  "s": "提权tools · 开源与构建审计",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "本页只读：计算本机已安装 APK 的 SHA-256、显示签名证书指纹、列出随包或运行时使用的第三方组件。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "不联网、不读取其他应用、不上传。仓库链接只有在你点击时由浏览器打开。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "本机构建",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取包信息与 APK 哈希…",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "复制 APK 哈希",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "复制审计文本",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "本应用与第三方许可证",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools 自身源码",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "第三方组件仍按各自许可证分发。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "查看 Apache-2.0",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "MIT License；来源 RikkaApps/Shizuku-API，",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "用于 ADB/Shizuku 通道。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "查看 MIT",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "GhostLock / LSPrivilege（预编译引擎 + profile）",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "引擎原样分发，入口固定为 --ghostlock-app-call。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "KernelSU ksud（不随 APK 分发）",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "GPL-3.0；用户确认后从官方 v3.3.2 release 下载，",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "应用内固定大小/SHA-256 校验。完整文本见 GPL-3.0 文件。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "查看 GPL-3.0",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "上游项目、发布标签、二进制/profile 来源与哈希。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "查看 NOTICE",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "版本、来源、资产哈希、GPL 边界与“本应用不包含 ksud”。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "其他组件",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "AndroidX Annotation 1.3.0：Apache-2.0，仅编译期注解引用，不打包进 APK。\n",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "Android 平台 API：由系统提供，不随本应用分发。\n",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "本应用自身源码：Apache-2.0，根目录 LICENSE 与内置副本保持一致。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "本页不是法律意见；上游 NOTICE/许可证文件优先。若使用重新分发版本，请核对对应发布页的最新许可证。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "安全策略与仓库",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "安全策略（SECURITY.md）",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "GitHub 仓库：发布者尚未配置",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "GitHub 仓库（占位地址，发布前替换）",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "打开官方 GitHub 仓库",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "仓库地址由 AboutActivity.REPO_URL 统一提供；当前为占位地址 ",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "，正式发布时替换该常量并同步 README/SECURITY/RELEASE 中的同一 URL。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "安全联系渠道与签名证书指纹见内置 SECURITY.md。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "仓库地址由维护者在 AboutActivity.REPO_URL 中填写。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "可复现构建",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "1. 从公开源码包在受控环境解压，不包含 keystore/password。\n",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "2. 设置 KEYSTORE、KS_PASS 后执行 sh build.sh；构建脚本先跑本地自检。\n",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "3. 构建日志、未签名 APK 与签名 APK 的 SHA-256 写入发布清单。\n",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "4. 同源码同工具链未签名 APK 可字节级复现；签名 APK 因签名随机性不保证逐字节一致。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "APK 哈希是文件哈希，不是签名证书指纹；两者分开显示，避免把文件完整性误当成发布者身份。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "本页不提供“一键隐藏 Root”或规避第三方检测的能力；相关自检只用于识别暴露面。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "所有真实写入/提权操作必须在对应功能页单独确认。",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "GhostLock 许可证",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "Shizuku API 许可证",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "KernelSU 许可证/说明",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "第三方说明",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "版本：",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "APK 大小：",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "签名证书 SHA-256：",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "证书主题：",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "官方签名：",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "是（与内置指纹一致）",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "否/无法确认",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "读取异常：",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "\n警告：当前 APK 的签名与内置官方指纹不一致；不要向此构建输入 Root 授权或账号。\n",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools ",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "审计文本已复制",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "APK SHA-256 已复制",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "没有可打开链接的浏览器",
+  "files": [
+   "src/com/dsh/perf/root/AboutActivity.java"
+  ]
+ },
+ {
+  "s": "https://…/v1 或 http://127.0.0.1:7863/v1",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "模型（逗号分隔，按顺序回退）",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "例：your-model",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "API Key（Android Keystore 加密；本机接口可留空）",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "Token 与费用上限",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "输出 token 上限 64–2048。单价用于本地估算，单位是“你填写的币种 / 百万 token”；不填则不显示费用。",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "最大输出 token",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "输入单价 / 百万 token",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "输出单价 / 百万 token",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "保存与控制",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "保存接口与预算",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "打开本地诊断页",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "清空调用日志",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "调用日志已清空",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "清空接口与 Key",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "请先关闭 AI 增强，再清空接口配置",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "已清空接口地址、模型与 API Key",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "最近调用（不含内容）",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "只记录时间、模型、token 估算与成功/失败，不保存输入输出原文。",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "暂无调用。",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "安全边界：API Key 不写日志/不显示明文；仅在每次手动确认后发送脱敏摘要、日志摘录或能力包动作清单。",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "不会自动后台调用、不轮询、不自动重试、不发送完整设备指纹/序列号/账号/文件；",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "但自动脱敏不保证覆盖所有敏感内容，发送前请查看预览。Claude 等非 OpenAI 协议",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "需要自行提供 OpenAI 兼容网关；本应用不保证任何第三方模型的准确性和计费。",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "当前状态：已开启（仍需每次发送前确认）",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "当前状态：已关闭",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "AI 已开启：接口地址和模型不能为空",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "最大输出 token 必须是整数",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "单价只能是非负数字（可留空）",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "已保存",
+  "files": [
+   "src/com/dsh/perf/root/AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开系统文件选择器：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取内置模板…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "内置模板读取失败：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "内置模板 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取本地文件…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开文件",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "文件读取失败：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "本地文件 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "解析异常：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "校验失败（",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "校验通过（",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "名称：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "不限",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "文件 SHA-256：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "动作：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 项，均为白名单可执行动作\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n注意：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在只读检查执行环境（Root、resetprop、pm、mount 等），不会修改系统…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "环境检查异常：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "✓ 执行环境可用：Root 通道与所需工具均已就绪。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "无法启用：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在只读检查已安装模块冲突（不执行任何模块脚本）…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "未读取到已安装模块快照，未完成冲突检查",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "。没有 Root 通道时无法检查，不会假报“无冲突”。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "已检查 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 个已安装模块：未发现本次动作目标与它们的直接冲突。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 项可能的冲突：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n仅比较可确定的模块元数据/已采集文本，不代表完整依赖或运行期行为；",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "启用前仍请人工确认。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "冲突检查异常：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "；未完成检查。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "未选择有效能力包，未做模块冲突检查。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "尚未选择能力包。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "未填写预期 SHA-256：只显示文件哈希，不阻止启用。模板建议留空。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "✗ 与文件 SHA-256 不符（应为 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "）；已禁用启用。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "✓ 与预期 SHA-256 一致。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "SHA-256 不符",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "先回滚当前能力包",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "包含未知动作",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在检查执行环境…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "环境不可用（见上方原因）",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "启用（滑动确认）",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "含不支持动作，不能导出",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "当前没有已启用的能力包。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "已启用：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "应用时间：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "回滚记录：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 项\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "执行前快照：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "状态：设备已重启。属性/调度已重置，hosts/bind 挂载已自动消失；",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "但应用权限授予跨重启保留，回滚仍会撤销本包授予且原先未授予的项。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "没有需要跨重启处理的授权项，回滚会直接清理记录。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "状态：本次开机有效；重启后属性/调度/hosts 挂载会失效，",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "但应用权限授予跨重启保留。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "授权项不受影响。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "只读属性用 resetprop 修改，重启后恢复。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "hosts/bind 挂载应用前要求目标未被其他来源挂载。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "确认启用能力包？",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n将执行 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 项动作（",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n系统级影响：\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n应用前会强制快照每一项旧值/基线，写入后逐项回读；任何一项失败会立即自动回滚已写入项。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "不会开机自动应用。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n需要可用的 Root 通道；回滚同样需要 Root。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动确认并启用",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "debug 属性",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "ro 只读属性",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "调度节点",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "hosts 合并挂载",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "bind 挂载",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "应用授权",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· hosts 合并挂载：生成 /data/adb/capability/",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "/hosts（root 拥有、0644），合并原 /system/etc/hosts 与 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 条注入项，再 mount --bind 到 /system/etc/hosts；重启后挂载自动消失，",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "应用前要求该目标未被其他来源挂载。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· bind 挂载：把包目录内已存在的源文件 bind mount 到 /system/etc/hosts；",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "重启后挂载自动消失，应用前要求目标未被其他来源挂载；源文件不存在会失败。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 应用授权：读取 dumpsys package 现状后用 pm grant 授予 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 项权限并回读；权限授予跨重启保留，回滚只在应用前未授予时撤销。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 只读属性：用 resetprop -n 修改 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 个白名单 ro.* 属性并回读；重启后恢复，失败会用旧值恢复。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· debug 属性：用 setprop 修改 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 个 debug.* 属性，重启后重置。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 调度节点：写入 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 个 CPU/GPU 白名单节点，重启后重置。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在导出模块 ZIP（不会安装或启用）…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n文件：\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "已导出模块 ZIP",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "复制路径",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "路径已复制",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "导出失败",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n没有生成可安装模块；不会改动当前能力包或系统状态。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "【能力包结构化摘要（来自本地已校验 JSON，不是可执行脚本）】\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "描述：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "动作数：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "（本版可执行 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n执行边界：本应用执行 prop.set（debug.* 或 9 个只读属性白名单）、scheduler.set",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "（指定 CPU/GPU 节点）、hosts.add（合并后 mount --bind /system/etc/hosts）、",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "mount.bind（包目录内文件 bind 到 /system/etc/hosts）与 authorize.package（pm grant）；",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "全部需 Root，支持自动回滚；属性/调度/挂载重启后失效，应用授权跨重启保留；",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "导出模块仅支持 prop.set / scheduler.set。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "请只审计这个摘要，不要假定未给出的设备状态，也不要建议规避检测。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "先选择并校验一个能力包",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强默认关闭，本地校验与执行完全不依赖它。\n\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "开启后仍需每次预览确认；本功能只发送能力包结构化摘要，",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "不会发送日志、设备标识或自动执行动作。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "未配置时不会发送任何数据；请到 AI 设置填写 Key 或改成本机接口。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "系统提示：只要求审计能力包摘要、不提供利用代码或绕过检测的建议，不含你的设备数据。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n以下是将要发送的全部用户数据：\n\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "发送给 AI 前确认（能力包审计）",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "AI 审计中…（结果只在内存中显示，不会改动能力包）",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "【AI 能力包审计 · ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "AI 审计未完成：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n本地校验与执行器未受影响。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取旧值并应用 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": " 项动作…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "应用成功但写本机记录失败：",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "回滚并禁用？",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "将逐项回滚能力包 ",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 属性/调度：仍等于本应用写入的值时恢复旧值，被其他来源改过则跳过；只读属性用 resetprop -n 恢复旧值；\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· hosts/bind：先按固定顺序卸载挂载，再按执行前快照还原 hosts 字节/权限/所有者/上下文",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "以及 bind 源文件的原始 SELinux 标签与模式；生成的 hosts 文件会清理，绑定源文件本身不删除；\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 单步失败或标签恢复失败会继续清理后续阶段并标出 WARN/FAIL；未完全还原时保留记录，不假称成功；\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 应用授权：只在应用前未授予且当前已授予时 pm revoke，应用前已是授予状态时不撤销；\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "· 设备重启后：属性/调度/挂载已失效可跳过，但应用授权跨重启保留，仍需实际撤销。\n",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "回滚失败会保留原记录，便于修理后重试；不会联网，也不会重启。",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "ro 属性",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "正在恢复旧值并回读…",
+  "files": [
+   "src/com/dsh/perf/root/CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "内核态 Root 管理器；通常需要解锁 Bootloader 或按机型 late-load。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "内核补丁式 Root 管理器；同样通常需要解锁 Bootloader。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "CVE-2026-98260 多品牌一键临时 Root；按 uname -r 精确列机型，含多个管理器。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ }
+]

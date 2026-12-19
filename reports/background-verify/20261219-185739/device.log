@@ -1,0 +1,64 @@
+# background-verify device log
+# time: 2026-12-19 18:57:47 CST
+# serial: 127.0.0.1:5555
+# remote_script: /data/local/tmp/bgv-host-1797677859-11245.sh
+# inject_restore_fail: 0
+# device_timeout: 300s
+# device_exit: 0
+# --- device script output (stdout+stderr) ---
+[BGV] NS outer_mnt=mnt:[4026532656]
+BGV_SNAPSHOT global before hosts_sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0 uidgid=0:0 hosts_mount_lines=0 capability=absent
+[BGV] INNER start pid=11575 tmp=/data/local/tmp/bgv-1797677859-11435 watchdog=180s
+[BGV] NS inner_mnt=mnt:[4026535436]
+[BGV] INNER self_context=u:r:ksu:s0
+BGV_SNAPSHOT hosts global_baseline sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0
+[BGV] MOUNT_PRIVATE using busybox=/data/adb/ksu/bin/busybox
+[BGV] MOUNT_PRIVATE busybox_rc=0
+[BGV] MOUNT_PRIVATE private=yes root_mountinfo=16606 16605 254:16 / / ro,relatime - erofs /dev/block/dm-16 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+[BGV] ITEM START test1_hosts_roundtrip ts=1797677860
+BGV_SNAPSHOT test1 before sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0 uidgid=0:0 lsZ=[-rw-r--r-- 1 root root u:object_r:system_file:s0  56 2009-01-01 08:00 /system/etc/hosts]
+[BGV] T1 merged_hosts file=/data/local/tmp/bgv-1797677859-11435/hosts.t1 sha=7d1ef62e34bffab2a2933afea7eaa20d2a2841702c8c52057196a85ea4eeda2d mode=644 ctx=u:object_r:system_file:s0
+BGV_SNAPSHOT test1 apply sha=7d1ef62e34bffab2a2933afea7eaa20d2a2841702c8c52057196a85ea4eeda2d mode=644 ctx=u:object_r:system_file:s0 uidgid=0:0 marker=yes lsZ=[-rw-r--r-- 1 root root u:object_r:system_file:s0  129 2026-12-19 18:57 /system/etc/hosts]
+[BGV] T1 cat /system/etc/hosts (apply):
+127.0.0.1       localhost
+::1             ip6-localhost
+127.0.0.1 bgv-1797677860-11575.invalid # bgv-hosts-test-1797677860-11575
+[BGV] ROLLBACK test1 umount /system/etc/hosts
+BGV_SNAPSHOT test1 after_rollback sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0 uidgid=0:0 lsZ=[-rw-r--r-- 1 root root u:object_r:system_file:s0  56 2009-01-01 08:00 /system/etc/hosts]
+[BGV] ITEM END test1_hosts_roundtrip result=PASS duration=2s
+BGV_RESULT test1_hosts_roundtrip PASS
+[BGV] ITEM START test2_mount_bind_label_restore ts=1797677862
+BGV_SNAPSHOT test2 source_before sha=3f5b1ac3d972cbfbcaf58b40cfc10532dcaa394ef2beeb0b378aa0e612fcc6bf mode=644 ctx=u:object_r:shell_data_file:s0 lsZ=[-rw-r--r-- 1 root root u:object_r:shell_data_file:s0  77 2026-12-19 18:57 /data/local/tmp/bgv-1797677859-11435/mount_bind_src]
+[BGV] T2 source relabeled ctx=u:object_r:system_file:s0 (target=u:object_r:system_file:s0)
+BGV_SNAPSHOT test2 apply sha=3f5b1ac3d972cbfbcaf58b40cfc10532dcaa394ef2beeb0b378aa0e612fcc6bf mode=644 ctx=u:object_r:system_file:s0 uidgid=0:0 marker=yes lsZ=[-rw-r--r-- 1 root root u:object_r:system_file:s0  77 2026-12-19 18:57 /system/etc/hosts]
+[BGV] T2 cat /system/etc/hosts (apply):
+127.0.0.1 bgv-bind-1797677860-11575.invalid # bgv-bind-test-1797677860-11575
+[BGV] ROLLBACK test2 umount /system/etc/hosts
+BGV_SNAPSHOT test2 hosts_after_rollback sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0
+BGV_SNAPSHOT test2 restore restored_rc=0 restored_ctx=u:object_r:shell_data_file:s0 expected_ctx=u:object_r:shell_data_file:s0 mode=644 sha=3f5b1ac3d972cbfbcaf58b40cfc10532dcaa394ef2beeb0b378aa0e612fcc6bf
+[BGV] ITEM END test2_mount_bind_label_restore result=PASS duration=2s
+BGV_RESULT test2_mount_bind_label_restore PASS
+[BGV] ITEM START test3_idempotent_failure_branch ts=1797677864
+[BGV] T3 label_failure_branch=not_exercised rc=0 ctx=u:object_r:bgv_invalid_test_label:s0 (chcon accepted invalid context, restoring)
+[BGV] T3 mount_to_missing_target rejected rc=1 (good)
+BGV_SNAPSHOT test3 apply marker=yes sha=75738a871d54594abc6239dd567e33909f11b34772d622a650ca40d92df6695e mode=644 ctx=u:object_r:system_file:s0
+[BGV] ROLLBACK t3-first umount /system/etc/hosts
+[BGV] ROLLBACK t3-second no test bind present, nothing to umount (idempotent)
+[BGV] T3 rollback_first_rc=0 test_mount_after_first=no rollback_second_rc=0 test_mount_after_second=no
+BGV_SNAPSHOT test3 after_rollback sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0
+[BGV] ITEM END test3_idempotent_failure_branch result=PASS duration=2s
+BGV_RESULT test3_idempotent_failure_branch PASS
+[BGV] CLEANUP source_label restored=yes already ctx=u:object_r:shell_data_file:s0
+[BGV] CLEANUP tmp_removed=yes path=/data/local/tmp/bgv-1797677859-11435
+[BGV] ITEM START cleanup_resource_restore ts=1797677866
+[BGV] CLEANUP verdict mount=yes label=yes tmp=yes
+[BGV] ITEM END cleanup_resource_restore result=PASS duration=1s
+BGV_RESULT cleanup_resource_restore PASS
+[BGV] SUMMARY pass=4 warn=0 fail=0
+BGV_SUMMARY pass=4 warn=0 fail=0
+[BGV] OUTER inner_exit=0
+[BGV] ITEM START global_integrity ts=1797677867
+BGV_SNAPSHOT global after hosts_sha=425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 mode=644 ctx=u:object_r:system_file:s0 uidgid=0:0 hosts_mount_lines=0 test_mount_lines=0 capability=absent
+[BGV] ITEM END global_integrity result=PASS duration=0s
+BGV_RESULT global_integrity PASS
+[BGV] OUTER done inner_exit=0 global_integrity=1

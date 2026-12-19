@@ -1,0 +1,2302 @@
+[
+ {
+  "s": "IO 调度器只影响内核调度策略，不会改变分区内容。所有结果都在本次开机有效；",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "本页不写属性、不挂载分区、不修改 SELinux。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "点“重新读取”开始；读取会走现有 Root/Shizuku 通道。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "不可用：",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "已保存快照：\n",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "没有可恢复的快照。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "不可读/未使用",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "没有发现可直接读取 queue/scheduler 的块设备（或权限不足）。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": " · 预读 ",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "\n  可选：",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "已保存快照（可恢复）：\n",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "尚未保存快照；首次修改时会自动保存旧值。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "\n提示：",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "应用内存回收模板？",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n当前：",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "\n目标：swappiness=",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n写入后立即生效，只影响本次开机。首次修改会保存旧值；",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "写入后会回读，失败尝试恢复。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动应用模板",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "已应用",
+  "files": [
+   "PlatformTuneActivity.java",
+   "Tuner.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "未应用",
+  "files": [
+   "PlatformTuneActivity.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "，预读 ",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "选择块设备",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "调度器：",
+  "files": [
+   "PlatformTuneActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "预读：",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "该设备预读值不可读，为避免意外写入，暂不允许在此修改调度器",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "该设备当前调度器不可读，为避免意外写入，暂不允许修改预读",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "修改 ",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "当前：调度器=",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "，预读=",
+  "files": [
+   "PlatformTuneActivity.java",
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "目标：调度器=",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "只写该设备的 queue/scheduler 与 read_ahead_kb；会回读确认，失败尝试恢复。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "只影响本次开机。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动应用 IO 修改",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "恢复内存/IO 快照？",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "将写回本页保存的旧值：\n",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n只写本页记录的节点；每项回读，失败保留备份。",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动恢复快照",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "已恢复",
+  "files": [
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "（无）",
+  "files": [
+   "PlatformTuneActivity.java",
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "读取超时或没有返回；需要可用的 Root 通道",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "没有读到节点（",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "）；需要可用的 Root 通道",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "内存：swappiness=",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "swappiness 超出 0..200",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "vfs_cache_pressure 超出 0..1000",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "读取旧值失败；需要可用的 Root 通道",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "已写入并回读：swappiness=",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "。只影响本次开机，重启恢复内核默认。",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "写入后回读不一致（当前 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "）；已尝试恢复旧值 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "，请重新扫描确认。",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "设备名不合法",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "调度器名不合法",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "读取设备 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": " 失败；需要可用的 Root 通道",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "设备 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": " 不支持调度器 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "；可选：",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "已写入并回读 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "：调度器=",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": " KiB。只影响本次开机。",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "写入后回读不一致（",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "）；已尝试恢复旧值。",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "内存参数已恢复。 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "内存参数恢复回读不一致，保留备份。 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": " 已恢复。 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": " 恢复失败，保留备份。 ",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "没有可恢复的内存/IO 快照。",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": " 有失败项，请重新扫描确认。",
+  "files": [
+   "PlatformTuner.java"
+  ]
+ },
+ {
+  "s": "精确（可执行）",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "接近（不可执行）",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "中等（不可执行）",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "参考（不可执行）",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "无法解析当前内核 release；只能逐字比较 release，不能做版本区间估算。",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "完整 release 完全一致",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "本机记忆：",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "（成功 ",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "无法解析当前内核 release；不能做版本区间估算。",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "内置 profile 库为空；不能生成候选。",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "候选按接近度排序，只有“精确”候选允许执行；相近 profile 的 offset 不能套用。",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "SoC 字符串“",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "”不参与 profile 打分（内置 profile 未携带 SoC 字段），只用于人工核对。",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "内核主版本不同（",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "次版本不同（",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "），KMI 通常不兼容",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "次版本一致（",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "补丁号一致（",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "补丁号相差 ",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "Android 代际一致（android",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "Android 代际相邻（",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "次级构建号一致",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "次级构建号接近（相差 ",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "git 构建前缀相同 ",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": " 位",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "git 构建不同",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "不会生成新 offset：offset 来自内置且已校验的 profile。相近内核可能不可用，",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "强行套用可能 panic；本应用的执行入口仍只接受完整 release 精确匹配。",
+  "files": [
+   "ProfileMatcher.java"
+  ]
+ },
+ {
+  "s": "提权tools · 快捷控制",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "快捷控制",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "一个面板连接磁贴与悬浮球；所有写操作仍需确认。",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "当前未完成本机授权：只能查看，不能写入。请先到控制台完成两道门禁。",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "锁频台",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "自动化",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "未固定快捷功能",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "打开：",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "自动化与频率写入未启用。",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "本地自动化：",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "本地自动化：关闭",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "本地自动化：已开启，服务未运行",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "本地自动化：运行中，等待触发",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools 快捷控制快照\n",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "最高温度：",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "电池：",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "Root：未完成本机授权",
+  "files": [
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "本应用可恢复项：\n",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "摘要：",
+  "files": [
+   "RecoveryCoordinator.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "无法负责项（本次不会触碰）：\n",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "· （无）\n",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "恢复入口",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "已取消限时会话（原定 ",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "）；其 alarm 不再触发",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有尚未到期的限时会话",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道，未执行回滚；能力包记录保留",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "回滚没有返回结果",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "；已清除能力包记录",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "；本应用能力包记录已清除",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "；能力包记录保留，可稍后重试",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "回滚异常：",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "；记录保留",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道，未执行调频恢复；备份保留",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有 CPU/GPU 调频备份",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "调频恢复没有返回结果",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "；备份保留，可稍后重试",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "调频恢复异常：",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "；备份保留",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道，未执行 SELinux 恢复",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有 SELinux 快照；不主动放宽或收紧 SELinux",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "已调用 EngineGuard.restore，回读 SELinux=",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "，与快照一致",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "已调用 EngineGuard.restore，但回读 SELinux=",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "，与快照 ",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": " 不一致，无法确认成功",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "SELinux 恢复异常：",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "（需要 Root）",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "不负责：",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "未发现本应用 Root 引擎状态/心跳偏好（无需清理）",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "已清理 Root 引擎状态键（",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "）；未发现独立心跳偏好键，用户设置保持不变",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "清理 Root 状态偏好的提交失败；键仍保留",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "清理 Root 状态偏好异常：",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "没有本应用 rootd 配置，未运行",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "本应用 rootd 未运行或当前不可连接",
+  "files": [
+   "RecoveryCoordinator.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "已请求停止本应用 rootd，并回读确认不再响应",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "已请求停止本应用 rootd，但回读仍可连接；请稍后重试或重启设备",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "停止 rootd 异常：",
+  "files": [
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "外部 Root/Shizuku 管理器对本应用的授权（supersu/KernelSU/APatch/Magisk/Shizuku 设置页）",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "已加载的内核模块、模块启用/禁用状态与 /data/adb/modules 下的文件",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "未知的系统挂载、系统分区/OTA 修改及本应用未记录的快照",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "其他应用的偏好、数据与授权",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "重启后由内核重置的属性/调度值；本类不会主动重启设备",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "取消限时会话",
+  "files": [
+   "RecoveryPlan.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "回滚能力包属性",
+  "files": [
+   "RecoveryPlan.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "恢复 CPU/GPU 调频快照",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "按快照恢复 SELinux",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "清理本应用 Root 偏好",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "停止本应用 rootd 守护",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "恢复未完成：成功 ",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": " 项；失败项需人工核对，不能视为整体成功。",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "没有执行可用的恢复项：成功 0 项，跳过 ",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": " 项（可能没有快照或没有可用 Root 通道）。",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "部分完成：成功 ",
+  "files": [
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": " 项；跳过原因见逐项说明，不能视为全部恢复。",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": "恢复完成：成功 ",
+  "files": [
+   "RecoveryPlan.java"
+  ]
+ },
+ {
+  "s": " 项，失败 0 项，跳过 0 项。",
+  "files": [
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "跳过",
+  "files": [
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "可选联网",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "充电",
+  "files": [
+   "RiskTag.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "触发",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "终端",
+  "files": [
+   "RiskTag.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "调频",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "内存回收",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "能力包",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "APK 安装",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "一键恢复",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "启动守卫",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "会话",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "限时清理",
+  "files": [
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "packageName 为空",
+  "files": [
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "无法取得 APK 路径",
+  "files": [
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "无法创建 selfroot 目录：",
+  "files": [
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "生成 selfroot 配置失败",
+  "files": [
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "无法创建目录：",
+  "files": [
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "SHA-256 计算失败",
+  "files": [
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用 Root 通道",
+  "files": [
+   "RootBridge.java",
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "未指定通道",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "rootd 未配置或未连接",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "Shizuku shell su 不可用",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "未知通道",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "启动失败: ",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用 shell 通道",
+  "files": [
+   "RootBridge.java",
+   "ShizukuBridge.java"
+  ]
+ },
+ {
+  "s": "首选 Root 通道不可用，未执行也未重放",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "else echo 未知; fi",
+  "files": [
+   "RootBridge.java"
+  ]
+ },
+ {
+  "s": "RootDaemon 必须以 uid 0 运行，当前 uid=",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "selfroot 目录不存在：",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "appUid 无效",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "abstract socket 名无效",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "无法获取 selfroot 单实例锁",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "没有可用的 root socket listener",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "filesystem 和 abstract socket 都创建失败",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "无法删除旧 socket：",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "路径必须是绝对路径：",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "文件名不符合预期：",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "路径不在 selfroot 私有目录内：",
+  "files": [
+   "RootDaemon.java"
+  ]
+ },
+ {
+  "s": "当前进程 UID=",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": " 与 selfroot 配置 appUid=",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": " 不一致",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "无法读取服务端 SO_PEERCRED",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 服务端不是 uid 0（peer=",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 认证失败：",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 协议版本不一致",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "生成认证帧失败",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "生成 ping 帧失败",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "生成 exec 帧失败",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "解析 exec base64 失败",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "生成 stop 帧失败",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 未连接",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "请求帧过大：",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "响应帧大小非法：",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 连接已关闭",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 响应不是 JSON",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "selfroot 错误：",
+  "files": [
+   "RootDaemonClient.java"
+  ]
+ },
+ {
+  "s": "临时 Root（当前开机）",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "Root 可用（su）",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "GhostLock / KernelSU（profile 已精确匹配）",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "Shizuku shell su / 自建守护",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "应用自建 Root 守护",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "外部 su（完整 Root）",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "Shizuku / ADB（无内核 Root）",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "GhostLock profile 匹配，但未注入",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "未注入",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "已禁用",
+  "files": [
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "\n引擎：",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "\n内存：",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "\n刷新：",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "\n\n动作可能触发系统/授权提示；「清理并退出」只恢复 SELinux 并停自建守护，",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "已加载的内核模块仍需重启后才完全退出。",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "提权tools · ",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "Root 状态",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "临时 Root / SELinux / 内存状态与快捷清理",
+  "files": [
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "不支持",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "实验",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "上游",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "候选",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "实测",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "验证",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "报告",
+  "files": [
+   "Scheme.java"
+  ]
+ },
+ {
+  "s": "查看 Root 通道 / SELinux / 相关进程",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "查看近期 AVC 拒绝",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "导出最近 logcat（终端预览）",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "查看挂载与只读状态",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "查看 hosts",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "查看模块目录",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "重启 SystemUI（会短暂黑屏/界面重启）",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "会结束系统界面进程，系统通常会自行重启它；可能短暂黑屏或丢当前界面状态。",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "清空 logcat 缓冲区（高风险）",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "会清空系统日志缓冲区，可能影响事后排障；不可恢复。",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "用户录制/保存的任意命令",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "未命名脚本",
+  "files": [
+   "ScriptLibrary.java"
+  ]
+ },
+ {
+  "s": "无安全自动修复：仅建议，需人工按建议处理。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "只恢复本应用自己的记录，不碰模块/系统分区/SELinux policy。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "确认后由既有 RecoveryCoordinator 按固定顺序逐项处理本应用状态；不存在的快照或记录会跳过，",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "失败会逐项报告。它还会清理本应用 Root 引擎状态键（固定步骤，不属于额外自愈动作）。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "不执行任意 shell，不自动重试内核 exploit，不自动修改模块、系统分区或 SELinux policy；",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本页不新增自动重试循环或后台定时。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "暂无历史成功记录",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "历史成功 ",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "，最近成功 ",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本次原因没有安全自动修复，也没有本应用可恢复的快照/记录；请按建议人工处理。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "当前没有可执行的安全动作：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本次定位：",
+  "files": [
+   "SelfHealPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "安全动作（白名单，按成功记忆优先展示）：\n",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "当前可执行（需要确认）",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "当前不可执行（",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "\n  风险：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "；需要确认：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "\n  记忆：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "；对应本次原因",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "；映射步骤：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "安全动作：无。\n",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "按钮不可用：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "执行范围：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "将执行以下安全恢复（仅本应用自己的记录/快照）：\n",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "· （没有可执行的安全动作）\n",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "（风险：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "\n本次诊断原因：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "执行顺序：先恢复自动化基线（若上面列出），再由 RecoveryCoordinator 按固定顺序处理；",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "结果逐项报告，失败/跳过不会说成成功。\n",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "确认后才会执行；取消不产生任何改动。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "取消本应用自己的限时会话；其 alarm 不再触发。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "低：只影响本应用限时清理，不撤销外部管理器授权。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "按本应用记录把已写入的属性逐项恢复旧值，成功后清除能力包记录。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "低：只回滚本应用能力包记录并回读确认；需要 Root 通道。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "恢复自动化基线",
+  "files": [
+   "SelfHealPlan.java",
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "恢复自动化第一次写入前的 CPU/GPU 独立基线；成功后清除基线。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "低：只恢复本应用保存的调频基线并回读；需要 Root 通道。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "恢复 Tuner 备份",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "恢复本应用手动调频第一次修改前的 CPU/GPU 快照；成功后清除备份。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "低：只恢复本应用保存的快照并回读；需要 Root 通道。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "按快照恢复 SELinux Enforcing",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "仅当本应用 EngineGuard 快照为 Enforcing 时尝试恢复强制模式并回读确认；不修改策略。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "中：会切换 SELinux 强制状态并回读；不修改 SELinux policy，不主动放宽。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "停止本应用 rootd",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "停止本应用自己的 rootd 守护，并回读确认不再响应。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "低：只停止本应用自己的守护，不影响外部 Root 管理器授权。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本次原因有可执行的安全动作（需确认后执行）。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "只按本应用快照恢复 SELinux Enforcing；不修改 SELinux policy，也不关闭 SELinux。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "其他改动仍按人工建议处理。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "无安全自动修复，需人工按建议处理（SELinux 快照不可用：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "没有 Enforcing 快照或没有 Root 通道",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": " 建议：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": " 不要直接关闭 SELinux 或修改 SELinux policy。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": " 本类问题不在白名单内，不执行任意命令，不修改内核/挂载/SELinux policy/模块/系统分区。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": " 人工下一步：",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "已有本应用恢复记录",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "依据最近一次通道探测没有可用的 Root 通道；不会自动提权，需在现有向导/通道热备中重新探测",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "能力包记录来自上次开机，按现有规则不回滚；记录保留",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本应用没有 SELinux 快照",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本应用 SELinux 快照不是 Enforcing；不主动放宽 SELinux",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本机成功策略记忆：不可用（未读取到本机记忆）。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本机成功策略记忆：暂无成功过的引擎/profile；不联网、不新造策略。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本机成功策略记忆（只读复用，不自动执行）：engine=",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "未记录",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "，成功 ",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": " 次 / 失败 ",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": " 次，最近记录 ",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "；仅作人工优先核对参考，不联网、不改 profile/offset。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "状态机降级：当前通道=",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "；本应用 Root 通道最近记录=",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "不可用或未知",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "本机向导失败记录 ",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "降级重试只指重新探测/切换本应用已有通道（ChannelSupervisor/RecoveryCoordinator 既有逻辑），",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "不是对内核 exploit 的自动重试；本页不触发自动注入或重放。",
+  "files": [
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "安全恢复入口",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "安全恢复计划",
+  "files": [
+   "SelfHealRunner.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "没有已确认的安全恢复计划，未执行任何动作",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "安全恢复",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "执行前复查没有可执行的安全动作，未执行",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "恢复自动化基线没有返回结果",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "；基线保留，可稍后重试",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "恢复自动化基线异常：",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "；基线保留",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "本应用恢复",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "恢复入口没有返回结果",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "恢复入口异常：",
+  "files": [
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "没有可用的安全恢复计划",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "不在安全动作白名单内，已拒绝",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "当前计划没有这个动作，已忽略",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "当前不可执行：",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "安全恢复未完成：成功 ",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": " 项；失败项需人工核对，不能视为成功。",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "没有执行可用的安全动作：成功 0 项，跳过 ",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": " 项。",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": " 项；跳过原因见逐项说明，不能视为全部完成。",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "安全恢复完成：成功 ",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "原因结论：",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "执行结果：\n",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "· （没有执行任何动作）\n",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "固定步骤：",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "以上结果来自本应用快照/记录；未执行任意 shell，未修改模块、系统分区或 SELinux policy。",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "已写入本机安全日志（脱敏，不含日志原文/设备标识）。",
+  "files": [
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "selfroot 配置不是有效 JSON：",
+  "files": [
+   "SelfRootConfig.java"
+  ]
+ },
+ {
+  "s": "selfroot 协议版本不支持：",
+  "files": [
+   "SelfRootConfig.java"
+  ]
+ },
+ {
+  "s": "selfroot appUid/appGid 无效",
+  "files": [
+   "SelfRootConfig.java"
+  ]
+ },
+ {
+  "s": "selfroot 配置缺少必需字段",
+  "files": [
+   "SelfRootConfig.java"
+  ]
+ },
+ {
+  "s": "selfroot token 过短或为空",
+  "files": [
+   "SelfRootConfig.java"
+  ]
+ },
+ {
+  "s": "文件过大：",
+  "files": [
+   "SelfRootConfig.java"
+  ]
+ },
+ {
+  "s": "准备",
+  "files": [
+   "SelfRootSupport.java"
+  ]
+ },
+ {
+  "s": "缺少内嵌 ksud，联网下载并校验官方组件…",
+  "files": [
+   "SelfRootSupport.java"
+  ]
+ }
+]

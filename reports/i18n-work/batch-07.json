@@ -1,0 +1,2291 @@
+[
+ {
+  "s": "系统尚未允许本应用发送通知。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "请打开系统“应用信息/通知”设置，允许本应用的通知；",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "返回后再点一次“开启状态通知”。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "状态通知是可选的，不开启不影响 Root、诊断和能力包功能。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开设置，请手动到系统设置允许通知",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "恢复 SELinux 强制模式？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "将执行 setenforce 1；如果当前没有可用的 Root/shell su 通道，会失败并提示。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动恢复 SELinux",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已尝试恢复 SELinux 强制模式",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "清理痕迹并退出临时 Root？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "将停止本应用自建 Root 守护、恢复 SELinux 并按快照还原；已加载的 KernelSU/漏洞链需要重启才能完全退出，本应用不会自动重启设备。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已清理自建守护/SELinux 痕迹；KernelSU 需重启后完全退出",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "环境自检",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "安全/兼容评分 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只做本机静态检查；分数不是安全保证，Root 与临时 Root 都会降低评分。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未开启（较安全）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 天前）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未授权/未运行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools",
+  "files": [
+   "MainActivity.java",
+   "TextAssetActivity.java"
+  ]
+ },
+ {
+  "s": "v0.35.0 · 快照回滚 · 后台验证 · 边界定稿",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "✓ 签名校验通过 · ✓ 离线可用 · ✓ 仅 Root 统计 · ✓ 固定引擎白名单",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "✗ 非官方签名 · 危险功能已禁用",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前安装包签名与本应用官方证书不一致，可能被二次打包。危险功能已禁用；请从官方仓库/指定渠道获取安装包。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "尚未完成本机授权",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "首次同意不等于本机授权。在线搜索、检测 Root、模块/进程操作前，需要先完成逐设备授权。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "授权本机",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "查看安全、清理与设备环境",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "启动风暴提醒：请到安全与清理查看启动历史。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "我的固定",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "开始",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 引擎 / 模块 / 能力包 / 脚本",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "工具箱",
+  "files": [
+   "MainActivity.java",
+   "TabBar.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "系统硬件 / 日志 / 诊断 / 应用",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "安全与清理",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "设备指纹 / 环境 / SELinux / 清理",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "性能监视",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "CPU / GPU / 温度 / 电池趋势",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root/模块操作可能导致设备损坏、数据丢失或变砖；请只使用来源可信、能核对校验值的方案。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本机 · 安全 · 清理",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "首页只留高频入口；设备指纹、环境自检和清理操作都放在这里。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "完成逐设备授权后才能读取环境、检测 Root 与执行清理。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "设备指纹",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "复制指纹",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "分享报告",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎与方案中心，",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎与方案中心",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无 su",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无 Root",
+  "files": [
+   "MainActivity.java",
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "正在检测 Root，结果出来后自动刷新",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 待 Shizuku 授权",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "尚未检测 Root · GhostLock/自建守护主路径，兼容 KernelSU/APatch/Shizuku",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 可执行内置方案",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root（当前开机）· 可执行内置方案",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Shell Root（当前开机）· 受限执行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未获得 su · 检测到 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未获取 Root · 查看可用方案与兼容性",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "第 2 道门禁 · 逐设备授权",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "授权这台设备",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "完成首次同意后，才能识别本机。下面的授权只在“本机”生效；在线搜索、su 检测 Root、读取模块与进程都依赖它。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本机指纹",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "授权后：\n· 使用 su（由 Root 管理器弹窗授权）检测 Root、读取 /data/adb/modules 与相关进程；\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 在性能监视页使用 su 读取系统 CPU 等性能数据（首次会请求 Root 管理器授权）；\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 也可在性能监视页单独申请 Shizuku（ADB）权限读取 CPU；该权限由 Shizuku 管理器弹窗确认，不需要 Root；\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 方案索引会从公开数据源（如 GitHub）下载方案 Markdown，不会上传设备指纹；仅在你点击“搜索 GitHub”时，把由本机型号/代号/内核组成的可编辑搜索词发送给 GitHub 公开仓库检索（api.github.com）；\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 某个方案执行成功时，只把该方案的匿名哈希发送到公共计数服务以累加成功次数；不上传设备、账号或安装标识，计数服务仍会看到请求 IP；\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 按你的点击可运行内置临时 Root 引擎/下载对应公开方案以尝试提权；只处理当前开机内可热启动/热重启的模块，热重启前会确认；执行可能导致设备重启、内核 panic 或变砖，风险自担；\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 设备不属于您时，需由设备所有者本人知情同意，无需另签书面授权书。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "我确认这台设备归我所有，或已取得设备所有者的明确授权",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "我同意把本机型号/代号/内核（组成可编辑搜索词）发送给 GitHub 公开仓库检索（api.github.com），仅在我点搜索时发送",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "我理解第三方 Root/漏洞方案可能导致设备损坏、数据丢失或被植入恶意代码，会自行核对来源与校验值",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "方案成功时只匿名上传方案哈希计数，不上传设备、账号或安装标识；详见风险声明。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "同意并授权本机",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本机已授权",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权才能联网更新",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "请求失败：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "请输入机型、代号、内核或 loader",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在实时更新全部品牌方案…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已刷新全部品牌，共 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 条方案",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 个品牌更新失败，使用缓存）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "；匹配 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "搜索失败：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "数据更新于 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（本地缓存）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock/自建 Root 守护为主路径；KernelSU/APatch/Shizuku 为可选兼容 · 数据实时更新 · 执行风险自担",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本机：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 内核 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "品牌",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先选品牌，再查看该品牌的机型与临时 Root 方案。当前设备品牌置顶。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（本机）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "实时搜索全部品牌",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先完成本机授权，才能从公开源实时更新方案索引。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "输入机型 / 代号 / 内核 / loader。搜索会先从公开源刷新全部品牌索引，再在本机检索匹配。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "例如：Xiaomi 14 / 6.1.138 / GhostLock",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在更新全部品牌…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "实时搜索（刷新全部品牌）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "匹配结果（",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "仅显示前 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 条；请细化搜索词或进入对应品牌。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "更多导航与检索（Shizuku / KernelSU / GitHub 搜索）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "数据源：awesome-temporary-root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "方案索引来自公开项目，可能滞后或与本机完整内核不匹配；只对内核精确匹配的方案提供内置引擎执行。执行临时 Root 可能导致设备重启、内核 panic 或变砖，风险自担。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "成功时只上传由公开方案信息计算的哈希，用于累加网友自报成功次数；不上传设备、账号或安装标识，计数服务仍会看到请求 IP。自报计数可能重复或误报，不代表已独立验证。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "数据源：awesome-temporary-root · 打开即实时更新，失败回退本地缓存",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已显示本地快照，正在后台更新…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权，才能从公开源更新品牌方案。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "实时更新中…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "刷新当前品牌",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在实时更新该品牌方案…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "更新提示：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "机型与方案（",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有读到该品牌的方案；可刷新或打开数据源页面查看。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "打开该品牌数据源",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "状态是他人报告或上游 profile，不代表本机一定成功。仅与当前内核精确匹配的方案提供“下载并执行”（使用内置适配引擎）；其他方案可查看来源等待适配。执行临时 Root 可能导致设备重启、内核 panic 或变砖，风险自担。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 本机内核命中",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 上游 profile",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "构建 / 内核：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "上游 profile 仅表示内核候选，不代表已有实机成功证据。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "全网匿名自报成功：—（执行成功后显示）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 运行中…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载并执行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "来源",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "镜像",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "全网匿名自报成功：暂不可用",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "全网匿名自报成功：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "内置 Runtime 依赖",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "可用 · profile ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已匹配",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "不支持：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "GhostLock 内核引擎：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "官方 ksud 已缓存并校验",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "复用管理器 ksud",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未缓存；向导可联网下载并校验官方 ksud",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已准备（当前开机）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未准备；向导会在提权前自动准备",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "外部兼容：Shizuku ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未授权/可选",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 管理器 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 未检测到 KernelSU/APatch 管理器",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "准备/补齐依赖（ksud + selfroot）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "打开一键向导",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用依赖准备",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在准备 ksud / selfroot 依赖…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "依赖未齐全：无法下载或校验 ksud；请检查网络/GitHub 可达性",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "依赖已准备：ksud 已校验，selfroot wrapper 已生成",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 引擎",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在运行内置临时 Root 引擎（GhostLock direct）…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "更多导航与检索",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Shizuku / KernelSU 等通用导航与 GitHub 仓库检索；品牌方案在上一级",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先核对本机",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "型号：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n代号：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "判断：Bootloader 显示为已解锁，可考虑 Magisk/KernelSU/APatch 等需要改 boot 的路线；解锁通常清数据。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "判断：Bootloader 锁定/未知 —— 不要尝试修补 boot；优先按机型/内核匹配锁定 BL 的临时 Root 项目，或先用 Shizuku（ADB）做免 Root 的 shell 操作。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "公开项目导航（仅供参考）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "点击“打开”会在浏览器中打开第三方仓库；请自行核对机型/内核/许可证/校验值。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "在线检索 GitHub",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权，才能把查询发到 GitHub。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "授权本机并允许联网",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "搜索词默认由本机代号/型号组成，可编辑；仅在你点“搜索 GitHub”时把查询发送到 api.github.com。只检索公开仓库，不会下载或执行任何代码。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "搜索词，例如：代号 + root / GhostLock / DirtyFrag",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "搜索中…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "搜索 GitHub",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "结果（点“打开”查看仓库；不代表适用于本机）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "请输入搜索词",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "快捷关键词（只填入搜索框，还需点“搜索 GitHub”）：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只允许打开 https 链接",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开链接",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 已核验可用",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎自报结束，但未核验到可用的 Root 通道",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "上次运行未写回结果就被中断（可能重启/崩溃/被杀）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎结束，待核验 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "成功（Root 已核验）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎自报结束，但未核验到 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "上次运行被中断",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 运行账本：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本次开机已尝试 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 次；",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "上次开机尝试 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "上次：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "信号 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（126：文件不可执行/权限不足）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（127：找不到命令或解释器）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（255：工具报告的失败）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要可用的 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "运行前审计失败：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "还没有可用的模块开关备份",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前没有可用的 Root 通道，不能恢复",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先刷新模块列表再恢复",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未知时间",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "旧格式备份（v2 手工快照损坏后回退；不含版本元数据，可能来自旧版自动快照）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "旧格式备份（不含版本元数据，可能来自旧版自动快照）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "手工快照 v2",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "，保存时间：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只写入/移除 disable 标记；不会恢复模块文件；核心模块、已不存在的模块、版本已变化的模块会跳过。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "恢复后通常需要重启或热重启才会生效；临时 Root 冷重启会失效。继续？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有可恢复的模块变更",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "恢复模块开关快照？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "恢复 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 个",
+  "files": [
+   "MainActivity.java",
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "恢复被中断：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已恢复开关 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "，失败 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "应急配置备份",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "上次手工模块开关快照：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（v2，含版本元数据）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "v2 手工快照无法解析，建议重新备份；恢复时会回退旧格式备份（若存在，来源以确认框为准）。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只有旧格式模块开关备份：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（不含版本，建议重新备份）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "还没有备份。备份只记录各模块的启用/停用状态；不会备份或恢复模块文件。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "备份当前开关",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先刷新模块列表再备份",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已保存手工快照",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "恢复上次备份",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "手工快照不会被自动切换或运行前快照覆盖；恢复前先显示将修改/跳过清单。核心框架始终跳过；恢复只影响开关标记，不能修复已写坏的文件，也不能保证跨冷重启保留。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块更新检查（只读）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "读取已装模块的 updateJson，只下载小 JSON 并比较 version/versionCode；会访问各模块声明的 HTTPS 主机，显示来源主机/远端版本。不会下载 zipUrl、安装、修改模块或后台轮询。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在检查更新…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "检查已装模块更新（只读）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "最近安装回滚（本机记录）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "还没有“唯一新增模块”的成功安装记录。只有安装前后清单恰好新增 1 个 id 时才会记录；",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "更新/重装/不可见或多模块变化不提供猜测式回滚。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "最近成功安装：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n时间：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n只能卸载这个唯一新增的模块；不能恢复被覆盖的旧版本文件，也不能回滚更新。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n回滚后通常需重启才完全生效，本应用不会自动重启。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在回滚…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "回滚最近安装",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "清空记录",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "清空回滚记录？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只清除本机保存的“最近安装”记录，不卸载模块，也不影响模块文件。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要本机授权和可用的 Root/Shizuku 通道",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "回滚最近安装？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "将调用现有 ksud 卸载最近成功安装的模块：\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n· 只卸载这个本应用记录的唯一新增 id；不恢复旧版本文件。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n· 卸载通常不可撤销；核心保护模块会被拒绝。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n· 当前已挂载/进程不保证立刻退出，通常需重启。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动确认回滚",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "回滚完成",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "回滚未完成",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n模块：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块日志聚合（只读）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "从 logcat（最近 2000 行）或 dmesg 中按模块 id/名称过滤，显示匹配行和少量上下文；",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "不是模块私有日志，也不执行模块脚本。采集失败或没有匹配会明确说明。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "选择模块并查看日志",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先刷新模块列表，并确保有可用 Root 通道",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "选择模块（只读日志过滤）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "日志来源：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "logcat 最近 2000 行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要本机授权和可用的 Root 通道",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在采集并过滤 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "（固定只读命令）…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块日志（只读）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有返回结果。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "采集：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "成功",
+  "files": [
+   "MainActivity.java",
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "扫描 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 行；匹配 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 行（去重后 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "，重复 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "级别：错误 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " / 调试 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " / 未知 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "采集受限：结果可能不完整。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "输出因行数/单行上限被截断。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有匹配到该模块 id/名称；不表示模块没有问题或没有日志。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n限制：只过滤 logcat/dmesg 中包含 id 或名称的行；不读取模块私有日志文件，",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "不执行模块脚本；上下文窗口最多 ±1 行。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要可用的 Root/Shizuku 通道读取模块",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取模块并检查 updateJson（不下载）…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块读取：无返回",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块读取提示：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块读取：为空或无法读取（需要已授权的 Root/Shizuku shell su）。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n…已检查 16 个模块，其余含 updateJson 的模块本次省略。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前：version=",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "为这台手机判断临时 Root 路线，并说明怎么安全查看/启用模块。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "MIUI 主题扩展（me.purainity.miuithemeextension）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "检测中…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未安装",
+  "files": [
+   "MainActivity.java",
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "进程在/证据未确认",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "进程在/未应用",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已应用/守护未运行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "流程状态：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "步骤：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取 Root 与模块状态。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要可用的 Root（直接 su，或已授权的 Shizuku shell su）。达到 Root 后，超级引擎才会按顺序拉起白名单模块。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要已安装且启用的 zygisksu 与 zygisk_vector；KernelSU-Tuner / FreePPS 可选。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "后台热启动流程仍在执行中；请等待或重新检测回读，不要重复触发 Zygote 重启。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "白名单热启动模块及其必需要素均已通过证据回读，无需重复重启。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "将按顺序：zygisksu →（必要时）一次 Zygote 热重启 → zygisk_vector → KernelSU-Tuner → FreePPS；不会冷重启，临时 Root 保留。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 引擎不可用：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "请先完成本机授权并取得可用的 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要已安装且启用的 zygisksu 与 zygisk_vector",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "白名单热启动模块已全部就绪",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "热启动流程正在运行，请不要重复触发",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "运行前安全审计中（只读扫描白名单模块脚本/日志）…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "审计未完整完成：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "运行前安全审计未取得结果；继续仍可能运行未审计的脚本。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "发现 ",
+  "files": [
+   "MainActivity.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": " 条高风险项，请自行判断是否继续。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未发现高风险项；仍有 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 条提示。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未发现已知风险项。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "… 其余 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 条未显示\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "将按顺序执行：\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· Zygisk Next late-load（当前现有入口）\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 必要时单次热重启 zygote（不冷重启）\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "仅处理这四个白名单模块；未知模块、需要冷重启的模块（包括“签证/主题认证”若属此类）不会执行。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "热重启会短暂中断系统界面并关闭本应用；临时 Root 不会因此丢失。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "运行前审计 · 拉起热启动模块？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n继续？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "继续",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在启动热重启流程…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "启动失败：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 管理器提供的 libksud.so",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已校验的官方 ksud ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前开机已有的 ksud（",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载官方 KernelSU ksud",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护需要官方 KernelSU v3.3.2 的 ksud 可执行文件（",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 字节）。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "源代码：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "许可证：GPL-3.0\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只从 GitHub 官方地址下载，校验大小和 SHA-256；本应用不修改该文件。它只在之后你运行临时 Root 引擎时由自建守护调用，不会自动执行。继续会联网。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在下载官方 ksud…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "官方 ksud 已下载并通过大小/SHA-256 校验；下次运行临时 Root 引擎会使用自建守护。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载失败：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "ksud 下载失败",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载或校验失败，未替换任何文件。\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "可以稍后重试，或安装 KernelSU 系管理器后使用其 libksud.so。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "原因：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用 Root 注入",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本次开机已运行过临时 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前已有可用 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本次开机已经尝试运行临时 Root 引擎 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "同一开机周期重复触发内核漏洞链，存在内核崩溃、RCU stall 或硬重启风险（GhostRoot 等工具记录过同类事故）；本应用不会自动重试。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前已经检测到可用的 Root 通道。通常不需要再次运行漏洞链；重复运行可能破坏当前稳定的内核状态。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "只有在明确需要重新加载/重试且愿意承担重启或数据风险时才继续。仍要运行？",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "仍要运行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "准备自建 Root 守护",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前没有可用的 ksud。直接运行临时 Root 引擎可能只完成内核层提权，本应用仍无法通过自建守护持续管理模块。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "官方 KernelSU v3.3.2 ksud（6,976,520 字节，GPL-3.0）只从 GitHub 官方地址下载，校验大小与 SHA-256；下载不会安装任何 App，也不会自动执行。\n\n",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "源码：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "是否下载并继续？也可以选择仍然运行。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "下载并继续",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "仍然运行",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在运行内置临时 Root 引擎…（本次开机第 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎进程异常退出",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 引擎异常退出",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未知原因",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未运行：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎未启动",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎自报结束，正在核验 Root",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎已正常结束；正在核验 Root 状态…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 已匿名记录成功，当前全网 ",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": " 已检测到成功，但云端计数暂不可用。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎未正常完成：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "；建议至少等待约 1 分钟再试，或冷重启后重试。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自适应流程：探测设备 → 临时 Root → Root 管理器 → 拉起热启动模块。只允许已验证的热启动模块；本机操作前仍需确认。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自组织流程",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "先完成本机授权，超级引擎才能检测 Root、读取模块并执行热启动。",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已检测到临时 Root（当前开机，自建 Root 守护；不依赖 Shizuku）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已检测到临时 Root（当前开机，仅 shell 可用；模块可通过 Shizuku shell su 操作）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "仅 shell 通道可用，本应用未获直接 su（模块可通过 Shizuku shell su 操作）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已具备",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未检测到（需要临时 Root）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护（当前开机，无 Root 管理器）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本应用未获直接 su（Shizuku shell su）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未知 / 无管理目录",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 状态：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "Root 管理器：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "热启动模块：",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 引擎：检测中…",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 引擎：已适配当前内核（GhostLock direct，无需 Shizuku）",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 引擎：未适配（",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "缺少匹配 profile",
+  "files": [
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护：ksud 已就绪（",
+  "files": [
+   "MainActivity.java"
+  ]
+ }
+]

@@ -1,0 +1,1328 @@
+[
+ {
+  "s": "（未计算）",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n导出位置：getExternalFilesDir(\"",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n……另有 ",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": " 条未显示",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "先分析一个模块 ZIP",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "动作列表为空，不能导出可执行能力包",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "正在导出能力包 JSON（不会启用、安装或执行）…",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "已导出：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n未启用、未安装、未执行任何内容；需要用能力包页重新校验后再决定。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "已导出能力包 JSON",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "导出失败：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "动作列表为空，不能导出",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "无法创建应用缓存目录",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开所选文件",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "ZIP 超过 64MB 上限，未分析",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "updateJson 使用明文 HTTP；更新源/内容可被中间人替换。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "文件路径越出模块目录。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "preinit 在标准开机时、SELinux 之前以 root 执行；late-load 下又不执行，兼容与风险都很高。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块会把 initrc 注入 init.rc（late-load 不可用）；等同于早期系统级代码。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块携带内核模块文件；加载失败可能导致死机/不开机，且不能静态确认其行为。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "安装脚本是二进制或无法作为文本读取，无法审计安装阶段行为。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "一次性脚本（oneshot=1/true）缺少 action.sh；管理器可能无法正确执行。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本包含网络下载；需确认 URL、校验方式及下载后是否执行。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "base64 解码后直接交给 shell/eval 执行。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本执行 base64 解码；解码结果若被保存或执行，需人工确认。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "使用 xxd/openssl/zcat 等解码后交给 shell/eval 执行。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本使用 xxd/openssl/zcat 等解码/解压命令。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本使用 eval 执行动态字符串；可能用于混淆。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "关闭 SELinux（setenforce 0/permissive），显著降低系统防护。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本加载/卸载内核模块（insmod/rmmod/modprobe）。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本调用分区/镜像写入类工具（mkfs、flash_image、wipefs、sgdisk 等）。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块脚本调用 fastboot（正常模块不应需要）。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本对设备节点执行 wipe/erase/format。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "dd 直接写入设备节点：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "dd 写入受保护路径：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "dd 读写块设备。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本使用 dd；需确认源/目标及是否覆盖分区。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本以读写方式 remount 分区，可能破坏 verity/系统完整性。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "重定向写入受保护路径：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本写入内核 sysfs/procfs：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": " 写入受保护路径：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块脚本主动重启/关机；可能导致重启循环或临时 root 丢失。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模块脚本重启/停止 zygote；可能造成黑屏、反复重启或应用被杀。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "通过 setprop/resetprop 修改安全相关系统属性。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "敏感路径被读取/写入，且同一行出现网络工具；存在外传可能。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本接触敏感路径（密钥、系统配置或设备唯一数据）。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "脚本引用块设备路径 /dev/block。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "递归删除关键路径：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "递归删除重要目录：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "递归删除 /data/adb 下的特定路径：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "（常见于卸载清理，请确认）。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "递归删除共享/用户目录：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleSafety.java"
+  ]
+ },
+ {
+  "s": "模板超过 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "已拒绝导入（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "）：预期 SHA-256 与文件不一致。\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "签名状态：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "请核对预期哈希；未通过哈希校验的路线不会进入预览、演练或导出。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "\n文件 SHA-256：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "\n签名状态：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "标题：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " · 版本：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " · 载体：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "证据等级：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " · 风险：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "需要 Root：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " · 需要重启：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "（不可用）",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "来源（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " · sha256 未提供",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "内核要求：release=",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "前置条件（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "步骤（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "快照（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "回滚（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "监控（",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "无签名（仅模板/契约）",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "失败（签名无效或 keyId 不受信任）",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "未校验",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "✗ 已拒绝导入：预期 SHA-256 与文件不一致。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "未填写预期 SHA-256：只显示文件哈希，不阻止导入（仍会校验结构和签名）。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "✗ 预期 SHA-256 必须是 64 位十六进制；已拒绝演练/导出。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "✗ 与文件 SHA-256 不符（文件为 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "）；已拒绝演练/导出。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "正在生成步骤级推演报告…",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "正在后台采集只读事实并演练（不会执行任何命令）…",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "推演报告生成失败；请重新演练。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "推演报告已生成：条件 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " 项 · 步骤 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " 项 · 快照 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " 项 · 恢复点 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " 项 · 风险 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "。可导出供社区验证。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "v0.31 持久化编排器（仅契约/模拟，无执行器）\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "路线：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "… 其余项省略\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "尚无持久化路线 Dry-Run 记录。\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "持久化路线诊断读取失败：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "采集事实（只读）：\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· 采集异常：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "（其余事实按未知处理）\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "未采集到",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· 内核版本：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "未推导出",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· 补丁状态：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "· 通道（缓存，不重探）：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "不可读（按未知处理，不当作未安装）\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "可读，共 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " 个目录",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "无已确认存在的目标文件\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "逐项结果：\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": " → 下一步：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "正在导出模板 JSON（不会安装或启用）…",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "无法创建目录 ",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "只写出 JSON 模板；不会安装、启用或执行，也不会改动系统。\n\n文件：\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n如需复签，参见 docs/PERSIST_ROUTES.md；",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "签名公钥固定在 APK 内，不读取路线自带公钥。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "已导出模板（不安装）：\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "已导出模板 JSON",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "\n没有生成文件；不会安装、启用或改动系统。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "生成报告文本失败：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "拒绝导出：路线 id 或时间戳未通过文件名白名单校验。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "正在写出推演报告（本地文件，不发送、不联网）…",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "步骤级推演报告已写出（仅推演，不执行，未真机验证）。\n\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n报告已脱敏：不含 boot_id 原值、通道探测 detail、",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "已安装模块列表或其它设备标识。\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "只写到应用外部文件目录，不会自动发送、不联网、不执行路线。",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "已导出推演报告（社区验证用）：\n",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "已导出推演报告",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "导出推演报告失败：",
+  "files": [
+   "src/com/dsh/perf/root/PersistActivity.java"
+  ]
+ },
+ {
+  "s": "）必须是绝对安全路径（禁止 ..、//、反斜杠与控制字符）",
+  "files": [
+   "src/com/dsh/perf/root/PersistRoute.java"
+  ]
+ },
+ {
+  "s": "）必须是合法模块 id（1-64 位字母数字._-）",
+  "files": [
+   "src/com/dsh/perf/root/PersistRoute.java"
+  ]
+ },
+ {
+  "s": "）只允许 CLEAN|SAFE_MODE|ANY",
+  "files": [
+   "src/com/dsh/perf/root/PersistRoute.java"
+  ]
+ },
+ {
+  "s": "）只允许 REQUIRED",
+  "files": [
+   "src/com/dsh/perf/root/PersistRoute.java"
+  ]
+ },
+ {
+  "s": "小米 / Redmi / POCO",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "小米",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "红米",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "三星 Samsung",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "三星",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "欧珀",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "爱酷",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "一加 OnePlus",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "一加",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "真我 realme",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "真我",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "荣耀 HONOR",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "荣耀",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "华硕 ASUS",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "华硕",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "HMD / 诺基亚",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "诺基亚",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "其他品牌",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "摩托罗拉",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "联想",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "索尼",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "华为",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "红魔",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "努比亚",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "夏普",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "其他设备",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "魅族",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "亚马逊",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "英伟达",
+  "files": [
+   "src/com/dsh/perf/root/SchemeBrand.java"
+  ]
+ },
+ {
+  "s": "未知品牌",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "加载失败：",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "后台线程不可用",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "网络无响应",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "返回内容为空",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "文档超过单文件缓存上限 ",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "API 未返回 base64 内容",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "API 内容解码为空",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "API 文档超过单文件缓存上限 ",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "联网成功但缓存写入失败（当前显示的是刚拉取的内容）",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "源站 raw",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "镜像 jsDelivr",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "源站 raw：未解析到方案（页面结构可能变化）",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "源站 raw：",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；镜像 jsDelivr：未解析到方案（页面结构可能变化）",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；镜像 jsDelivr：",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；GitHub API：未解析到方案（页面结构可能变化）",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；显示内置方案快照（离线）",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；缓存不可用：",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；无本地缓存",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "；内置快照不可用：",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "刷新失败：",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "刷新被中断",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "内置快照没有可解析的方案",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "无法访问应用文件目录",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "读取本地缓存失败",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "本地缓存没有可解析的方案",
+  "files": [
+   "src/com/dsh/perf/root/SchemeIndex.java"
+  ]
+ },
+ {
+  "s": "(?i)\\[(?:source|来源)[^\\]]*\\]\\([^)]*\\)",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "机型",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "设备",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "状态",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "代号",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "构建",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "加载",
+  "files": [
+   "src/com/dsh/perf/root/SchemeParser.java"
+  ]
+ },
+ {
+  "s": "拒绝包含可疑字符的 SEPolicy 语句：只允许 allow/dontaudit/neverallow 等常规语法",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "没有有效的 SEPolicy 语句",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "一次最多检查 12 条规则",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "本机没有 ksud sepolicy 工具，无法检查",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "检查调用失败（第 ",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": " 条检查失败",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": " 条规则语法解析通过（未校验类型/权限是否有效；未应用；本机不做 live policy apply）",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "仅实验性 / unknown",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "未探测",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "会话挂载",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "独立 root helper 私有 mount namespace；其他应用和本应用进程均不可见（检测需 nsenter）",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "临时属性",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "持久化",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "禁止 persist.* / -p；仅内存属性",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "应用策略",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "不执行；全局 live policy 无会话级回滚",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "策略哈希",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "未读取",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "属性项",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "真实隐藏",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "helper 私有 namespace 已应用",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "隐藏作用域",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "仅 helper/nsenter；包名/全局挂载不隐藏",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "检测分",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": "见反检测自检",
+  "files": [
+   "src/com/dsh/perf/root/SessionSpoofManager.java"
+  ]
+ }
+]

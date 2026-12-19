@@ -1,0 +1,10 @@
+AEV_BASE hosts_sha 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+AEV_BASE hosts_mode 644
+AEV_BASE hosts_ctx u:object_r:system_file:s0
+AEV_BASE hosts_mount_lines 0
+AEV_BASE test_mount_lines 0
+AEV_BASE capability absent
+AEV_BASE package_perms d44cdf44d5892334da18a681000f0e288802023befea9154e1485ca24e4f2d68
+AEV_BASE package_installed 1
+AEV_BASE apk_sha 35facbefef0a6a50b10ad46e9cafeca699141b8484fd78e2acdd3c17a40a3f48
+AEV_BASE apk_path /data/app/~~vBB02GpjpV8y-tVayKkjYA==/com.dsh.perf.root-VKKUEJ-2tGX2GMOCcWmcuA==/base.apk

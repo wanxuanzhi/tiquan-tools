@@ -1,0 +1,2342 @@
+[
+ {
+  "s": "设备信息：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【GPU 频率】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "GPU 频率：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【本地自动化】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "本地自动化：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【会话伪装 / 反检测】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "会话伪装：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "已安装=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "，本应用权限=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "，UserService就绪=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "读取失败：",
+  "files": [
+   "DiagnosticsSummary.java",
+   "PlatformTuner.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "【Root / 通道】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "直接 su / Root 管理器探测：未主动触发（避免在未授权/已拒绝的设备上弹出管理器授权框；请先在首页“检测 Root”）。",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "可用（当前开机）",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护=不可用（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护：尚未准备配置（未运行过带 ksud 的引擎）",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "自建 Root 守护：检查失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "本机授权标记=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "临时 Root 引擎账本：state=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "，本 boot 尝试=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "本地启动历史条数=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "（仅保留本地；不做后台 Root 自动启动）",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "最近启动记录：bootCount=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "本机状态读取失败：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "通道热备主通道=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "通道热备：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "启动守卫：连续失败=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "；建议安全模式=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "（仅建议，不自动禁用模块）",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "启动守卫：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "触发任务：充电=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "；过温=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "；最近结果=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "触发任务：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "AI 增强（可选）：enabled=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "（诊断摘要不包含接口、Key 或调用原文）",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "AI 增强：读取失败（",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【模块】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "模块状态：未主动读取（诊断摘要不发起 su/Shizuku 授权；请先在首页检测 Root，再到模块页查看）。",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【工具箱】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "已抓取日志文件数=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "应用清单：未主动读取（避免触发系统“获取已安装的应用信息”询问；可在工具箱 → 应用管理中按需查看）。",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "工具箱摘要读取失败：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "说明：诊断摘要仅本地生成；如要分享，请自行检查其中可能包含的型号/版本/模块名等信息。",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "诊断摘要生成失败：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "；服务：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "；基线存在：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "规则：息屏→省电=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "，高温→均衡=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "，游戏→性能=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "，充电→省电=",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "本地规则建议：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "本地规则建议：无",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【本地规则分析 · 离线】\n\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "设备：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "路线判断：\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "· Bootloader 显示为已解锁：优先考虑 Magisk / KernelSU / APatch 这类需要改 boot 的 Root 方案；注意解锁通常清空数据。\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "· Bootloader 为锁定/未知：不要尝试修补 boot；优先查按机型、内核版本匹配的临时 Root 项目，或先用 Shizuku（ADB）做免 Root 的 shell 级操作。\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "· Root 状态尚未检测：在「模块」页检测；检测前需要先授权本机。\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "· 已检测到 Root（管理器：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "）。可查看模块；启停模块通常需要重启，临时 Root 重启后会失效。\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "· 尚未检测到 Root。取得临时 Root 后回到本页刷新，再用模块功能。\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "· 已读取 ",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": " 个模块：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": " 等",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n下一步：\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "1. 到「方案」页在线检索本机代号/内核关键词，核对项目的 uname -r 白名单与构建号；\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "2. 只打开来源明确、有校验值的公开项目；不要直接运行来源不明的二进制；\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "3. 任何提权前先备份并确认设备归属与授权；临时 Root 与热启动模块仅在当前开机有效，冷重启会失效。\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n说明：离线规则不联网，不掌握最新机型支持情况；方案索引与临时 Root 引擎按你的点击执行，风险自担。",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "模型接口地址无效：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "请先填写模型接口地址（Base URL）。",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "为这台手机判断可用的临时 Root 路线，并说明如何安全地查看/启用模块。",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "尚未检测",
+  "files": [
+   "Engine.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已检测到 Root（",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "未检测到 Root",
+  "files": [
+   "Engine.java",
+   "RootStatusCenter.java"
+  ]
+ },
+ {
+  "s": "设备信息：\n",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n\nRoot 状态：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n模块列表：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "（未读取/无）",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n\n公开项目清单（仅作候选，不代表适用）：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n\n问题：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "你是安卓临时 Root 与模块管理助手。基于给定设备信息与公开项目清单，",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "给出可能路线、必须核对的兼容性条件（内核版本/构建号/页大小/KMI/SELinux 等）、风险与下一步，",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "优先引用清单里的项目名与链接。不要生成可直接执行的漏洞利用代码，",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "不要建议在未获授权设备上操作；不确定就明确说不确定。用中文分点简洁回答。",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "【联网模型诊断 · ",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "请填写至少一个模型名（多个用英文逗号分隔）。",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "联网诊断失败：",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "无响应内容",
+  "files": [
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "强制",
+  "files": [
+   "EngineGuard.java",
+   "IsolationAudit.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "宽容",
+  "files": [
+   "EngineGuard.java",
+   "IsolationAudit.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "SELinux 快照：",
+  "files": [
+   "EngineGuard.java"
+  ]
+ },
+ {
+  "s": "启动 ID 快照：",
+  "files": [
+   "EngineGuard.java"
+  ]
+ },
+ {
+  "s": "快照时间：",
+  "files": [
+   "EngineGuard.java"
+  ]
+ },
+ {
+  "s": "引擎与模块",
+  "files": [
+   "EngineHubActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "从注册表读取 · 新功能只增加条目，不撑高控制台",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": "个已注册功能 · 可按组折叠 / 全局搜索",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": "搜索全部功能、风险、权限或分类",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": "找到 ",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": " 个匹配功能",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": "点击分组展开；长按卡片设置固定/磁贴/启停",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": "没有匹配的功能。",
+  "files": [
+   "EngineHubActivity.java"
+  ]
+ },
+ {
+  "s": "未触发",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用一键提权",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "一键提权向导",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "状态机：检测匹配 → 准备 → 快照 → 注入 → 校验 → 授权确认 → 回滚/清理；每步有超时与失败记录，注入不自动重试。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "流程",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "① 检测与匹配：等待开始…\n② 准备：等待检测\n③ 快照：等待\n④ 注入：等待确认\n⑤ 校验：等待\n⑥ 授权：等待\n⑦ 回滚/清理：未触发",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "推荐与探测",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "正在探测可用引擎…",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "自适应候选 profile（只读）",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "正在按内核版本与本机成功记忆排序…",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "实时日志",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "一键执行",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "重新检测",
+  "files": [
+   "EngineWizardActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在探测 GhostLock、Shizuku/ADB 与当前 Root 通道…",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "① 检测与匹配：探测中…\n② 准备：等待检测\n③ 快照：等待\n④ 注入：等待确认\n⑤ 校验：等待\n⑥ 授权：等待\n⑦ 回滚/清理：未触发",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "没有探测结果。\n",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "\n没有可用引擎；请检查 Shizuku 授权或内核 profile。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "\n推荐：当前已有临时 Root，不重复执行注入。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "\n推荐：GhostLock（临时 Root，高风险，重启失效）。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "\n推荐：Shizuku/ADB 降级通道（不执行内核注入，可去工具箱/终端使用）。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "① 检测与匹配：完成（",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "无可用引擎",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "）\n② 准备：等待确认\n③ 快照：等待\n④ 注入：等待确认\n⑤ 校验：等待\n⑥ 授权：等待\n⑦ 回滚/清理：未触发",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取内置 profile 索引或解析当前内核。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "当前已有临时 Root",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "没有可执行的临时 Root 引擎",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "当前开机已经检测到 shell su 临时 Root，不建议重复执行漏洞链；可以直接使用终端/模块。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "当前没有精确匹配的 GhostLock profile。Shizuku/ADB 只能作为 shell 降级通道，不能执行内核注入。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "去工具箱",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "确认一键提权？",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "将执行内置 GhostLock/KernelSU late-load 链，可能触发内核 panic、硬重启、热重启或数据丢失；临时 Root 仅当前开机有效。\n\n",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "执行前会保存 SELinux/启动快照；失败后会尝试恢复 SELinux 和清理残留。\n\n",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "如果缺少 ksud，本应用会联网下载官方 ksud 并做 SHA-256 校验，再准备本机 selfroot wrapper；",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "不要求你先安装 KernelSU 管理器。\n\n",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "若设备上已有 Root 或本次开机已运行过同一引擎，重复执行风险更高。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动开始执行",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "进行中（第 ",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": " 次）",
+  "files": [
+   "EngineWizardActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "[状态机] ",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 状态机异常：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "引擎不再可用",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "profile 已变化，需重新检测",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "引擎仍可用",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "执行前快照/准备完成",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "准备或快照失败",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "SELinux 与启动快照已刷新",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "快照保存失败",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[kernel] 基线：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": " 个内核日志源可读",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "，注入期间内核脉冲监控未生效",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[kernel] 发现注入后新出现的致命信号：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "内核脉冲发现注入后新出现的致命异常",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "，已请求引擎取消；实际停止/回滚结果以本次清理为准",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "；引擎不支持中途取消，只能等本次注入返回后标记失败并清理",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "\n本次没有可读的内核日志源。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "引擎异常退出，未返回结果",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "已取消",
+  "files": [
+   "EngineWizardActivity.java",
+   "GhostLockEngine.java",
+   "GhostRoot.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎超时",
+  "files": [
+   "EngineWizardActivity.java",
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "没有可校验的成功注入结果",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "Root 已核验",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "未核验到 Root",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "本应用 Root 通道确认可用（不向其他 App 授权）",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "Root 通道确认失败",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "未知状态",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "步骤异常：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 流程完成：临时 Root 保留到重启，无需回滚",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 未进入注入阶段，无需回滚",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 已尝试恢复 SELinux 并清理残留",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[诊断] 规则库加载失败：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "状态机异常退出，未确认清理结果",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 状态机异常退出；请重新检测后再操作",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "未执行",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "清理失败：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "无需回滚（临时 Root 保留到重启）",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "未进入注入阶段，无需回滚",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "已尝试恢复/清理",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 结果：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "临时 Root 校验通过",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "未通过",
+  "files": [
+   "EngineWizardActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "[wizard] 失败阶段：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[诊断] 定位：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": " 条规则命中）",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[诊断] 建议：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[诊断] 下一步：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[记忆] 已记录本机成功路径：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[记忆] 已记录本机失败路径；下次排序会参考",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[降级] 已结束本次内核注入；可用 Shizuku/ADB 通道继续终端/日志/只读模块。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[降级] 没有可用的 Shizuku/ADB 通道；保持安全清理并退出。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[自愈] 相近 profile 不会自动套用，也不会自动重试注入；核对诊断后再由你确认下一次操作。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "[流程] 一次运行只执行一次；要再次操作请先点“重新检测”。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n本次流程",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "已结束",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "失败并已清理",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "；请点“重新检测”后再决定下一步。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "已降级：Shizuku / ADB 通道",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "本次内核注入流程未通过，已完成安全清理与本地诊断。\n\n",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "Shizuku/ADB shell 通道可用，可继续使用终端、日志和只读模块；",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "它不提供内核 Root。\n\n",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "不会自动重试内核注入，也不会套用相近 profile。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "要重试请先点“重新检测”。",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "留在此页",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "打开工具箱",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "① 检测与匹配",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "② 准备",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "③ 快照",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "④ 注入",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "⑤ 校验",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "⑥ 授权",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "：等待",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "：未执行",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "⑦ 回滚/清理：",
+  "files": [
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "快捷控制中心",
+  "files": [
+   "FeatureBuiltins.java",
+   "QuickCenterActivity.java",
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "快捷",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "磁贴与悬浮球共用的小面板：实时频率/温度、四档预设、锁频台、自动化与清理。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "Root (su)（应用预设时）",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "息屏省电、游戏性能、高温均衡、充电降温；前台服务，MetricBus 采样，写前备份。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "Root (su) · 通知（前台服务）",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "超级引擎",
+  "files": [
+   "FeatureBuiltins.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎与方案",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "查看可用 Root 引擎、兼容性和一次性执行入口。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "引擎",
+  "files": [
+   "FeatureBuiltins.java",
+   "TabBar.java"
+  ]
+ },
+ {
+  "s": "Root 或 Shizuku",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "模块与进程",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "查看 /data/adb/modules 与相关进程，启用/停用模块前先保存状态快照并回读。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "调校",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "读取当前 CPU 簇与 GPU 频率，四档预设、写前备份、写后回读和一键恢复。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "内存回收与 IO",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "swappiness、cache pressure、ZRAM 与块设备调度器/预读；写前备份、可恢复。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "能力包（本地 JSON）",
+  "files": [
+   "FeatureBuiltins.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "扩展",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "本地 JSON 清单，严格白名单校验，只执行属性和调度节点，逐项回滚。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "Root (su)（执行时）",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "脚本库",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "模板与自定义脚本，执行前展示内容和高风险提示，统一滑动确认。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "Root (su) 或 Shizuku",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "Phoenix 通道热备",
+  "files": [
+   "FeatureBuiltins.java",
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "安全与守护",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "可选前台守护，按 rootd → shell su → su 探测/切换，记录心跳与死亡原因。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "通知权限（可选）",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "启动守卫与一键恢复",
+  "files": [
+   "FeatureBuiltins.java",
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "记录启动稳定性；连续失败只给安全模式建议，一键恢复只还原本应用记录的状态。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "隔离面只读自检",
+  "files": [
+   "FeatureBuiltins.java",
+   "SettingsActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "诊断",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "只读检查 su/管理器路径、挂载、属性和 SELinux；临时伪装/隐藏在独立的会话伪装功能中。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "无新增权限",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "离线诊断矩阵",
+  "files": [
+   "FeatureBuiltins.java",
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "粘贴 dmesg/logcat/SELinux/引擎日志，用内置规则矩阵离线定位问题。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "显示主题",
+  "files": [
+   "FeatureBuiltins.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "界面与 AI",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "纯黑 OLED、高对比度、应用内字号与中英外壳；不改系统主题。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "AI 诊断增强",
+  "files": [
+   "FeatureBuiltins.java",
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "可选 OpenAI 兼容接口，每次发送前展示内容并确认，默认关闭。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "网络（可选）",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "会话挂载 / OverlayFS",
+  "files": [
+   "FeatureBuiltins.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "会话伪装",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "仅在独立 root helper 的私有 mount namespace 内临时挂载白名单 hosts、/system/etc 与 /vendor/etc；其他应用和本应用进程不可见；退出或超时自动卸载。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "ro.* 属性伪装",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "白名单 ro.* 仅用 resetprop -n 临时改内存值；保存旧值、回读校验、退出/超时恢复；禁止 persist.*。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "SELinux 策略微调（仅检查）",
+  "files": [
+   "FeatureBuiltins.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "KernelSU 的 sepolicy apply 会立即修改全局策略，无法可靠按会话撤销；本机只做 check 语法解析，不验证类型/权限、不执行 apply，保持 Enforcing。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "反检测自检（本地）",
+  "files": [
+   "FeatureBuiltins.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "只读检查 su、Root 管理器、模块、挂载、属性、包名；逐项打分，并支持在本会话 helper 私有 namespace 内白化 su/数据目录 + 内存属性的真实隐藏/恢复对比。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "开源与构建审计",
+  "files": [
+   "FeatureBuiltins.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "关于",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "APK/证书哈希、第三方许可证、安全策略和构建说明。",
+  "files": [
+   "FeatureBuiltins.java"
+  ]
+ },
+ {
+  "s": "只读",
+  "files": [
+   "FeatureMeta.java",
+   "RiskTag.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "临时提权",
+  "files": [
+   "FeatureMeta.java",
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "系统修改",
+  "files": [
+   "FeatureMeta.java",
+   "RiskTag.java"
+  ]
+ },
+ {
+  "s": "实验性",
+  "files": [
+   "FeatureMeta.java",
+   "FeatureUi.java",
+   "RiskTag.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "其他",
+  "files": [
+   "FeatureMeta.java"
+  ]
+ },
+ {
+  "s": "已停用",
+  "files": [
+   "FeatureUi.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用该功能",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "该功能已停用，可在引擎中心启用",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "当前设备不可用",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "打开失败",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "无需 Root",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "权限",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "依赖",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "安全",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "执行前快照 · 写后校验 · 失败回滚",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "只读/无系统写入",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "固定",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "已固定到首页",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "未固定，自动收纳",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "取消固定",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "固定到首页",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "已取消固定",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "取消快捷固定",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "固定到快捷面板",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "已取消快捷固定",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "已固定到快捷面板",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "停用这个功能",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "启用这个功能",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "停用功能？",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "只会从首页固定条/引擎中心隐藏该功能，不会自动撤销已写入的系统设置。",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "向右滑动停用",
+  "files": [
+   "FeatureUi.java"
+  ]
+ },
+ {
+  "s": "已自动开启悬浮球",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "悬浮球创建失败，请确认已允许“显示在其他应用上层”",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "提权tools 状态悬浮球，点按展开，长按或上滑打开快捷控制",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "会话状态",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "Root：读取中…",
+  "files": [
+   "FloatingBallService.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "引擎：…",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "内存 / 温度读取中…",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "打开",
+  "files": [
+   "FloatingBallService.java",
+   "MainActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "刷新",
+  "files": [
+   "FloatingBallService.java",
+   "RootStatusNotifier.java"
+  ]
+ },
+ {
+  "s": "清理",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "关闭悬浮球",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "省电",
+  "files": [
+   "FloatingBallService.java",
+   "ToolboxActivity.java",
+   "Tuner.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "性能",
+  "files": [
+   "FloatingBallService.java",
+   "ToolboxActivity.java",
+   "Tuner.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "脚本",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": " · 温度 ",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": " · 电池 ",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "引擎：",
+  "files": [
+   "FloatingBallService.java",
+   "MainActivity.java",
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "未检测",
+  "files": [
+   "FloatingBallService.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开确认页",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "提权tools 悬浮球",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "显示内存/温度与状态，点按悬浮球展开",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "停止悬浮球",
+  "files": [
+   "FloatingBallService.java"
+  ]
+ },
+ {
+  "s": "悬浮球",
+  "files": [
+   "FloatingBallService.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "内置 GLK1 profile 精确匹配；仅当前开机有效，不写分区，重启失效。",
+  "files": [
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "临时 Root",
+  "files": [
+   "GhostLockEngine.java",
+   "MainActivity.java",
+   "RootStatusCenter.java",
+   "TempRootEngine.java"
+  ]
+ },
+ {
+  "s": "当前内核已精确匹配内置 profile",
+  "files": [
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "注入",
+  "files": [
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "启动 GhostLock 内核引擎…",
+  "files": [
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "引擎异常退出",
+  "files": [
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "引擎未启动：",
+  "files": [
+   "GhostLockEngine.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "引擎自报完成，正在校验 Root",
+  "files": [
+   "GhostLockEngine.java"
+  ]
+ },
+ {
+  "s": "引擎退出码 ",
+  "files": [
+   "GhostLockEngine.java",
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "需要 Android 12（API ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "）或更高版本（当前 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "仅支持 arm64-v8a 主 ABI（当前 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "无法读取当前内核版本；内置 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 个 GhostLock profile",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内核不匹配：当前 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 不在内置的 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 个 GhostLock profile 中",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 缺失（",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "无法读取当前内核版本；仅支持 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 缺失或格式无效",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 与本应用不匹配",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 校验失败（文件可能被篡改）",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内核不匹配：仅支持 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "（当前 ",
+  "files": [
+   "GhostRoot.java",
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取当前内核版本",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 不在内置的旧版 profile 中",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 不可用：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 头部 release 不一致",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 资产不可用（",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 索引校验失败（文件可能被篡改）",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 索引无效：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "profile 索引为空",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "profile 索引第 ",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 行应有 3 列（release、asset、sha256）",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 行 release 无效",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 行 asset 无效",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 行 sha256 无效",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": " 行 release 重复：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 元数据缺失",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 过大（",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 校验值无效（",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 校验失败（文件可能被篡改）：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 格式无效：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置 GhostLock profile 头部 release 与索引不一致：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "未执行：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "未执行：已有一次临时 Root 正在运行",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "已有一次运行",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "已取消，未启动引擎",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "内置临时 Root 引擎校验失败（文件可能被篡改）",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "指定的 ksud 不存在，忽略：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "启动 native：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "未发现（最多到 uid 0）",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "无法启动 native 引擎：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "写入 profile 到 stdin 失败：",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "执行超时，正在终止引擎",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "已取消，正在终止引擎",
+  "files": [
+   "GhostRoot.java"
+  ]
+ },
+ {
+  "s": "超时（",
+  "files": [
+   "GhostRoot.java"
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+# global baseline diff
+apk_path: /data/app/~~wKi1nRYaeDG9D32JkTa0pA==/com.dsh.perf.root-P9ZoK1_-g2zsSfu2O2s2Vg==/base.apk -> /data/app/~~wKi1nRYaeDG9D32JkTa0pA==/com.dsh.perf.root-P9ZoK1_-g2zsSfu2O2s2Vg==/base.apk
+apk_sha: 06f4b7f5caedfc8723d18fa49b8b79f38b25e3652f9f827c37ebf939a482aee9 -> 06f4b7f5caedfc8723d18fa49b8b79f38b25e3652f9f827c37ebf939a482aee9
+capability: absent -> absent
+hosts_ctx: u:object_r:system_file:s0 -> u:object_r:system_file:s0
+hosts_mode: 644 -> 644
+hosts_mount_lines: 0 -> 0
+hosts_sha: 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4 -> 425c3e713d5bae19b031bc8639c20c6a23e311a54647ba1824cbf45969a11ff4
+package_installed: 1 -> 1
+package_perms: d44cdf44d5892334da18a681000f0e288802023befea9154e1485ca24e4f2d68 -> d44cdf44d5892334da18a681000f0e288802023befea9154e1485ca24e4f2d68
+test_mount_lines: 0 -> 0
+changed_count=0

@@ -1,0 +1,2488 @@
+[
+ {
+  "s": "你是本地日志诊断的复核助手。用户会给出手机/内核摘要、本地规则诊断结果和一段已脱敏日志。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "请指出可能遗漏的失败原因、需要补充的证据和下一步排查顺序，优先给只读、可撤稿的步骤；",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "不要生成可直接执行的漏洞利用代码，不要建议绕过安全检测，不确定就明确说不确定。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "回答用中文、简洁分点；用户本地诊断结果是主要依据，你只能作为复核建议。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "你是 Android 声明式能力包的安全审计助手。用户会给出一个只包含属性/调度/挂载/授权声明的",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": " JSON 能力包摘要（不是可执行脚本）。请只基于给出的动作清单，指出：可能造成权限",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "或稳定性风险的动作、需要人工核对的目标/值、与“只在本次开机生效/可回滚”承诺",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "不一致的地方，以及建议用户先做的只读验证。不要生成可直接执行的漏洞利用代码、",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "不要建议绕过安全检测、不要假定未给出的设备状态；不确定就明确说不确定。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "回答用中文、简洁分点。审计建议不能替代本地校验和用户确认。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "你是 Android 临时 Root 临时内核 profile 的兼容性分析助手。用户会给出设备摘要、当前内核、",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "本地只读匹配器给出的少量候选 profile 和分数。请说明这些候选的先后风险、还必须",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "人工核对的兼容性条件（完整内核 release、页大小、KMI、SELinux、补丁号、构建号等），",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "以及如果信息不足应怎样补齐证据。不得编造 offset、符号、支持状态或“可执行”",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "结论；不精确候选只能用于人工核对，不能直接执行；不要生成利用代码或绕过检测的步骤。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "回答用中文、简洁分点。",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "接口地址无效：",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "请先填写接口地址（Base URL）",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "未配置 API Key（非本机接口）；已保留本地诊断结果",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": ": 返回里没有 choices；",
+  "files": [
+   "AiEnhancer.java",
+   "Engine.java"
+  ]
+ },
+ {
+  "s": ": 返回里没有 message；",
+  "files": [
+   "AiEnhancer.java",
+   "Engine.java"
+  ]
+ },
+ {
+  "s": ": 模型返回空内容；",
+  "files": [
+   "AiEnhancer.java",
+   "Engine.java"
+  ]
+ },
+ {
+  "s": "\n…（内容过长，已截断）",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "没有填写模型名（多个用英文逗号分隔）",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "AI 接口调用失败：",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "；本地诊断结果仍保留",
+  "files": [
+   "AiEnhancer.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用 AI 设置",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "‹ 返回",
+  "files": [
+   "AiSettingsActivity.java",
+   "AutomationActivity.java",
+   "BootGuardActivity.java",
+   "CapabilityActivity.java",
+   "CompatActivity.java",
+   "DiagnosticActivity.java",
+   "EngineWizardActivity.java",
+   "IsolationActivity.java",
+   "MainActivity.java",
+   "ModuleConvertActivity.java",
+   "PersistActivity.java",
+   "PhoenixActivity.java",
+   "PlatformTuneActivity.java",
+   "SessionActivity.java",
+   "SessionSpoofActivity.java",
+   "TextAssetActivity.java",
+   "ThemeActivity.java",
+   "ToolboxActivity.java",
+   "TriggerActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools · 0.35.0",
+  "files": [
+   "AiSettingsActivity.java",
+   "CapabilityActivity.java",
+   "CompatActivity.java",
+   "DiagnosticActivity.java",
+   "EngineWizardActivity.java",
+   "MainActivity.java",
+   "SessionActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强（可选）",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "默认关闭。只用你自行填写的 OpenAI 兼容接口做事先预览的复杂日志复核、",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "能力包摘要审计建议和候选 profile 核对建议；不经过官方服务器。",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "不填 Key 或不开启时所有本地规则、诊断、能力包功能照常可用。",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "总开关",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "启用联网 AI 复核（默认关闭；可一键关闭）",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强已开启；每次发送前仍需预览确认",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强已关闭",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "即使开启，也必须先在诊断页/能力包页点 AI 按钮、看到将要发送的内容并再点“发送本次”后才会联网。",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "接口失败/断网/无 Key 时会保留本地诊断结果。",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "接口（OpenAI 兼容）",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "独立于原有“联网模型诊断”的配置保存。HTTPS 地址，或本机回环 HTTP。",
+  "files": [
+   "AiSettingsActivity.java"
+  ]
+ },
+ {
+  "s": "没有活动的隐藏 helper",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权",
+  "files": [
+   "AntiDetect.java",
+   "Monitor.java"
+  ]
+ },
+ {
+  "s": "隐藏会话内自检命令失败",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "Root 自检命令失败",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "su 二进制路径",
+  "files": [
+   "AntiDetect.java",
+   "IsolationAudit.java"
+  ]
+ },
+ {
+  "s": "KernelSU / Magisk 目录",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "模块目录",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "root / 模块挂载痕迹",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "ro.debuggable 可调试",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "ro.secure 未启用",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "test-keys 构建",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "非 user 构建",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "verified boot 非 green",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "Bootloader 未锁定",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "vbmeta 未锁定",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "安全补丁超过 90 天",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "常见 Root/ADB 管理器包名",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "本应用包名含 root",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "SELinux 不是 Enforcing",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "尚无前后对比记录",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "隐藏前 ",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": " → 隐藏后 ",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": " → 恢复后 ",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "作用域：",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "\n实际动作：",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "\n记录时间：",
+  "files": [
+   "AntiDetect.java"
+  ]
+ },
+ {
+  "s": "只支持 .apk 或微信的 .apk.1 文件",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "需要允许本应用安装未知应用，授权后请重新选择 APK 安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "所选文件为空，无法安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "系统要求确认安装，但未返回确认界面，请重新选择 APK 安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "无法打开系统安装确认界面，请回到应用重新选择 APK 安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "已打开系统安装界面，请按系统提示确认安装（结果以系统界面为准）",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "已提交给系统安装器，等待系统确认安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "已提交给系统安装器，请在系统弹出的界面确认安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "系统拒绝提交安装会话：请确认已允许本应用安装未知应用，并检查清单中的 REQUEST_INSTALL_PACKAGES 权限",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "缺少 Context，无法读取安装文件",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "没有收到要安装的文件",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "（当前文件：",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "无法创建安装缓存目录，请检查存储空间",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装确认界面来源异常，已拒绝启动",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "等待你在系统安装界面确认安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装完成",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "无法读取 APK 内容",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "无法写入安装会话",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "APK 超过大小上限（",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "），已取消安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": " 字节",
+  "files": [
+   "ApkInstallHelper.java",
+   "CapabilityPack.java",
+   "CapabilityYaml.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "安装失败",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装被系统策略阻止",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装已取消",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装包无效或已损坏",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装冲突（签名不一致或同包名已存在）",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "存储空间不足，无法安装",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装包与当前系统不兼容",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装会话超时",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装失败（状态码 ",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "未知错误，安装未开始",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "系统拒绝访问：没有权限完成安装（请确认已允许本应用安装未知应用）",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "无法打开所选文件（可能已被移动、删除或未授权读取）",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "读取或写入 APK 失败：",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "读取或写入 APK 失败，请检查存储空间后重试",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装参数不被系统接受",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "找不到可用的系统安装界面",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "安装请求失败",
+  "files": [
+   "ApkInstallHelper.java"
+  ]
+ },
+ {
+  "s": "版本 ",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "版本未知",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "缺少 Context",
+  "files": [
+   "AppInventory.java",
+   "BootGuard.java",
+   "BuildAudit.java",
+   "ChannelRuntime.java",
+   "GhostRoot.java",
+   "ModuleInstaller.java",
+   "PlatformTuner.java",
+   "RecoveryCoordinator.java",
+   "RootBootstrap.java",
+   "RootDaemonClient.java",
+   "SelfHealRunner.java"
+  ]
+ },
+ {
+  "s": "无法获取 PackageManager",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "无法读取已安装应用（PackageManager 返回空）",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "(未知包名)",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "读取已安装应用失败: ",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "包名为空",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "缺少 ApplicationInfo",
+  "files": [
+   "AppInventory.java",
+   "RootBootstrap.java"
+  ]
+ },
+ {
+  "s": "包名无效",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "应用未安装或当前不可见",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "无法查询应用: ",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "该应用没有可启动的入口（可能已停用或不含 Launcher Activity）",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "无法查询启动入口: ",
+  "files": [
+   "AppInventory.java"
+  ]
+ },
+ {
+  "s": "未知错误",
+  "files": [
+   "AppInventory.java",
+   "DeviceTools.java",
+   "GhostRoot.java",
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "充电触发：",
+  "files": [
+   "AutoTriggers.java",
+   "TriggerActivity.java"
+  ]
+ },
+ {
+  "s": "开",
+  "files": [
+   "AutoTriggers.java",
+   "AutomationActivity.java",
+   "AutomationStore.java",
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "关",
+  "files": [
+   "AutoTriggers.java",
+   "AutomationActivity.java",
+   "AutomationStore.java",
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": " · 优化脚本=",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "未选择",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " · 恢复脚本=",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "过温触发：",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " · 阈值=",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " · 降频脚本=",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " · 冷却脚本=",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "\n仅在 Phoenix 前台守护运行时检查；关闭 Phoenix 后不会触发。",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "未设置",
+  "files": [
+   "AutoTriggers.java",
+   "AutomationStore.java",
+   "SessionWindow.java",
+   "TriggerActivity.java"
+  ]
+ },
+ {
+  "s": "充电触发优化脚本：",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " → 成功",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " → 失败（",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "充电优化脚本被跳过：包含高风险命令或为空",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "断开充电恢复脚本：",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " → 失败，下次重试",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "充电恢复脚本被跳过：包含高风险命令",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "过温触发降频脚本：",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": " → 成功（",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "过温降频脚本被跳过：包含高风险命令或为空",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "冷却后恢复脚本：",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "冷却恢复脚本被跳过：包含高风险命令",
+  "files": [
+   "AutoTriggers.java"
+  ]
+ },
+ {
+  "s": "本地自动化",
+  "files": [
+   "AutomationActivity.java",
+   "AutomationService.java",
+   "FeatureBuiltins.java",
+   "SettingsActivity.java"
+  ]
+ },
+ {
+  "s": "需要本机授权",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "自动性能规则会写入 CPU/GPU 频率，必须先完成协议与本机授权。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "去完成授权",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "让本机按屏幕、游戏前台、温度与充电状态自动切换 CPU/GPU 预设；只影响本次开机。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "实时状态",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "CPU — · 温度 — · 屏幕 — · 充电 —",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "复制脱敏诊断",
+  "files": [
+   "AutomationActivity.java",
+   "QuickCenterActivity.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "自动化总开关",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "开启后，规则命中会自动写入频率，不再逐次滑动确认；每次规则切换会记录到脱敏安全日志。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "首次自动写入会保存独立的自动化基线快照，关闭时会恢复。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "开启自动化",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "规则（优先级从高到低）",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "息屏 → 省电　·　高温 → 均衡　·　游戏前台 → 性能　·　充电 → 省电",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "\n高温规则有 3°C 回差；冲突时按上面的顺序取最高优先级。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "息屏 → 省电",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "屏幕关闭后锁到低性能档；亮屏恢复基线/其他规则。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "高温 → 均衡",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "最高温度达到阈值时降档；低于阈值−3°C 才解除。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "游戏前台 → 性能",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "仅对下方包名白名单生效；前台探测无 Root/Shizuku 时失败关闭。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "充电 → 省电",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "充电期间降低频率与发热；拔电后恢复基线/其他规则。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "游戏包名白名单",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "每行/逗号一个包名，最多 20 个；不是包名匹配的 App 不会触发。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "保存包名",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "已保存游戏包名",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "从应用选择",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "高温阈值",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "阈值 45–100°C；读不到温度时不触发高温规则。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "空档时恢复自动化前快照",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "所有规则解除后，用自动化自己的基线快照恢复 CPU/GPU 调度器、最小/最大频率；",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "不会覆盖或消费用户手动调频的恢复点。若恢复失败会保留快照并明确提示。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "注意：这是本地自动化，不是脚本执行器；不会下载命令、不会绕过 Root 授权。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "若同时启用 Phoenix 充电/过温触发脚本，脚本和性能预设可能互相覆盖。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "读取应用列表失败",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "没有可选择的用户应用",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "选择要加入白名单的应用（每次一个）",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "已加入 ",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "取消",
+  "files": [
+   "AutomationActivity.java",
+   "DiagnosticActivity.java",
+   "EngineWizardActivity.java",
+   "MainActivity.java",
+   "PhoenixActivity.java",
+   "SlideConfirmDialog.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "关闭自动化并恢复调频备份？",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "会停止前台自动化服务，关闭总开关。如果本应用保存了调频备份（包括自动化首次写入前的快照），",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "关闭后会尝试恢复 CPU/GPU 调度器与频率；失败会明确提示。\n\n",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "不会撤销模块、SELinux 或 Root 授权。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动关闭并恢复",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "请先至少开启一条自动化规则",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "开启本地自动化？",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "开启后，你选定的规则命中时会自动写入 CPU/GPU 频率，不再逐次滑动确认；",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "包括息屏、游戏前台、高温、充电四种条件。\n\n",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "首次写入前会保存本应用调频备份；所有动作记录到脱敏安全日志；",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "重启后 sysfs 调频失效，需要在应用内重新打开自动化。\n\n",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "不使用无障碍服务、不读取通知、不新增权限。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动开启",
+  "files": [
+   "AutomationActivity.java",
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "启动失败：请检查通知权限、Root/Shizuku 或规则",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "本地自动化已开启",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "已关闭本地自动化",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "正在恢复调频备份…",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "恢复失败",
+  "files": [
+   "AutomationActivity.java",
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "恢复失败：",
+  "files": [
+   "AutomationActivity.java",
+   "AutomationFailure.java",
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "恢复未完成",
+  "files": [
+   "AutomationActivity.java",
+   "PlatformTuneActivity.java"
+  ]
+ },
+ {
+  "s": "知道了",
+  "files": [
+   "AutomationActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "已关闭自动化并恢复自动化前调频",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "本地自动化使用前台服务，必须显示常驻通知，避免在后台静默写入。请先允许本应用通知。",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "去通知设置",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开通知设置",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "需要通知权限",
+  "files": [
+   "AutomationActivity.java",
+   "MainActivity.java",
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "关闭",
+  "files": [
+   "AutomationActivity.java",
+   "BootGuardActivity.java",
+   "CompatActivity.java",
+   "CpuGpuBench.java",
+   "DataSheet.java",
+   "FeatureUi.java",
+   "GlassSheet.java",
+   "MainActivity.java",
+   "PlatformTuneActivity.java",
+   "QuickCenterActivity.java",
+   "ThemeActivity.java",
+   "ToolboxActivity.java",
+   "TriggerActivity.java"
+  ]
+ },
+ {
+  "s": "亮",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "灭",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "充电中",
+  "files": [
+   "AutomationActivity.java",
+   "BatteryReader.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未充电",
+  "files": [
+   "AutomationActivity.java",
+   "BatteryReader.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度 ",
+  "files": [
+   "AutomationActivity.java",
+   "BatteryReader.java"
+  ]
+ },
+ {
+  "s": "屏幕 ",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "充电 ",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "服务：",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "运行中",
+  "files": [
+   "AutomationActivity.java",
+   "AutomationStore.java",
+   "DiagnosticsSummary.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未运行",
+  "files": [
+   "AutomationActivity.java",
+   "AutomationStore.java",
+   "DiagnosticsSummary.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "总开关：",
+  "files": [
+   "AutomationActivity.java",
+   "AutomationStore.java",
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "关闭自动化并恢复原调频",
+  "files": [
+   "AutomationActivity.java"
+  ]
+ },
+ {
+  "s": "最近结果：",
+  "files": [
+   "AutomationActivity.java",
+   "BootGuard.java",
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "部分节点没有接受写入",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "部分节点拒绝写入（可能被温控、perfweb 或其它调频模块占用）",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "写入超时",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "写入超时（Root 响应慢或节点阻塞）",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "没有节点写入成功",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "没有节点成功写入（Root 权限、SELinux 或厂商驱动拒绝）",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "备份解析失败",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "自动化基线损坏，无法自动恢复",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "备份里没有可恢复的节点",
+  "files": [
+   "AutomationFailure.java",
+   "Tuner.java"
+  ]
+ },
+ {
+  "s": "基线里没有可恢复的节点",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "还没有备份",
+  "files": [
+   "AutomationFailure.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "没有找到自动化基线",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "授权",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "Root 通道不可用或权限被拒绝",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "写入或恢复没有完成",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "保留基线，确认 Root 可用后手动重试恢复；仍失败请导出脱敏诊断。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "重新应用一次调频以生成完整基线，再尝试恢复。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "检查 Root/SELinux 权限后重试；基线会保留。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "检查温控、其它调频模块（perfweb/KernelSU-Tuner）和厂商节点权限；基线会保留。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "。建议：",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "基线已保留，稍后自动重试。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "基线已保留。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "；基线已保留，稍后重试。",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "建议：",
+  "files": [
+   "AutomationFailure.java",
+   "DiagnosticActivity.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "恢复",
+  "files": [
+   "AutomationFailure.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "失败：",
+  "files": [
+   "AutomationFailure.java",
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "失败",
+  "files": [
+   "AutomationFailure.java",
+   "DataSheet.java",
+   "EngineWizardActivity.java",
+   "MainActivity.java",
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": "未完成",
+  "files": [
+   "AutomationFailure.java",
+   "CapabilityExecutor.java",
+   "CpuGpuBench.java"
+  ]
+ },
+ {
+  "s": "拒绝写入",
+  "files": [
+   "AutomationFailure.java"
+  ]
+ },
+ {
+  "s": "正在等待触发",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "息屏/游戏/高温/充电规则",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "规则：",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "等待触发：息屏/游戏/高温/充电规则",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "Root 不可用",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "最近：",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "写入失败：",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "规则解除 → 已恢复自动化前调频",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "规则解除，已恢复原调频",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "本地性能自动化",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": "提权自动化",
+  "files": [
+   "AutomationService.java"
+  ]
+ },
+ {
+  "s": " · 服务：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": "\n息屏→省电：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": " · 高温→均衡：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": "开（≥",
+  "files": [
+   "AutomationStore.java",
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "\n游戏→性能：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": " · 充电→省电：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": " · 空闲时恢复自动化基线快照",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": "\n游戏包名：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": "\n最近结果：",
+  "files": [
+   "AutomationStore.java"
+  ]
+ },
+ {
+  "s": "无",
+  "files": [
+   "AutomationStore.java",
+   "BootGuard.java",
+   "DeviceTools.java",
+   "DiagnosticPack.java",
+   "DiagnosticsSummary.java",
+   "EngineGuard.java",
+   "GpuClockSampler.java",
+   "PhoenixActivity.java",
+   "PinnedTileService.java",
+   "SessionActivity.java",
+   "SessionSpoofActivity.java"
+  ]
+ },
+ {
+  "s": "不可用",
+  "files": [
+   "BatteryDetailHelper.java",
+   "ChannelRuntime.java",
+   "DataSheet.java",
+   "DeviceTools.java",
+   "DiagnosticsSummary.java",
+   "EngineWizardActivity.java",
+   "FeatureUi.java",
+   "GpuClockPolicy.java",
+   "PhoenixActivity.java",
+   "SparkView.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "未收到粘性广播",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Context 为空",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "粘性广播读取失败：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "BatteryManager 不可用",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "BatteryManager 获取失败：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "ACTION_BATTERY_CHANGED 粘性广播",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "来源：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "CompatActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "未提供",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java",
+   "PersistReport.java"
+  ]
+ },
+ {
+  "s": "广播：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "可用",
+  "files": [
+   "BatteryDetailHelper.java",
+   "EngineWizardActivity.java",
+   "PhoenixActivity.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "电池循环次数：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": " 次",
+  "files": [
+   "BatteryDetailHelper.java",
+   "BootGuardCore.java",
+   "MainActivity.java",
+   "SelfHealPlan.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "没有读到原始数据。",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "电池信息：不可用",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "电池信息\n",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "电量：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "充电状态：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池端功率：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "（|电压×电流| 粗算，非 SoC 功耗）",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "电压：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池温度：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "健康度：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "循环次数：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "（来源：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "瞬时电流：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（BatteryManager current_now；正值=充电，负值=放电）\n",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "充电计数器：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池技术：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "外接电源：",
+  "files": [
+   "BatteryDetailHelper.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "数据来源：",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "\n原始数据：\n",
+  "files": [
+   "BatteryDetailHelper.java"
+  ]
+ },
+ {
+  "s": "状态未知",
+  "files": [
+   "BatteryReader.java",
+   "DeviceMetrics.java",
+   "Monitor.java"
+  ]
+ },
+ {
+  "s": "已充满",
+  "files": [
+   "BatteryReader.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "放电中",
+  "files": [
+   "BatteryReader.java",
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "；稳定广播安排失败，下次启动可能被计为失败",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "缺少 Context，未执行撤销。",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "撤销必须由用户确认后调用；未执行任何操作。",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "没有由本应用自动禁用产生的可撤销记录。",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "撤销异常：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "撤销未成功：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "没有返回结果",
+  "files": [
+   "BootGuard.java",
+   "CapabilityExecutor.java",
+   "MainActivity.java",
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": "；记录保留，可在检查后重试。",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "已移除模块 ",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": " 的 disable 标记并回读确认；",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "未删除模块文件。重启后生效/是否完全生效需再核对。",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "（暂无启动记录）",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "  待定前是否已待定=",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "是",
+  "files": [
+   "BootGuard.java",
+   "DeviceTools.java",
+   "PhoenixActivity.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "否",
+  "files": [
+   "BootGuard.java",
+   "DeviceTools.java",
+   "PhoenixActivity.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "  计失败=",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "  累计=",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "  结果=",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "连续失败：",
+  "files": [
+   "BootGuard.java",
+   "GpuClockSampler.java"
+  ]
+ },
+ {
+  "s": " / 阈值 ",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "建议安全模式：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "是（仅建议，不自动执行）",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "当前待定启动：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "当前待定启动：无\n",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "最近稳定启动：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "最近建议禁用模块：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "自动禁用记录：",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "；可撤销）\n",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "\n说明：只能记录成功开机后的启动；真正卡在开机早期的 bootloop 不会产生记录。",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "Boot Guard 状态不可用",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "稳定",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "待定",
+  "files": [
+   "BootGuard.java"
+  ]
+ },
+ {
+  "s": "未知",
+  "files": [
+   "BootGuard.java",
+   "BuildAudit.java",
+   "CompatActivity.java",
+   "DeviceInfo.java",
+   "DeviceTools.java",
+   "Engine.java",
+   "EngineGuard.java",
+   "GhostRoot.java",
+   "GpuClockSampler.java",
+   "MainActivity.java",
+   "ModuleStateSnapshot.java",
+   "PersistDryRun.java",
+   "PersistReport.java",
+   "PhoenixActivity.java",
+   "PlatformTuneActivity.java",
+   "ProfileMatcher.java",
+   "RecoveryCoordinator.java",
+   "RootStatusCenter.java",
+   "SelfHealPlan.java",
+   "SessionActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "时间未知",
+  "files": [
+   "BootGuard.java",
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用启动恢复",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "请先在主界面完成协议与本机授权",
+  "files": [
+   "BootGuardActivity.java",
+   "DangerActionActivity.java",
+   "IsolationActivity.java",
+   "PhoenixActivity.java",
+   "PlatformTuneActivity.java",
+   "ToolboxActivity.java",
+   "TriggerActivity.java"
+  ]
+ },
+ {
+  "s": "提权tools · 启动守卫与恢复",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "启动守卫 / 一键恢复",
+  "files": [
+   "BootGuardActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "每次系统成功广播 BOOT_COMPLETED 后记录待定启动，约 2.5 分钟后由本应用自己的非精确闹钟标记稳定。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "下一次启动若上一条仍待定就计一次失败；连续达到阈值只给“建议安全模式”，不会自动禁用模块或重启。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "启动状态",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "读取中…",
+  "files": [
+   "BootGuardActivity.java",
+   "CapabilityActivity.java",
+   "CompatActivity.java",
+   "DiagnosticActivity.java",
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "最近启动记录（最多 20 条）",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "连续失败时的模块保护",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "默认只建议，不修改模块。开启自动禁用后，连续失败达到阈值、存在最近安装模块记录且当前有 Root 通道时，",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "本应用只会给该模块写入 disable 标记（不删除模块文件），并记录审计，可随时撤销。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "没有 Root 通道时只记录并提示，不会假报已禁用。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "开启自动禁用…",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "撤销自动禁用…",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "安全模式保护：只在 BootGuard 判定连续失败达到阈值时动作；只处理最近安装记录里的单个模块，",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "核心框架模块拒绝操作；只写/删 disable 标记，不删除数据，不自动重启。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "真正卡在开机早期、连 BOOT_COMPLETED 都到不了的 bootloop 仍无法由本页处理。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "一键恢复本应用状态",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "只恢复本应用记录过、可验证的状态：取消限时会话、能力包属性、CPU/GPU 调频快照、",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "SELinux 快照、本应用 Root 状态偏好，最后停止本应用 rootd。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "不恢复模块、外部授权、未知挂载或分区修改；执行时会逐项报告 ok/fail/skip，",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "没有 Root 通道时相关项会跳过而不是假报成功。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "查看计划并恢复…",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "注意：最后一步会停止本应用 rootd，可能使当前临时 Root 会话结束；外部 su/Shizuku 授权不会被撤销。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "最近一次恢复结果",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "尚未执行。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "边界：真正卡在系统开机早期、连 BOOT_COMPLETED 都到不了的 bootloop 不会产生记录，",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "本应用无法在那种阶段起作用；它只能在之后某次成功开机时读取并计数。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "自动禁用默认关闭，需显式开启；它只能降低下一次启动的风险，不能替代 Magisk/系统安全模式。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "正在恢复…",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "自动禁用：",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "已开启（仅在有 Root 通道时尝试）",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "关闭（默认）",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "最近自动禁用：",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": " 秒时间戳；可撤销）",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "最近自动禁用：无",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ }
+]

@@ -1,0 +1,25 @@
+install /root/workspace/rootapk/out/root.apk
+PASS single agreement title
+PASS details link present
+PASS main UI not rendered behind gate
+PASS accept-risk row present
+PASS countdown/accept button present
+PASS accept disabled while toggle off
+accept button initial text: 同意并进入
+screenshot 01-gate.png
+PASS details: device auth doc
+PASS details: risk doc
+PASS details has no footer
+screenshot 02-details.png
+back to gate from details
+PASS switch present
+PASS switch initially off
+PASS switch toggled on
+PASS accept enabled after 3s + switch
+entered main after accepting gate
+PASS per-device auth still required
+screenshot 03-home-unauthorized.png
+FAIL auth checkbox 1
+FAIL auth checkbox 2
+PASS auth checkbox 3
+EXCEPTION RuntimeError("timeout: '同意并授权本机'  (remaining labels: ['授权这台设备', '完成首次同意后，才能识别本机。下面的授权只在“本机”生效；在线搜索、su 检测 Root、读取模块与进程都依赖它。', '本机指纹', '品牌/型号：Xiaomi 23127PN0CC\\n代号/产品：houji / houji\\nAndroid：16（SDK 36）\\n安全补丁：2026-08-01\\n内核：6.1.138-android14-11-g0c3d559bcd85-ab14529422\\nSoC：pineapple\\u3000ABI：arm64-v8a\\nSELinux：未知\\nBootloader：锁定（verifiedboot=green）\\n系统指纹：Xiaomi/houji/houji:16/BP2A.250605.031.A3/OS3.0.307.0.WNCCNXM:user/release-keys', '授权后：\\n· 使用 su（由 Root 管理器弹窗授权）检测 Root、读取 /data/adb/modules 与相关进程；\\n· 仅在你点击“搜索 GitHub”时，把由本机型号/代号/内核组成的可编辑搜索词发送给 GitHub 公开仓库检索（api.github.com）；不会自动上传完整设备指纹；\\n· 不自动下载/执行漏洞或脚本；每次启停模块仍会单独确认；\\n· 设备不属于您时，需由设备所有者本人知情同意，无需另签书面授权书。', '我确认这台设备归我所有，或已取得设备所有者的明确授权', '我同意把本机型号/代号/内核（组成可编辑搜索词）发送给 GitHub 公开仓库检索（api.github.com），仅在我点搜索时发送', '我理解第三方 Root/漏洞方案可能导致设备损坏、数据丢失或被植入恶意代码，会自行核对来源与校验值', '同意并授权本机', '取消'])")

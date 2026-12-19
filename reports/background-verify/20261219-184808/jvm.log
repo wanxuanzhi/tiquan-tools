@@ -1,0 +1,402 @@
+# background JVM verification (host javac/java; NOT device writes)
+# time: 2026-12-19 18:48:17 CST
+
+===== capability: exit=1 =====
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1023: error: cannot find symbol
+    private static CapabilityReport applyReport(Runner runner, String packId,
+                   ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:103: error: cannot find symbol
+        final CapabilityReport report;
+              ^
+  symbol:   class CapabilityReport
+  location: class Outcome
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:110: error: cannot find symbol
+                AppliedPack.Snapshot snapshot, CapabilityReport report) {
+                                               ^
+  symbol:   class CapabilityReport
+  location: class Outcome
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:210: error: cannot find symbol
+            if (o != null) CapabilityReportStore.append(context, o.report);
+                           ^
+  symbol:   variable CapabilityReportStore
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:347: error: cannot find symbol
+                CapabilityReport report = rb.report;
+                ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:350: error: cannot find symbol
+                            baselineFor(c, snapshot), "未完成", CapabilityReport.FAIL, failure,
+                                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:359: error: cannot find symbol
+        CapabilityReport report = applyReport(runner, packId, all, snapshot);
+        ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:570: error: cannot find symbol
+            if (o != null) CapabilityReportStore.append(context, o.report);
+                           ^
+  symbol:   variable CapabilityReportStore
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:604: error: cannot find symbol
+        CapabilityReport report = new CapabilityReport(op, applied.packId, System.currentTimeMillis());
+        ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:604: error: cannot find symbol
+        CapabilityReport report = new CapabilityReport(op, applied.packId, System.currentTimeMillis());
+                                      ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:612: error: cannot find symbol
+                report.add(PHASE_SKIP, lineFor(c), base, base, CapabilityReport.SKIPPED,
+                                                               ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:667: error: cannot find symbol
+                report.add(PHASE_UNMOUNT, lineFor(c), base, base, CapabilityReport.SKIPPED,
+                                                                  ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:682: error: cannot find symbol
+                            CapabilityReport.SKIPPED, "设备已重启，hosts 快照还原跳过");
+                            ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:688: error: cannot find symbol
+                            CapabilityReport.SKIPPED, "设备已重启，源文件标签还原跳过");
+                            ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:713: error: cannot find symbol
+                report.add(PHASE_RUNTIME, lineFor(c), base, base, CapabilityReport.SKIPPED,
+                                                                  ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:731: error: cannot find symbol
+        int failed = report.count(CapabilityReport.FAIL);
+                                  ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:732: error: cannot find symbol
+        int warned = report.count(CapabilityReport.WARN);
+                                  ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:733: error: cannot find symbol
+        int restored = report.count(CapabilityReport.RESTORED);
+                                    ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:734: error: cannot find symbol
+        int skipped = report.count(CapabilityReport.SKIPPED);
+                                   ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:756: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL, valueText("?"),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:760: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.SKIPPED, valueText(cur.value),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:765: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL, valueText(cur.value),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:769: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL, valueText(cur.value),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:774: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL,
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:779: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.RESTORED, valueText(verify.value),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:785: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL, valueText("?"),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:789: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.SKIPPED, valueText(cur.value),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:793: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL, valueText(cur.value),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:798: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL,
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:803: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.RESTORED, valueText(verify.value),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:807: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.FAIL, "", "",
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:810: error: cannot find symbol
+        return new RestoreResult(CapabilityReport.FAIL, "", "", "未知动作类型");
+                                 ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:818: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, before, before,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:822: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, before, before,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:826: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.SKIPPED, before, before,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:830: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.WARN, before, before,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:834: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.SKIPPED, before, before,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:838: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, before, before, "pm revoke 失败");
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:843: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, after, after,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:846: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.RESTORED, after, after, "已撤销授权");
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:848: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.FAIL, "", "",
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:857: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, "mount=?", "mount=?",
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:864: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.FAIL, "mount=unmounted", "mount=unmounted",
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:867: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.SKIPPED, "mount=unmounted", "mount=unmounted",
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:872: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.SKIPPED,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:877: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL,
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:883: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, "mount=mounted", "mount=mounted",
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:887: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, "mount=unmounted", "mount=unmounted",
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:890: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.RESTORED, "mount=unmounted", "mount=unmounted",
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:893: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.FAIL, "mount=?", "mount=?",
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:903: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, before.text(), before.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:908: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.WARN, before.text(), before.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:916: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.SKIPPED, before.text(), before.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:924: error: cannot find symbol
+                        return new RestoreResult(CapabilityReport.FAIL, before.text(), before.text(),
+                                                 ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:953: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, cur.text(), cur.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:957: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, cur.text(), cur.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:960: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.RESTORED, cur.text(), cur.text(),
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:963: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.FAIL, "", "",
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:976: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.SKIPPED, before.text(), before.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:989: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.WARN, cur.text(), cur.text(),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1003: error: cannot find symbol
+                    return new RestoreResult(CapabilityReport.WARN, cur.text(), cur.text(),
+                                             ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1007: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.FAIL, cur.text(), cur.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1011: error: cannot find symbol
+                return new RestoreResult(CapabilityReport.WARN, cur.text(), cur.text(),
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1015: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.RESTORED, cur.text(), cur.text(),
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1018: error: cannot find symbol
+            return new RestoreResult(CapabilityReport.FAIL, "", "",
+                                     ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1026: error: cannot find symbol
+        CapabilityReport report = new CapabilityReport("apply", packId, System.currentTimeMillis());
+        ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1026: error: cannot find symbol
+        CapabilityReport report = new CapabilityReport("apply", packId, System.currentTimeMillis());
+                                      ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1037: error: cannot find symbol
+                report.add(PHASE_APPLY, lineFor(c), base, after, CapabilityReport.OK,
+                                                                 ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1041: error: cannot find symbol
+                        CapabilityReport.OK, "已写入并回读", safeValueText(c.oldValue),
+                        ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1045: error: cannot find symbol
+                        CapabilityReport.OK, "已授予并回读");
+                        ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1054: error: cannot find symbol
+                        CapabilityReport.OK, "源文件标签已设为 hosts 目标上下文（已存原始快照）");
+                        ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1107: error: cannot find symbol
+        return "value=" + CapabilityReport.redactValue(v);
+                          ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1646: error: cannot find symbol
+        CapabilityReport r = new CapabilityReport("apply", "", System.currentTimeMillis());
+        ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1646: error: cannot find symbol
+        CapabilityReport r = new CapabilityReport("apply", "", System.currentTimeMillis());
+                                 ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1647: error: cannot find symbol
+        r.add("预检", "preflight", "", "", CapabilityReport.FAIL, message);
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1653: error: cannot find symbol
+        CapabilityReport r = new CapabilityReport("rollback", "", System.currentTimeMillis());
+        ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1653: error: cannot find symbol
+        CapabilityReport r = new CapabilityReport("rollback", "", System.currentTimeMillis());
+                                 ^
+  symbol:   class CapabilityReport
+  location: class CapabilityExecutor
+/root/workspace/rootapk/src/com/dsh/perf/root/CapabilityExecutor.java:1654: error: cannot find symbol
+        r.add("预检", "preflight", "", "", CapabilityReport.FAIL, message);
+                                         ^
+  symbol:   variable CapabilityReport
+  location: class CapabilityExecutor
+78 errors
+
+===== convert: exit=0 =====
+CapabilityYamlTest 通过项数：371
+ModuleCapabilityConverterTest 通过项数：107
+
+===== selfheal: exit=0 =====
+SelfHealPlanTest: 289 项通过

@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>提权 tools — 开源、离线优先的临时 Root 与系统调校控制台</title>
+  <meta name="description" content="提权 tools：开源、离线优先的临时 Root 与系统调校一体化控制台。实时 CPU/GPU 锁频台、安全临时 Root、白名单能力包、本地诊断与彻底清理。当前仅提供 APK 安装包。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050608">
+  <meta property="og:title" content="提权 tools">
+  <meta property="og:description" content="开源、离线优先的临时 Root 与系统调校一体化控制台。把实时锁频、安全提权、白名单能力包、本地诊断和彻底清理，收进一个系统级极客面板。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="apple-touch-icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="glow glow-a"></span>
+    <span class="glow glow-b"></span>
+  </div>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m5 7 5 5-5 5"/><path d="M13 17h6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.4 3 7.5 7 9 4-1.5 7-4.6 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M5.5 18a7.5 7.5 0 1 1 13 0"/><path d="m12 13 3.5-4"/><circle cx="12" cy="13" r="1"/><path d="M4 18h16"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m9 8-4 4 4 4"/><path d="m15 8 4 4-4 4"/><path d="m13 6-2 12"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 3v8"/><path d="M6.5 6.5a8 8 0 1 0 11 0"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="m6 7 1 13h10l1-13"/><path d="M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1 1.5 8.5"/><path d="M4 4v5h5"/><path d="M12 8v4l3 2"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M4 12h16"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h7M15 18h5"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v5l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 17l-5-9V3"/><path d="M8.5 14h7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 18.5 3.5 21l6-2.5h7A3.5 3.5 0 0 0 20 15V7a3.5 3.5 0 0 0-3.5-3.5h-9A3.5 3.5 0 0 0 4 7v9a2.5 2.5 0 0 0 1 2.5Z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="site-nav" id="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="提权 tools 首页">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-terminal"/></svg></span>
+        <span class="brand-text">提权 <span>tools</span></span>
+        <span class="brand-ver mono" data-config="version">v0.35.2</span>
+      </a>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="打开导航">
+        <svg class="icon icon-open"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-close"/></svg>
+      </button>
+      <nav class="nav-panel" id="nav-panel" aria-label="主导航">
+        <a href="#capabilities">能力</a>
+        <a href="#boundary">安全边界</a>
+        <a href="#download">下载</a>
+        <a href="#faq">FAQ</a>
+        <button class="nav-feedback" type="button" data-feedback-open>反馈</button>
+        <a class="nav-download" href="#download">下载 APK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="badges reveal" style="--d:.02s">
+            <span class="badge"><span class="dot dot-blue"></span><span class="mono" data-config="version">v0.35.2</span></span>
+            <span class="badge">Apache-2.0</span>
+            <span class="badge good"><svg class="icon"><use href="#i-check"/></svg>签名校验</span>
+            <span class="badge good"><svg class="icon"><use href="#i-check"/></svg>离线可用</span>
+            <span class="badge good"><svg class="icon"><use href="#i-check"/></svg>仅 Root 状态统计</span>
+          </div>
+          <h1 id="hero-title" class="reveal" style="--d:.08s">提权 <span class="title-accent">tools</span></h1>
+          <p class="hero-sub reveal" style="--d:.14s">开源、离线优先的临时 Root 与系统调校一体化控制台。把实时锁频、安全提权、白名单能力包、本地诊断和彻底清理，收进一个系统级极客面板。</p>
+          <div class="hero-actions reveal" style="--d:.2s">
+            <a class="btn btn-primary btn-lg" data-config-href="apkUrl" href="https://github.com/wanxuanzhi/tiquan-tools/releases/download/v0.35.2/root.apk" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-download"/></svg>下载 APK
+            </a>
+            <a class="btn btn-ghost" href="#capabilities">查看能力 / 安全边界<svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="hero-fine reveal" style="--d:.26s">当前仅提供安装包；不强制联网、无广告统计、仅 Root 成功/失败统计；本地核心免费，AI 仅默认关闭的可选外挂。</p>
+          <dl class="hero-metrics reveal" style="--d:.32s">
+            <div><dt>诊断规则</dt><dd class="mono">576+</dd></div>
+            <div><dt>核心能力</dt><dd class="mono">08</dd></div>
+            <div><dt>实验开关</dt><dd class="mono">04 · 默认关</dd></div>
+            <div><dt>安装包</dt><dd class="mono">01</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.18s" role="img" aria-label="提权 tools 应用首页实机截图：CPU/GPU 实时锁频台，底部是控制台、引擎、工具箱、设置四个 Tab">
+          <div class="phone-glow phone-glow-blue" aria-hidden="true"></div>
+          <div class="phone-glow phone-glow-green" aria-hidden="true"></div>
+          <div class="phone-stage">
+            <div class="phone">
+              <div class="phone-screen">
+                <!-- 替换位：把新的实机截图覆盖到 assets/app-home.png；推荐 1080×2214（或同比例竖图）。 -->
+                <img data-config-src="screenshot" src="./assets/app-home.png" width="1080" height="2214" alt="提权 tools 首页截图：CPU/GPU 锁频台与四个底部导航">
+              </div>
+            </div>
+            <div class="chip chip-1"><span class="chip-dot"></span><span>CPU</span><b>3.15 GHz</b></div>
+            <div class="chip chip-2"><span>最高温度</span><b>72.0 °C</b></div>
+            <div class="chip chip-3"><span>SELinux</span><b>强制</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="understand" aria-labelledby="understand-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">AT A GLANCE</span>
+          <h2 id="understand-title">一眼看懂，它到底能干什么</h2>
+          <p>不是又一个“一键优化”壳。它把 Root 通道、实时锁频、能力包、诊断和清理做成一套可核对、可回滚的控制台；免费、离线优先、边界写清楚。</p>
+        </div>
+        <div class="understand-grid">
+          <article class="card understand-card reveal" style="--d:.04s">
+            <div class="card-top"><span class="icon-tile tone-blue"><svg class="icon"><use href="#i-shield"/></svg></span><span class="index mono">01</span></div>
+            <h3>安全临时 Root</h3>
+            <p>在当前开机内获得临时 Root 通道，只拉起已验证的热启动模块。重启即失效，不把临时 Root 说成永久 Root。</p>
+            <span class="card-note">当前开机 · 白名单 · 可回退</span>
+          </article>
+          <article class="card understand-card reveal" style="--d:.1s">
+            <div class="card-top"><span class="icon-tile tone-orange"><svg class="icon"><use href="#i-gauge"/></svg></span><span class="index mono">02</span></div>
+            <h3>日常高频锁频台</h3>
+            <p>CPU / GPU 频率、调速器、温度与功耗在一屏里实时刷新；改动前先保存旧值，写后回读，失败自动回滚。</p>
+            <span class="card-note">实时采样 · 写前备份 · 回读校验</span>
+          </article>
+          <article class="card understand-card reveal" style="--d:.16s">
+            <div class="card-top"><span class="icon-tile tone-green"><svg class="icon"><use href="#i-code"/></svg></span><span class="index mono">03</span></div>
+            <h3>开源可信控制台</h3>
+            <p>Apache-2.0；源码、构建审计与安全策略可在应用内「开源与构建审计」查看。不接广告统计，默认离线。</p>
+            <span class="card-note">Apache-2.0 · 应用内审计 · 源码见 GitHub</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">CAPABILITIES</span>
+          <h2 id="capabilities-title">八项核心能力，<span class="nowrap">边界</span>同样写在面板里</h2>
+          <p>每个卡片都能展开“技术细节 / 边界”。能用什么、用到哪一层、失败怎么退，都是产品的一部分。</p>
+        </div>
+
+        <div class="cap-grid">
+          <article class="card cap-card reveal" style="--d:.02s">
+            <div class="card-top"><span class="icon-tile tone-blue"><svg class="icon"><use href="#i-chip"/></svg></span></div>
+            <h3>CPU / GPU 实时锁频台</h3>
+            <p class="cap-value">频率、调速器、温度、电池功率一屏实时刷新；改动前先备份，写后回读。</p>
+            <div class="tags"><span class="tag">CPU/GPU</span><span class="tag">实时采样</span><span class="tag">写前备份</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>读取</dt><dd>各簇 cpufreq、GPU pwrlevel、温度与电池功率/电流节点；采样值直接来自设备。</dd></div>
+                <div><dt>写入</dt><dd>CPU 调速器/频率、GPU pwrlevel；只接受白名单节点与合法范围，不拼接任意 sysfs 路径。</dd></div>
+                <div><dt>保护</dt><dd>应用前保存旧值，写后回读校验；失败自动回滚，并保留可重试记录。</dd></div>
+                <div><dt>边界</dt><dd>不同厂商/内核暴露的节点不同；读不到或写不进时明确报错，不伪造成功。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.06s">
+            <div class="card-top"><span class="icon-tile tone-blue"><svg class="icon"><use href="#i-power"/></svg></span></div>
+            <h3>临时 Root 与引擎中心</h3>
+            <p class="cap-value">当前开机的临时 Root 通道 + 受控引擎中心；只拉起已验证的热启动模块。</p>
+            <div class="tags"><span class="tag">当前开机</span><span class="tag">引擎白名单</span><span class="tag">热启动</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>通道</dt><dd>按设备可用性回退：KernelSU / APatch / Shizuku / 自建 Root 守护 / GhostLock。</dd></div>
+                <div><dt>引擎</dt><dd>白名单热启动链 zyGISKSU → zygisk_vector → KernelSU-Tuner → FreePPS；未知模块与需冷重启的模块不执行。</dd></div>
+                <div><dt>边界</dt><dd>临时 Root 只在当前开机生效，重启即失效；不提供永久 Root，也不自动执行漏洞链。</dd></div>
+                <div><dt>兼容</dt><dd>以应用内环境自检与兼容矩阵为准；不保证所有内核/机型。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.1s">
+            <div class="card-top"><span class="icon-tile tone-green"><svg class="icon"><use href="#i-trash"/></svg></span></div>
+            <h3>安全清理与退出还原</h3>
+            <p class="cap-value">清理并退出、悬浮球、通知与会话清理，只动本应用记录的状态和白名单项。</p>
+            <div class="tags"><span class="tag">仅本应用状态</span><span class="tag">滑动确认</span><span class="tag">可恢复</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>范围</dt><dd>本应用记录的临时文件、模块状态、会话与权限；不删除用户数据，不碰第三方应用数据。</dd></div>
+                <div><dt>门禁</dt><dd>清理、退出、卸载类动作统一进入滑动确认，不提供“一点就干”。</dd></div>
+                <div><dt>恢复</dt><dd>能恢复的项走本应用白名单与恢复记录；不可恢复项在确认前说明。</dd></div>
+                <div><dt>边界</dt><dd>不批量修改第三方应用权限；真实第三方授权成功路径需目标包单测。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.14s">
+            <div class="card-top"><span class="icon-tile tone-blue"><svg class="icon"><use href="#i-package"/></svg></span></div>
+            <h3>能力包 2.0 与模块沙箱</h3>
+            <p class="cap-value">声明式能力包 + 白名单执行器；模块扫描、哈希、冲突与安全审计。</p>
+            <div class="tags"><span class="tag">白名单执行</span><span class="tag">YAML 子集</span><span class="tag">模块审计</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>格式</dt><dd>YAML 受限子集或 JSON；拒绝锚点/别名/标签/多文档/块标量/重复 key；超过 64 KB 拒绝。</dd></div>
+                <div><dt>执行</dt><dd>仅 prop.set / scheduler.set / hosts.add / mount.bind / authorize.package；不接受任意 shell 或包内脚本。</dd></div>
+                <div><dt>安全</dt><dd>参数单引号转义 + 二次白名单；应用前快照；缺工具即拒绝，不降级假成功。</dd></div>
+                <div><dt>边界</dt><dd>模块审计只读；真实第三方 pm grant 需目标包单测，不批量授权。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.18s">
+            <div class="card-top"><span class="icon-tile tone-orange"><svg class="icon"><use href="#i-history"/></svg></span></div>
+            <h3>逆序幂等回滚引擎</h3>
+            <p class="cap-value">固定阶段、阶段内逆序、每步独立记录；重复回滚幂等，WARN/FAIL 不冒充完全还原。</p>
+            <div class="tags"><span class="tag">快照 format 3</span><span class="tag">逆序回滚</span><span class="tag">幂等</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>快照</dt><dd>root 0700 目录；hosts.orig 0600；只保存哈希、mode/owner、SELinux context 与挂载源，不留原文。</dd></div>
+                <div><dt>顺序</dt><dd>卸载 → hosts/bind 还原 → 属性/调度 → 授权；阶段内逆序，单步失败后继续并记录。</dd></div>
+                <div><dt>幂等</dt><dd>重复回滚安全跳过；失败保留记录并输出 WARN/FAIL，不虚报“完全还原”。</dd></div>
+                <div><dt>边界</dt><dd>只回滚本应用记录；重启后挂载/属性/调度视为失效。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.22s">
+            <div class="card-top"><span class="icon-tile tone-green"><svg class="icon"><use href="#i-scan"/></svg></span></div>
+            <h3>本地诊断矩阵</h3>
+            <p class="cap-value">粘贴 dmesg / logcat / SELinux / 引擎日志，离线跑 576+ 条规则，给出证据与建议。</p>
+            <div class="tags"><span class="tag">离线</span><span class="tag">576+ 规则</span><span class="tag">诊断包</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>输入</dt><dd>dmesg、logcat、SELinux 与引擎日志文本；不要求联网。</dd></div>
+                <div><dt>输出</dt><dd>命中规则、证据片段与处理建议；可导出脱敏诊断包。</dd></div>
+                <div><dt>修复</dt><dd>自动修复只走本应用白名单与可恢复项；其余只给建议，不自动重试漏洞链。</dd></div>
+                <div><dt>边界</dt><dd>规则是启发式匹配，可能误判/漏判；不替代人工判断。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.26s">
+            <div class="card-top"><span class="icon-tile tone-blue"><svg class="icon"><use href="#i-sliders"/></svg></span></div>
+            <h3>控制中心</h3>
+            <p class="cap-value">磁贴、悬浮球与本地自动化共用一个预设面板；息屏/游戏/高温/充电时可切预设。</p>
+            <div class="tags"><span class="tag">Quick Tile</span><span class="tag">悬浮球</span><span class="tag">本地自动化</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>入口</dt><dd>状态栏 Quick Tile、悬浮球、快捷控制中心共用同一套预设与清理面板。</dd></div>
+                <div><dt>自动化</dt><dd>息屏/游戏/高温/充电触发的本地预设切换；可随时关闭，不走云端。</dd></div>
+                <div><dt>权限</dt><dd>通知/悬浮窗是可选权限；缺失时明确显示“权限受限”并给出去设置入口。</dd></div>
+                <div><dt>边界</dt><dd>自动化真实调度写入是否已实测会在应用内标注；未实测不冒充通过。</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="card cap-card reveal" style="--d:.3s">
+            <div class="card-top"><span class="icon-tile tone-purple"><svg class="icon"><use href="#i-flask"/></svg></span></div>
+            <h3>诚实边界与实验能力</h3>
+            <p class="cap-value">SELinux 只检查不 apply；无冷启动载体时持久化置灰 Dry-Run；实验能力默认关，开总闸需滑动确认。</p>
+            <div class="tags"><span class="tag">实验总闸</span><span class="tag">只检查</span><span class="tag">不虚报</span></div>
+            <details class="cap-details">
+              <summary>技术细节 / 边界</summary>
+              <dl>
+                <div><dt>实验四项</dt><dd>会话挂载/OverlayFS、ro.* 属性伪装、SELinux 策略微调（仅检查）、反检测自检；总闸默认关闭。</dd></div>
+                <div><dt>状态</dt><dd>未启用·实验 / 已启用·实验 / 只读·检查；无 Root/无载体时置灰并显示原因。</dd></div>
+                <div><dt>作用域</dt><dd>私有 mount namespace + 白名单 ro.* + resetprop -n；停用/退出/超时恢复，不承诺冷启动持久化。</dd></div>
+                <div><dt>边界</dt><dd>SELinux 仅 ksud sepolicy check，不 apply；不全局关闭 SELinux；未实测项不写成已通过。</dd></div>
+              </dl>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="perspectives" aria-labelledby="perspectives-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">TWO LENSES</span>
+          <h2 id="perspectives-title">新手看结果，老手看证据</h2>
+          <p>同一个面板，两种阅读方式。你先看到的是状态与结果；再往下，是每个硬核参数的出处与门禁。</p>
+        </div>
+        <div class="lens-grid">
+          <article class="card lens-card reveal" style="--d:.04s">
+            <span class="lens-tag">新手</span>
+            <h3>先确认“现在是什么状态”</h3>
+            <ul class="lens-items">
+              <li><b>状态</b><span>ROOT / SELinux / 内存，一眼可见</span></li>
+              <li><b>评分</b><span>诊断命中数、反检测暴露分</span></li>
+              <li><b>一键向导</b><span>探测 → 选择方案 → 逐步确认</span></li>
+              <li><b>滑动确认</b><span>危险动作必须滑到底，不会手滑</span></li>
+            </ul>
+          </article>
+          <article class="card lens-card pro reveal" style="--d:.1s">
+            <span class="lens-tag">老手</span>
+            <h3>直接核对硬核参数与边界</h3>
+            <div class="mono-chips">
+              <span>内核</span><span>SoC</span><span>安全补丁</span><span>SELinux</span><span>Root 通道</span>
+              <span>SHA-256</span><span>PID</span><span>快照 format 3</span><span>规则 576+</span><span>回滚日志</span><span>实验总闸</span>
+            </div>
+            <p class="lens-note">所有频率、版本、哈希与 PID 使用等宽字体；快照/回滚的每一步都留在记录里，失败不会写成成功。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="boundary" aria-labelledby="boundary-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">SAFETY &amp; HONESTY</span>
+          <h2 id="boundary-title">安全与诚实边界</h2>
+          <p>真正的高权限工具，不是能力越多越好，而是每一条边界都说清楚。下面这些默认行为，不随版本“悄悄放开”。</p>
+        </div>
+        <ul class="boundary-grid">
+          <li class="boundary-item card reveal" style="--d:.02s"><span class="status-dot dot-green" aria-hidden="true"></span><div><b>默认离线</b><p>核心功能不强制联网；AI 是默认关闭的可选外挂，发送前展示内容并等你确认。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.06s"><span class="status-dot dot-green" aria-hidden="true"></span><div><b>仅 Root 状态统计</b><p>不接广告与行为统计 SDK，仅记录 Root 成功/失败；不做画像。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.1s"><span class="status-dot dot-blue" aria-hidden="true"></span><div><b>写前快照，失败回滚</b><p>保存旧值与目标，写后回读；失败自动回滚并保留记录，不假装还原。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.14s"><span class="status-dot dot-orange" aria-hidden="true"></span><div><b>危险操作滑动确认</b><p>清理、卸载、退出不提供“点一下确认”；必须按住圆点滑到底。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.18s"><span class="status-dot dot-orange" aria-hidden="true"></span><div><b>SELinux 只检查</b><p>不 apply 全局策略、不关闭 Enforcing；实验卡明确标注“只读·检查”。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.22s"><span class="status-dot dot-red" aria-hidden="true"></span><div><b>没有载体就置灰</b><p>持久化执行器在无冷启动载体时保持 Dry-Run 并置灰，不伪装写入成功。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.26s"><span class="status-dot dot-purple" aria-hidden="true"></span><div><b>实验能力默认关</b><p>极客模式总闸默认关闭；开启需滑动确认；停用/退出/超时自动清理还原。</p></div></li>
+          <li class="boundary-item card reveal" style="--d:.3s"><span class="status-dot dot-red" aria-hidden="true"></span><div><b>未实测不虚报</b><p>高风险/未验证项只做标记与说明，不写成已通过，不承诺冷启动持久化。</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="download-card reveal">
+          <div class="download-copy">
+            <span class="eyebrow">DOWNLOAD</span>
+            <h2 id="download-title">只提供一个安装包，下载前请核对哈希</h2>
+            <p class="download-sub">当前版本只通过这一个大按钮分发。页面不提供源码包、验证记录或 QA 报告下载；这些信息在应用内「开源与构建审计」查看。</p>
+
+            <div class="apk-head">
+              <img class="apk-icon" src="./assets/app-icon.png" width="64" height="64" alt="提权 tools 应用图标">
+              <div>
+                <div class="apk-name" data-config="apkTitle">提权 tools 安装包</div>
+                <div class="apk-line"><span class="mono" data-config="version">v0.35.2</span><span class="sep">·</span><span class="mono" data-config="apkSize">2.27 MB</span><span class="sep">·</span><span class="mono" data-config="releasedAt">2026-12-19</span></div>
+              </div>
+            </div>
+
+            <dl class="apk-meta">
+              <div><dt>包名</dt><dd class="mono" data-config="packageName">com.dsh.perf.root</dd></div>
+              <div><dt>最低系统</dt><dd class="mono" data-config="minAndroid">Android 7.0 (API 24)</dd></div>
+              <div><dt>原生引擎</dt><dd class="mono">arm64-v8a</dd></div>
+              <div><dt>更新日期</dt><dd class="mono" data-config="releasedAt">2026-12-19</dd></div>
+            </dl>
+
+            <div class="sha-box">
+              <div class="sha-head"><span class="mono-label">SHA-256</span><span class="sha-hint">下载后请先核对哈希</span></div>
+              <div class="sha-row">
+                <code class="sha-value" id="sha-value" data-config="sha256">d77ed6c0986640892adfc3efe529879888d0101d65303739ab16368d425f5bc1</code>
+                <button class="copy-btn" type="button" id="copy-sha" aria-label="复制 SHA-256"><svg class="icon"><use href="#i-copy"/></svg><span>复制</span></button>
+              </div>
+              <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+            </div>
+
+            <a class="btn btn-primary btn-lg btn-block" data-config-href="apkUrl" href="https://github.com/wanxuanzhi/tiquan-tools/releases/download/v0.35.2/root.apk" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-download"/></svg>立即下载 APK
+            </a>
+            <p class="download-fine">下载走 GitHub Release；源码、构建审计与安全策略见仓库：<a class="repo-inline" href="https://github.com/wanxuanzhi/tiquan-tools" target="_blank" rel="noopener">github.com/wanxuanzhi/tiquan-tools</a>。</p>
+          </div>
+
+          <aside class="download-side" aria-label="安装包说明">
+            <div class="apk-tile">
+              <img src="./assets/app-icon.png" width="96" height="96" alt="" aria-hidden="true">
+              <div class="apk-tile-text">
+                <span class="mono-label">APK</span>
+                <strong data-config="appName">提权 tools</strong>
+                <span class="mono" data-config="version">v0.35.2</span>
+              </div>
+            </div>
+            <ul class="download-points">
+              <li>当前只分发这一个 APK；没有源码包/验证记录/QA 报告下载。</li>
+              <li>应用内「开源与构建审计」可查看构建信息与安全策略。</li>
+              <li>本机实测：<span data-config="testedDevice">Xiaomi 23127PN0CC · Android 16 · KernelSU 3.3.1</span>。</li>
+            </ul>
+            <p class="compat-note"><span class="mono-label">适配说明</span><span data-config="compatibility">已在本机 Xiaomi 23127PN0CC · Android 16 · KernelSU 3.3.1 实测；其它机型请先在应用内查看环境自检与兼容矩阵，不保证所有设备。</span></p>
+            <p class="risk-note">临时 Root、模块、锁频与清理都有风险。请只在能接受数据丢失/无法开机风险的前提下使用，并只用来源可信、哈希一致的安装包。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">几个你可能先问的问题</h2>
+          <p>没有“先联网才能用”、没有广告统计，也不把实验功能说成默认开启。下面是最常被问到的边界。</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item card reveal" style="--d:.02s">
+            <summary>需要永久 Root 吗？</summary>
+            <p>不需要。临时 Root 只在当前开机生效，重启即失效；支持 KernelSU / APatch / Shizuku 等可用通道时按设备回退，没有稳定通道时会明确失败，不会假装拿到永久 Root。持久化执行器在没有冷启动载体时保持 Dry-Run 并置灰。</p>
+          </details>
+          <details class="faq-item card reveal" style="--d:.06s">
+            <summary>会偷数据吗？默认联网吗？</summary>
+            <p>核心功能默认离线；不集成广告与行为统计 SDK，仅记录 Root 成功/失败状态。AI 诊断是默认关闭的可选外挂：只有在设置里填入接口并勾选同意后才会请求，发送前会展示要发送的内容；联网诊断只发送你勾选的数据。</p>
+          </details>
+          <details class="faq-item card reveal" style="--d:.1s">
+            <summary>实验功能为什么默认停用？</summary>
+            <p>会话挂载 / OverlayFS、ro.* 属性伪装、SELinux 策略微调（仅检查）、反检测自检都放在“实验性能力（极客模式）”总闸后面，默认关闭。开启需 GlassSheet 风险确认 + 滑动确认；状态区分为“未启用·实验 / 已启用·实验 / 只读·检查”。所有写入前快照、写后回读、失败自动回滚；停用/退出/超时恢复，不承诺冷启动持久化。</p>
+          </details>
+          <details class="faq-item card reveal" style="--d:.14s">
+            <summary>现在有源码包、验证记录或 QA 报告下载吗？</summary>
+            <p>源码、构建审计与安全策略在 GitHub 仓库 <a class="repo-inline" href="https://github.com/wanxuanzhi/tiquan-tools" target="_blank" rel="noopener">github.com/wanxuanzhi/tiquan-tools</a> 查看；APK 安装包走仓库的 Release 下载。</p>
+          </details>
+          <details class="faq-item card reveal" style="--d:.18s">
+            <summary>下载后怎么核对完整性？</summary>
+            <p>用页面下载区的等宽 SHA-256 与本地文件比对：手机可用支持哈希校验的文件管理器；命令行可用 <code>sha256sum 提权tools-0.35.2.apk</code>。不一致请不要安装。</p>
+          </details>
+          <details class="faq-item card reveal" style="--d:.22s">
+            <summary>哪些机型能用？</summary>
+            <p>本机实测设备为 <span data-config="testedDevice">Xiaomi 23127PN0CC · Android 16 · KernelSU 3.3.1</span>；原生引擎为 arm64-v8a，最低 Android 7.0（API 24）。其它机型会先跑环境自检与兼容矩阵，不保证全部内核/机型；未在真机验证的项会在应用内明确标出，不虚报为已通过。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-terminal"/></svg></span>
+          <div><strong>提权 tools</strong><span>Apache-2.0 · <span class="mono" data-config="version">v0.35.2</span></span></div>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#understand">一眼看懂</a>
+          <a href="#capabilities">能力</a>
+          <a href="#boundary">安全边界</a>
+          <a href="#download">下载</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <button class="btn btn-ghost btn-small" type="button" data-feedback-open>留个反馈</button>
+      </div>
+      <p class="footer-note">源码、构建审计与安全策略见仓库 <a class="repo-inline" href="https://github.com/wanxuanzhi/tiquan-tools" target="_blank" rel="noopener">github.com/wanxuanzhi/tiquan-tools</a>；APK 走 Release 下载。</p>
+      <p class="footer-risk">风险提示：本应用面向理解系统风险的用户。临时 Root、模块、锁频、能力包与清理操作可能造成数据丢失、系统不稳定或无法开机；请只使用来源可信、能核对 SHA-256 的安装包，并自行确认每一步。</p>
+      <div class="footer-bottom"><span>© 2026 提权 tools</span><span>Apache-2.0</span><span class="mono">com.dsh.perf.root</span></div>
+    </div>
+  </footer>
+
+  <button class="feedback-fab" type="button" data-feedback-open aria-label="打开反馈窗口">
+    <svg class="icon"><use href="#i-chat"/></svg><span>反馈</span>
+  </button>
+
+  <dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-title">
+    <form class="feedback-form" id="feedback-form" novalidate>
+      <div class="dialog-head">
+        <div>
+          <span class="eyebrow">FEEDBACK</span>
+          <h3 id="feedback-title">留个反馈</h3>
+        </div>
+        <button class="icon-btn" type="button" data-feedback-close aria-label="关闭反馈窗口"><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <p class="dialog-sub">Bug、想要的功能、页面文案问题都可以。当前反馈通道预留了配置位，接入后会直接提交；未接入时会把内容复制到剪贴板，不会假装已发送。</p>
+      <label class="field"><span>类型</span>
+        <select id="feedback-kind" name="kind">
+          <option value="问题 / Bug">问题 / Bug</option>
+          <option value="功能建议">功能建议</option>
+          <option value="页面文案">页面文案</option>
+          <option value="其他">其他</option>
+        </select>
+      </label>
+      <label class="field"><span>内容 <em>必填</em></span>
+        <textarea id="feedback-message" name="message" rows="4" maxlength="2000" required placeholder="遇到了什么、想看到什么，尽量写清楚版本与机型。"></textarea>
+      </label>
+      <label class="field"><span>联系方式 <em>可选</em></span>
+        <input id="feedback-contact" name="contact" type="text" maxlength="120" autocomplete="off" placeholder="邮箱 / 其他联系方式，方便后续回复">
+      </label>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost btn-small" type="button" data-feedback-close>取消</button>
+        <button class="btn btn-primary btn-small" type="submit" id="feedback-submit">复制反馈内容</button>
+      </div>
+      <p class="feedback-status" id="feedback-status" role="status" aria-live="polite"></p>
+      <p class="feedback-channel" id="feedback-channel"></p>
+    </form>
+  </dialog>
+</body>
+</html>

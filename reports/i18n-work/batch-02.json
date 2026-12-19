@@ -1,0 +1,2310 @@
+[
+ {
+  "s": "关闭自动禁用…",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "开启后，连续失败达到阈值且存在最近安装模块记录时，若当前有 Root 通道，",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "本应用只写入该模块的 disable 标记（不删除模块文件），并记录审计；可在本页撤销。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "没有 Root 通道时只记录并提示。自动禁用不能阻止开机早期 bootloop。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "关闭后不再自动写入 disable 标记；已经写入的标记会保留，可在本页手动撤销。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "开启自动禁用最近安装模块？",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "关闭自动禁用？",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动关闭",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "没有可撤销的自动禁用记录",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "撤销自动禁用？",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "将只移除模块 ",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": " 的 disable 标记并回读确认，不删除模块文件。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "撤销后该模块下次启动会恢复启用。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动撤销",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "已开启自动禁用（需要有 Root 通道）",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "已关闭自动禁用",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "设置已保存",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "撤销没有返回结果",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "已撤销自动禁用",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "撤销未完成",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "恢复本应用状态？",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n执行顺序如上。没有可用 Root 通道时会跳过需要 Root 的项，",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "不会绕过授权提示，也不会调用其他提权方式。",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动开始恢复",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "恢复没有返回结果",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "恢复流程已返回",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "恢复未完成/部分完成",
+  "files": [
+   "BootGuardActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取 boot_id，未记录本次启动",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "同一启动的重复广播，未重复记录，也未计失败",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "上一次待定启动未完成稳定标记，计一次失败；当前连续失败 ",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "已记录待定启动，等待稳定标记",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "无法读取 boot_id，未标记启动稳定",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "没有待定启动记录，忽略稳定广播",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "稳定广播属于旧启动，已忽略",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "启动稳定标记成功，连续失败计数清零",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "连续失败 ",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": " 次，未达到阈值 ",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "；不给出模块禁用建议。",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "连续失败已达阈值 ",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "，但没有最近安装模块记录；只建议安全模式，无法给出具体禁用目标。",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "，但最近安装记录中的模块 id 不合法；",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "拒绝自动禁用，仅提示人工检查。",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "：建议禁用最近安装的模块 ",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "（仅建议，未修改 /data/adb/modules）。",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "；自动禁用已开启但当前没有 Root 通道，只记录并提示，未修改 /data/adb/modules。",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "：将在安全模式保护下尝试禁用最近安装的模块 ",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "（只写 disable 标记，不删文件；可撤销并记审计）。",
+  "files": [
+   "BootGuardCore.java"
+  ]
+ },
+ {
+  "s": "启动历史不可用",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "最近 ",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": " 分钟记录到 ",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": " 次成功启动",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "，达到提醒阈值（",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": " 次）——疑似启动风暴，但这只是提醒，不是诊断。",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "，未达到提醒阈值（",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": " 次）。",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "\n相邻成功启动的构建指纹不同：可能是系统/OTA 更新，不能据此断定是模块问题。",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "\n窗口按系统墙上时间统计；开机后校时/改时间可能造成漏报或误报。",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "\n本应用只能在系统成功开机并运行后记录；真正卡在开机早期的故障无法由这些记录发现。",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "（暂无记录）",
+  "files": [
+   "BootStorm.java"
+  ]
+ },
+ {
+  "s": "读取包信息失败：",
+  "files": [
+   "BuildAudit.java"
+  ]
+ },
+ {
+  "s": "读取 APK 哈希失败：",
+  "files": [
+   "BuildAudit.java"
+  ]
+ },
+ {
+  "s": "模板：调试标记（属性）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "模板：CPU0 调速器（调度）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "模板：hosts（挂载示例）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "演示：失败回滚（仅测试）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "演示：权限条目缺失（仅测试）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "演示：YAML（仅测试）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用能力包",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "声明式能力包",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "纯本地 JSON 清单：只允许白名单动作，先校验、检查执行环境，再滑动二次确认。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "不执行任意脚本、不联网、不下载。本版真实执行 prop.set（debug.* 与只读属性白名单）、",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "scheduler.set、hosts.add、mount.bind 与 authorize.package。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "当前状态",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "回滚并禁用当前能力包",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "选择能力包",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "选择本地 .json / .yaml 文件（最大 64KB），或载入内置模板。脚本不在支持范围；YAML 只接受与 JSON 相同的严格 schema。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "选择本地 JSON / YAML 文件",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "预期 SHA-256（可选）",
+  "files": [
+   "CapabilityActivity.java",
+   "PersistActivity.java"
+  ]
+ },
+ {
+  "s": "未填写预期 SHA-256：只显示文件哈希，不阻止启用。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "校验与预览",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "还没有选择能力包。校验通过后才能启用；校验器不会执行任何动作。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "选择能力包后会只读检查执行环境（Root、resetprop、pm、mount 等）；",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "缺少必要条件时启用按钮会置灰并说明原因。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "请选择能力包",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "导出为模块 ZIP（仅白名单动作）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "导出只转换可控的 prop.set / scheduler.set，生成不含脚本执行器的外部模块骨架；",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "含 hosts.add / mount.bind / authorize.package 等动作的包会被整体拒绝导出，",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "不会为它们生成任意脚本。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "导出后的外部模块不再受本应用白名单执行器约束，安装/启用需由外部管理器另行确认。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "与已安装模块的冲突检查",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "校验通过后会在后台只读读取已安装模块，比较属性键、/system/etc/hosts 与已采集到的调度节点写入；",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "不执行模块脚本、不修改模块。无法读取模块快照时会明确提示未完成。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "执行结果",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "尚无执行。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "AI 能力包审计建议（可选，默认关闭）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "只发送当前能力包的结构化摘要（id/名称/版本/动作清单/哈希），不发送设备数据。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "AI 建议不替代本地校验、二次确认和白名单执行器，也不会自动启用/导出。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "默认关闭，每次发送前需预览确认。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "AI 审计当前能力包（先预览）",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "边界与系统影响：prop.set 允许 debug.*（setprop）与 9 个只读属性白名单（resetprop -n，重启恢复）；",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "scheduler.set 仅允许 CPU0..31 的调速器/频率节点与 GPU 指定节点（重启重置）。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "hosts.add 会把原 /system/etc/hosts 与注入项合并生成 /data/adb/capability/<id>/hosts（root 0644），",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "再用 mount --bind 覆盖 /system/etc/hosts；mount.bind 把包目录内已存在文件绑定到 /system/etc/hosts；",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "两者重启后挂载自动消失，应用前要求目标未被其他来源挂载。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "authorize.package 通过 pm grant 授予权限，授予结果跨重启保留，回滚只在应用前未授予时撤销。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "全部动作需要 Root；应用前快照，写入后回读校验，任何失败自动回滚已写入项；不会开机自动应用。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "来源不明的包不要启用；本地校验与哈希不是信任根。",
+  "files": [
+   "CapabilityActivity.java"
+  ]
+ },
+ {
+  "s": "模块 ",
+  "files": [
+   "CapabilityConflictCheck.java",
+   "ModuleRollback.java"
+  ]
+ },
+ {
+  "s": " 的 system.prop 也声明了 ",
+  "files": [
+   "CapabilityConflictCheck.java"
+  ]
+ },
+ {
+  "s": "；启用能力包后两边可能互相覆盖。",
+  "files": [
+   "CapabilityConflictCheck.java"
+  ]
+ },
+ {
+  "s": " 已经提供 /system/etc/hosts；能力包的 hosts / 绑定动作",
+  "files": [
+   "CapabilityConflictCheck.java"
+  ]
+ },
+ {
+  "s": "会与模块的 hosts 文件冲突，可能被覆盖或覆盖模块内容。",
+  "files": [
+   "CapabilityConflictCheck.java"
+  ]
+ },
+ {
+  "s": " 的脚本文本中出现了 ",
+  "files": [
+   "CapabilityConflictCheck.java"
+  ]
+ },
+ {
+  "s": "；运行期可能互相写入。仅基于已采集脚本，不代表完整依赖关系。",
+  "files": [
+   "CapabilityConflictCheck.java"
+  ]
+ },
+ {
+  "s": "1 卸载挂载",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "2 hosts 还原",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "3 属性/调度",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "4 授权",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "应用",
+  "files": [
+   "CapabilityExecutor.java",
+   "ToolboxActivity.java",
+   "TunerQuickActions.java"
+  ]
+ },
+ {
+  "s": "跳过（设备已重启）",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "能力包为空",
+  "files": [
+   "CapabilityExecutor.java",
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包包含未知动作，不能用自动执行器启用。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "没有可用的命令执行器",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "动作未通过执行器白名单：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "能力包不能同时包含 hosts.add 与 mount.bind：两者都会改写 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "，请只保留一种。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "读取属性旧值失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "属性旧值过长或包含控制字符，无法安全回滚：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "只读属性的当前值无法安全写回，已停止：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "属性新值未通过白名单：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "读取调度节点旧值失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "调度节点旧值无法安全回滚：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "调度值未通过白名单：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "应用未安装或无法读取包信息：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "权限条目不存在：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "读取挂载状态失败，未修改任何值：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "目标 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 当前已被挂载；为避免覆盖其他模块或重复挂载，",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已停止，未修改任何值。请先处理现有挂载。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "绑定源文件不存在或不是普通文件：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "；请先在 /data/adb/capability/",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "/ 下放置该文件，再重试。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "无法计算 hosts 文件校验摘要，未修改任何值。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "无法计算原始 hosts 校验摘要，未修改任何值。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "生成本机快照失败，未修改任何值：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "生成 hosts 文件失败，未挂载，未修改系统 hosts。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "生成 hosts 文件后无法计算校验摘要，未挂载。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "失败项",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已应用 ",
+  "files": [
+   "CapabilityExecutor.java",
+   "SessionSpoofManager.java"
+  ]
+ },
+ {
+  "s": " 项动作并逐项回读。\n",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "写入属性失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "写入属性后回读不一致（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "写入调度节点失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "写入调度节点后回读不一致（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "pm grant 失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "授权后回读未确认已授予（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "挂载 hosts 失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "挂载 hosts 后回读不一致",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设置挂载源标签失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "）；未挂载",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "bind 挂载失败（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "bind 挂载后回读不一致",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "未知动作类型",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "hosts 基线哈希非法",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "超时",
+  "files": [
+   "CapabilityExecutor.java",
+   "DeviceTools.java",
+   "EngineWizardActivity.java",
+   "MainActivity.java",
+   "ModuleProbe.java"
+  ]
+ },
+ {
+  "s": "退出码 ",
+  "files": [
+   "CapabilityExecutor.java",
+   "DeviceTools.java",
+   "KernelPulse.java",
+   "LogTools.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取 hosts 模式/所有者/上下文",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "hosts 模式/所有者/上下文未通过白名单",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "无法读取绑定源文件模式/上下文",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "绑定源文件模式/上下文未通过白名单",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "没有已启用的能力包记录",
+  "files": [
+   "CapabilityExecutor.java",
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "能力包记录没有可回滚的变更",
+  "files": [
+   "CapabilityExecutor.java",
+   "RecoveryCoordinator.java"
+  ]
+ },
+ {
+  "s": "回滚记录包含非法或越界项，拒绝执行回滚；记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "回滚快照元数据非法或越界，拒绝执行回滚；记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启，修改已失效/挂载已自动消失，跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启：属性/调度/挂载已随重启失效，记录已清理，无需写入。\n",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启：属性/调度/挂载项已失效并清理记录，但授权项（pm grant）跨重启保留，",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "仍需 Root 才能撤销；当前没有可用的 Root 通道，记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root 通道；未执行回滚，记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "缺少 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 命令，无法回滚授权项；记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "缺少 resetprop 工具，无法恢复只读属性；记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 命令，无法校验/还原挂载项；记录保留。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启，挂载已自动消失，跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启，hosts 快照还原跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "bind 源 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启，源文件标签还原跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "设备已重启，属性/调度已重置，跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已自动回滚：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "回滚未完全成功：恢复 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 项，跳过 ",
+  "files": [
+   "CapabilityExecutor.java",
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": " 项，警告 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 项，失败 ",
+  "files": [
+   "CapabilityExecutor.java",
+   "RecoveryPlan.java",
+   "SelfHealRunnerLogic.java"
+  ]
+ },
+ {
+  "s": " 项；记录保留，可修复后重试。\n",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "回滚完成：恢复 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 项。\n",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "读取当前值失败：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "跳过：当前值已被其他来源修改",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "缺少 resetprop 工具，无法恢复只读属性",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "写回旧值失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "写回旧值后回读不一致",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已恢复旧值",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "异常：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "无法确认包状态（未安装或无法读取）",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "权限条目不存在，无法确认授权状态",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "跳过：应用前已是授予状态，不撤销",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "警告：拒绝通过回滚修改本应用自身权限（旧记录可能来自旧版本）",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "跳过：当前未授予，无需撤销",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "pm revoke 失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "撤销后回读未确认已取消",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已撤销授权",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "读取挂载状态失败：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "目标未挂载，但清理生成的 hosts 文件失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "跳过：目标当前未挂载，已清理生成的 hosts 文件",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "跳过：目标当前未挂载，无需卸载",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "跳过：目标当前由其他来源挂载，未卸载",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "umount 失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "umount 后回读仍显示目标被挂载",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已卸载但清理生成的 hosts 文件失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已卸载并清理生成的 hosts 文件",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已卸载",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "警告：目标仍由 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 挂载，跳过 hosts 字节/权限/上下文还原；不能声称完全还原",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已是基线状态（字节/模式/所有者/上下文一致），跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "缺少 hosts 快照文件，无法还原字节",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "还原 hosts 字节/权限/所有者失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "还原 hosts 权限失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "还原 hosts 所有者失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "还原 hosts SELinux 上下文失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "；当前 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "，基线 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "回读与基线不一致：当前 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已还原 hosts 字节/权限/所有者/上下文（仅还原与基线不同的部分）",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 挂载，跳过 bind 源文件标签/模式还原；不能声称完全还原",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已是基线状态（源文件模式/标签一致），跳过",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "还原源文件模式失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "警告：源文件 SELinux 标签已被其他来源修改（当前 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "），未覆盖；基线 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "；不能声称完全还原",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "还原源文件 SELinux 标签失败",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "标签",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "警告：",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "；不能声称完全还原，已写入诊断报告",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "警告：源文件模式/标签回读与基线不一致；当前 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已还原 bind 源文件模式与 SELinux 标签",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已写入并回读（快照已保存）",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已写入并回读",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "已授予并回读",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "源文件标签已设为 hosts 目标上下文（已存原始快照）",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "没有选择能力包",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "没有可用的 Root（su 或临时 Root），无法执行系统级修改；请先授予 Root。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 命令，无法创建/还原执行前快照。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "缺少 resetprop 工具（KernelSU / Magisk / APatch 自带），无法修改 ro 只读属性。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 命令，无法安全授予/回读应用权限。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "不能通过能力包修改本应用自身已声明的权限（",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "）：pm grant/revoke 可能终止本应用进程并打断回滚；请在系统设置中手动处理。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": " 命令，无法安全挂载/校验/回滚 hosts。",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "属性 ",
+  "files": [
+   "CapabilityExecutor.java",
+   "CapabilityPack.java",
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "调度节点 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "hosts 挂载 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "bind 挂载 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "授权 ",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "未知项",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "预检",
+  "files": [
+   "CapabilityExecutor.java"
+  ]
+ },
+ {
+  "s": "注意：导出后的外部模块不再受本应用的能力包白名单执行器约束；安装后由模块管理器",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "以 root 执行 service.sh，本应用无法阻止、审计或自动回滚其行为。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出仅包含当前白名单允许的 prop.set / scheduler.set 转换；",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "hosts.add / mount.bind / authorize.package 虽然可由本应用执行器真实执行，",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "但不会写入导出的外部模块脚本；含这些动作的能力包会被整体拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包为空或未通过校验",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "第 ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 个动作无效",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 个动作（",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "不受导出支持：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "。本导出只转换白名单可执行的 prop.set / scheduler.set；",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "hosts.add / mount.bind / authorize.package 等不会写入导出脚本，",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "也不会生成对应命令。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包解析结果为空",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包未通过校验",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包未通过校验，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包为空，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包 id 不合法，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "id 不合法",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包版本不合法，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "version 不合法",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "能力包包含导出不支持的动作",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出被拒绝：能力包含有导出不支持的动作，未生成任何文件。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "拒绝原因见 reasons；不会生成看似可执行的脚本。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "缺少原始能力包 JSON，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "原始 JSON 为空",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "无法按 UTF-8 编码原始能力包 JSON。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "原始 JSON 编码失败",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "原始能力包 JSON 为空或超过大小上限。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "原始 JSON 大小超限",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "原始能力包 JSON 与已校验能力包的 SHA-256 不一致，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "原始 JSON 与能力包不一致",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出 ZIP 文件名不合法或过长（上限 ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 字符）。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "文件名不合法或过长",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "缺少导出目录，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出目录为空",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出目录路径无法规范化。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出目录不可用",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "无法创建导出目录。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "无法创建导出目录",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出路径不是目录，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出路径不是目录",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出目标路径无法规范化。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "目标路径不可用",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出目标路径越出导出目录，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "目标路径越界",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "生成导出内容时失败：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "生成内容失败",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出条目过多，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "条目数超限",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出条目路径不合法：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "条目路径不合法",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出条目过大：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "（上限 ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 字节）",
+  "files": [
+   "CapabilityExporter.java",
+   "DeviceTools.java",
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "条目大小超限",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "导出内容总大小超过上限 ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 字节。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "总大小超限",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "生成 ZIP 失败：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "ZIP 生成失败",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "生成的 ZIP 为空或超过大小上限 ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "ZIP 大小超限",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "临时导出路径越出导出目录，拒绝导出。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "临时路径越界",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "目标路径已是目录，拒绝覆盖。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "目标路径是目录",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "目标 ZIP 已存在且无法覆盖。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "无法覆盖已有文件",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "无法写入最终 ZIP 文件。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "写入 ZIP 失败",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "写入导出 ZIP 失败：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "已导出外部模块 ZIP：",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 字节，",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": " 个条目）。",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# 由 CapabilityPack 导出器生成的外部模块启动脚本。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# 能力包 id: ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# 版本: ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# 仅包含白名单允许的 prop.set / scheduler.set 转换。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# 警告：安装为外部模块后，本脚本由 Magisk/KernelSU 在开机时以 root 执行，\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# 不再受本应用的白名单执行器约束；本应用无法阻止、审计或自动回滚它。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "# CapabilityPack 外部模块\n\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 能力包 id: `",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 名称: ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 版本: `",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 原始 JSON SHA-256: `",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 动作数: ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 能力包声明 SDK 范围: ",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "## 重要警告（必读）\n\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "本 ZIP 是给 Magisk / KernelSU 等模块管理器安装的外部模块，不是本应用内的能力包。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "安装并重启后，`service.sh` 会由模块管理器以 root 权限执行。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "本应用不会安装、启用、审计或自动卸载这个外部模块；如需撤销，请在模块管理器中卸载并重启。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "本 ZIP 只包含导出时列出的 prop.set / scheduler.set 转换；",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "hosts.add / mount.bind / authorize.package 等动作已在导出前拒绝，",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "没有生成对应脚本。\n\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "## 包含的动作\n\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "\n## 文件说明\n\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- `module.prop`：模块元数据。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- `service.sh`：只包含上述 prop.set / scheduler.set 的固定命令转换。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- `capability-pack.json`：原始能力包 JSON（未改写），仅含能力包格式字段。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "- 不包含 token、密钥、keystore、设备标识或本应用私有数据。\n",
+  "files": [
+   "CapabilityExporter.java"
+  ]
+ },
+ {
+  "s": "CPU 节点 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "绑定路径 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "授权包 ",
+  "files": [
+   "CapabilityPack.java",
+   "ModuleCapabilityConverter.java"
+  ]
+ },
+ {
+  "s": "未知动作 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "校验失败：处理能力包时发生内部错误",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "JSON 内容为空",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "文件过大：UTF-8 编码超过 ",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "无法按 UTF-8 读取能力包内容",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "文件过大：UTF-8 编码为 ",
+  "files": [
+   "CapabilityPack.java",
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": " 字节，超过 ",
+  "files": [
+   "CapabilityPack.java",
+   "CapabilityYaml.java"
+  ]
+ },
+ {
+  "s": "YAML 转换后的 JSON 解析失败",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "JSON 解析失败：格式不正确",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ },
+ {
+  "s": "顶层必须是 JSON 对象",
+  "files": [
+   "CapabilityPack.java",
+   "PersistRoute.java"
+  ]
+ },
+ {
+  "s": "未知根字段：",
+  "files": [
+   "CapabilityPack.java"
+  ]
+ }
+]

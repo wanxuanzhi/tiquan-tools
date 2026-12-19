@@ -1,0 +1,1346 @@
+[
+ {
+  "s": "三星 Galaxy S26 Ultra 临时 Root；支持多种管理器与可选自动恢复。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "GhostLock 示例（ZTE A2322）",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "按机型和内核版本适配的临时 Root PoC；只能作同类方案参考。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "魅族 20 Pro 临时 Root 指南",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "DirtyFrag（CVE-2026-43284）与 GhostLock（CVE-2026-43499）两条路线对比。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "DirtyFrag 临时 Root 指南",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "利用内核内存管理漏洞的临时 Root 方案说明。",
+  "files": [
+   "src/com/dsh/perf/root/Catalog.java"
+  ]
+ },
+ {
+  "s": "Android 14+ 但系统未提供循环计数，/sys/class/power_supply/*/cycle_count 也不可读",
+  "files": [
+   "src/com/dsh/perf/root/DeviceTools.java"
+  ]
+ },
+ {
+  "s": "需要 Android 14+/API 34，或 /sys/class/power_supply/*/cycle_count 可读",
+  "files": [
+   "src/com/dsh/perf/root/DeviceTools.java"
+  ]
+ },
+ {
+  "s": "无法创建 selfroot 目录",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "缺少目录",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "无法备份旧 ksud",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "无法保存 ksud",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "官方 ksud 下载并校验完成（GPL-3.0）",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "下载失败",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "下载地址不是 GitHub 官方域名",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "重定向缺少地址",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "重定向过多",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "下载失败 HTTP ",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "下载内容超过固定大小，已拒绝",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "下载官方 ksud…",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "文件大小不符：",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "SHA-256 校验失败，已删除下载",
+  "files": [
+   "src/com/dsh/perf/root/KsudDownloader.java"
+  ]
+ },
+ {
+  "s": "GitHub 请求失败：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "GitHub 请求失败：HTTP ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": " 个公开仓库；结果不代表适用于本机。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "GitHub 请求/解析失败：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法判断：updateJson 必须是允许的 HTTPS 地址（不访问本机回环/明文地址）。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法判断：网络无响应\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法判断：HTTP ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法判断：updateJson 超过 256KB 上限\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法判断：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "来源主机：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "；远端版本：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "zipUrl 主机：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "（与 updateJson 主机不同，请核对）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法比较版本：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "发现新版本（比较依据：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "）；本工具不会下载/安装。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未发现更新（比较依据：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "更新说明（截断）：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有模块声明 updateJson；无需检查。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n只读检查：不下载 zipUrl、不安装/修改模块、不轮询。更新说明是远端 JSON 文本，不能当作可信指令。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n检查失败：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "预期 SHA-256 格式错误：需要 64 位十六进制",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在只读审计模块 ZIP（不安装）…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开 ZIP 内容",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "ZIP 超过审计上限",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已装模块采集提示：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "ZIP 预检失败：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n（安装前会再次复算该值并强制比对；不一致将拒绝安装。）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未填写预期 SHA-256：只做预检哈希展示与安装前复算。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已填写预期 SHA-256，且与 ZIP 实际哈希一致。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已填写预期 SHA-256，但校验未通过；本次不能安装。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n本次预检为只读，未安装或执行脚本；结果仍是启发式，不能保证无害或兼容。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n当前有可用的 Root/Shizuku 通道：如继续，点“安装模块”后会再次确认并把该 ZIP 交给 ksud。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n当前没有可用的 Root 通道，因此只能预检，不能在本应用安装。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块 ZIP 预检 / 安装",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块 ZIP 预检",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "安装模块",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "安装文件已失效，请重新选择 ZIP 预检",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "确认安装模块？",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "将调用本机 ksud，把刚才审计过的 ZIP 安装为 KernelSU 模块。\n\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 安装前请确认来源可信；预检/兼容性结果不能保证无害。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 安装通常需要重启或按模块要求重启相关进程后生效；本应用不会自动重启。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 临时 Root 冷重启后失效，但模块文件和脚本可能留在 /data/adb。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动确认安装模块",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已有模块安装在进行",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权并获得可用 Root",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在通过 ksud 安装模块…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块已安装",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n\nksud 输出尾部：\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块安装失败",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "先选择模块 ZIP 只读审计脚本、结构及与已装模块的兼容冲突；当前有 Root/Shizuku 时，审计后还会二次确认，才可调用 ksud 安装。安全检测只在这个动作触发。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "预期 SHA-256（可选，64 位十六进制）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "留空：只展示并复算预检哈希；填写：安装前必须与来源提供的 SHA-256 一致，不一致会拒绝安装。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在预检…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "选择 ZIP 做预检",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有读到模块元数据",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "兼容性检查失败：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "提示",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "严重",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "高",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "中",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "低",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块兼容性（常驻检查）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "获得可用的 Root 后，会自动读取模块元数据检查 ID、Zygisk/Xposed 提供者、system 覆盖和配置文件冲突。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在检查模块兼容性…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未发现已知的模块兼容性冲突。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": " 条兼容性提示：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": " 条。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "读取提示：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "兼容性检查会随模块读取和操作前自动运行；它不扫描脚本正文，脚本安全审计只在刷入临时 Root、刷入模块或运行模块时触发。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "重新检测兼容性",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要本机授权 + 可用的 Root（直接 su，或已授权的 Shizuku shell su）。这里只处理当前开机内可热启动/热重启的模块；临时 Root 引擎在方案页/超级引擎页按你的点击执行。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权，才能检测 Root 并读取 /data/adb/modules。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "打开 Root 管理器授权",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "检测 Root",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "刷新模块/进程",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "点“检测 Root”后，系统可能弹出 Root 管理器的授权框；拒绝也没有关系。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前 Root 由本应用自建 Root 守护提供（当前开机）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块与进程可直接通过该守护读取，不依赖 Shizuku 或外部 Root 管理器；临时 Root 在冷重启后失效。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "当前 Root 只有 shell 通道可用（当前开机）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块与进程会通过已授权的 Shizuku shell su 读取；临时 Root 在冷重启后失效。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有检测到可用的 Root。可以先到“临时 Root 方案”页查找按机型/内核匹配的公开项目；",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "取得临时 Root 后回到本页刷新。如果已安装 Shizuku 且已授权，本应用会尝试通过 shell su 识别临时 Root。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "去方案页",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在读取模块与相关进程…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块（",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "查看模块操作日志",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "没有读到模块。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 已启用",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": " · 已停用",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "核心框架模块，已保护，不在本页启停。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "相关进程（只读）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未发现匹配的相关进程。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未读取到模块（可能 /data/adb/modules 为空或 su 被拒绝）。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "核心框架模块，已保护",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块？",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 只写入或移除 disable 文件；通常要重启后才真正生效。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 临时 Root 在重启后会失效。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 不兼容的模块可能影响系统稳定性；请确认来源可信。\n\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "这是系统修改：写入后本应用会回读当前模块状态并记录日志；",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "若结果异常请在模块页用快照恢复。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在写入…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已写入，重启后通常生效",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "操作失败（su 被拒绝或模块不存在）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块操作日志（本机）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "暂无模块操作记录。启停、卸载和安装操作会记录在这里；安装/卸载的详细 ksud 输出在操作完成对话框里。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "核心框架模块，已保护，不能卸载",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要可用的 Root/Shizuku 通道",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块 id 非法，拒绝卸载",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "卸载模块？",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 将调用 ksud 删除模块文件/目录，通常会重启后完全生效；如果模块当前已挂载，",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "卸载不保证立刻撤销本开机内的挂载/进程。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 卸载通常不可撤销。应急“配置备份”只保存模块开关状态，不保存模块文件。\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "· 若这是你唯一的救砖路径，请先确认能重新安装该模块。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "向右滑动卸载模块",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在通过 ksud 卸载模块…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "卸载命令已成功执行",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "卸载失败",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块卸载命令成功",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模块卸载失败",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "例：http://127.0.0.1:7863/v1",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "模型（多个用英文逗号分隔，按顺序回退）：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "例：cn:deepseek-v4.1-flash,cn:deepseek-v4-pro",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "API Key（Android Keystore 加密保存，仅本机，不写入日志）：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "要问模型的问题：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "例如：这台机器能走哪些路线？",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "联网时会发送给模型服务：品牌、型号、代号、产品名、Android 版本与 SDK、安全补丁、内核、SoC、ABI、SELinux、Bootloader 状态与 verifiedboot、系统指纹、Root 状态与管理器、模块 id 列表、公开项目清单（名称/链接）以及上面的问题。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "我已阅读并同意将上述数据发送给我配置的模型服务；结果仅作建议",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "诊断中…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "联网诊断",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "请先勾选上方联网同意",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "请填写接口地址和模型",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "请填写要问的问题",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "联网结果仅供建议，模型可能出错；它不会自动执行任何操作。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "需要先完成本机授权并勾选联网同意",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在请求模型…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未检测到 Shizuku",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "Shizuku 未运行，请先启动 Shizuku",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "未找到 Shizuku",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开 Shizuku",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "每 1 秒采样，曲线显示最近 60 秒；数据来自本机 /proc、/sys 与系统电池广播，不联网。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "内存、缓存和电池可直接查看。系统 CPU 与 SoC 温度读取需要 ADB（Shizuku）或 Root；本机尚未授权。授权后回到本页可申请 Shizuku 权限，或通过 su 读取。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "ADB（Shizuku）读取 CPU 与温度",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已安装 Shizuku，但服务没有运行。请先在 Shizuku 中启动（ADB / 无线调试）；启动后回到本页即可申请 ADB 权限，不需要 Root。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "打开 Shizuku",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "CPU 与 SoC 温度曲线可通过 ADB（Shizuku）读取，不需要 Root。点击按钮后会由 Shizuku 管理器确认授权；授权后本页会自动使用 Shizuku。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "授权 ADB（Shizuku）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "Shizuku 已授权，正在连接 shell 服务…",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "重试连接",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "CPU 使用率",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "GPU 使用率",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "SoC 温度",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "电池电量",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "功耗估算（电池端粗算）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "CPU 优先 ADB（Shizuku，无需 Root）或 Root；GPU 直接读 sysfs，读不到会尝试 Shizuku；SoC 温度优先经 Shizuku 读取 /sys/class/thermal，失败时直接读取或 Root；Shizuku 与 Root 读取均需先完成本机授权；电池电量、温度与充电状态来自系统电池广播（BatteryManager），不需要新权限；内存、缓存、Swap 直接读取。本页不联网。",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已用 ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "CPU 最高 ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "CPU 频率未知",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": " / 电池 ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "电池端粗算",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "设备未提供电流/电压；不猜测功耗",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "温度偏高：可能触发温控降频；这只是本地粗估提示，不能确认实际降频或功耗。 ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "功耗为电池端电压×电流的粗算，不是 SoC 瞬时功耗；未计充电效率/双电芯差异。 ",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "协议与授权",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "协议版本：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "　文档哈希：",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "首次同意记录",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "逐设备授权记录",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "在线诊断同意",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "查看完整说明（设备授权 · 风险自担）",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "撤回全部同意并清除记录",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "撤回全部同意？",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "将清除首次同意、逐设备授权、在线同意和本机保存的引擎设置，并返回首次门禁。\n\n",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已经发生的系统/模块操作不会自动撤销；临时 Root 通常在重启后消失。\n\n继续？",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "撤回",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "已撤回同意",
+  "files": [
+   "src/com/dsh/perf/root/MainActivity.java"
+  ]
+ },
+ {
+  "s": "正在只读复制所选 ZIP 到应用缓存并分析（不执行脚本、不联网）…",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "分析中…",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "分析失败：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "没有生成任何能力包。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "（未分析）",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "来源 ZIP：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "无法生成能力包（存在阻塞错误），未导出任何内容。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "阻塞错误：\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n来源 ZIP：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "转换完成：已生成受限声明式能力包（未启用、未安装、未执行）。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "已生成预览，但动作列表为空：不能作为可执行能力包导出。",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "已生成受限声明式能力包（仅预览，未启用）\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "已生成预览，但动作列表为空，不能生成可执行能力包\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "（原 id：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "可执行动作：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "（另有 ",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": " 项因超过 32 上限被截断）",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n动作摘要：\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "（无）\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n错误：\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n能力包 JSON：\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "（未发现可疑/未转换项）",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n忽略项：\n",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ },
+ {
+  "s": "\n来源 SHA-256：",
+  "files": [
+   "src/com/dsh/perf/root/ModuleConvertActivity.java"
+  ]
+ }
+]

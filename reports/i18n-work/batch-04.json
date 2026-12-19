@@ -1,0 +1,2310 @@
+[
+ {
+  "s": "相机：未发现相机（CameraManager.getCameraIdList 返回空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机（来源：CameraManager.getCameraIdList + getCameraCharacteristics，共 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": " 个）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机 #",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "：不可用（SecurityException：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "：不可用（CameraAccessException：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "相机",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度传感器（来源：直接读取 /sys/class/thermal/thermal_zone*，有效 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "直接读取无有效热区",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未尝试 Root 回退",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（Context 为空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Root 通道无返回",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Root 通道超时",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度传感器（来源：RootBridge 的 Root 通道，有效 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Root 通道未读到有效热区",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Root 通道失败（退出码 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Root 通道异常（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度传感器：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度传感器",
+  "files": [
+   "DeviceTools.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "/proc/meminfo 中未解析到有效内存项",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "/proc/meminfo 读取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内存（来源：/proc/meminfo）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "总内存：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "可用内存：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "近似：MemFree+Buffers+Cached",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "已用内存：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（总量-可用）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "可用内存：不可用（/proc/meminfo 缺少 MemAvailable/MemFree）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "关键明细：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内存（来源：ActivityManager.MemoryInfo）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "低内存标记：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "；阈值 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "MemoryInfo.totalMem 无效（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "ActivityManager 为空",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "ActivityManager 读取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内存：不可用（/proc/meminfo：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "缺少有效的 MemTotal",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内存",
+  "files": [
+   "DeviceTools.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "/data 路径：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "应用数据目录：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内部数据分区",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内部数据分区：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内部数据分区：路径不可用",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "共享存储路径：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "共享存储",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（挂载状态：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "共享存储：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "存储：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "存储（来源：android.os.StatFs）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "部分不可用：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "存储",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "启动信息",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "属性来源：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "属性来源：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（getprop 未成功：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "已开机时长（含休眠）：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "系统运行时（不含休眠）：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "预计开机时间：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（当前时间-已开机时长，受用户调整系统时间影响）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "开机次数：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（来源：Settings.Global「boot_count」）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "开机次数：不可用（系统未提供）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "开机次数：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "开机次数：不可用（Context 为空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Build 信息：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "厂商/品牌",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "型号",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "设备/产品",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "硬件/主板",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Android 版本",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "安全补丁",
+  "files": [
+   "DeviceTools.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "基础系统",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "构建指纹",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "显示版本/构建 ID",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "增量版本",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "构建类型/标签",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "构建时间",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（原始 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "64 位 ABI",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "不可用（/proc/version 为空）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内核：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "天",
+  "files": [
+   "DeviceTools.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "小时",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "分",
+  "files": [
+   "DeviceTools.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "秒",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "看门狗/无响应复位",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "内核崩溃",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "硬件复位",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "温度触发",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "用户主动重启",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "系统更新",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Recovery 模式",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Bootloader/刷机模式",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "低电量/电压",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "关机流程",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "冷启动",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "硬重启",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "热重启",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "常规重启",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未知（status=",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "良好",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "过热",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "损坏",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "过压",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "故障",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "过冷",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未知（health=",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未连接电源",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "AC 充电器",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "无线充电",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "底座",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未知(0x",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "前置",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "后置",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "外置",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未知（facing=",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未知类型 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "，输出超过 1 MiB 已截断",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "：无有效输出；",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "build.prop 回退（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "，后者覆盖前者",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "标准 build.prop 路径均不可读",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "无结果",
+  "files": [
+   "DeviceTools.java",
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "无输出",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（来源：ACTION_BATTERY_CHANGED 的 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（来源：BatteryManager 循环计数属性，API 34+）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "Android 14+ 但系统未提供循环计数，/sys/class/power_supplycycle_count 可读",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "电池循环次数：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（来源：/sys/class/power_supply/",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "HDR：不可用（需要 Android 7.0/API 24 及以上）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "HDR：系统未报告（Display.getHdrCapabilities 返回 null）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "HDR 支持：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "无（系统未报告 HDR 类型）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "；最大亮度 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "HDR：不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "CAMERA 权限：已授予",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "CAMERA 权限：未授予（若 AndroidManifest 未声明该权限则无法申请；部分机型仍可读取公开元数据，部分会拒绝）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "朝向未知",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜像素阵列 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜有效阵列 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜物理尺寸 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜焦距 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜光圈 [",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜闪光灯：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "有",
+  "files": [
+   "DeviceTools.java",
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "｜传感器方向 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "｜硬件级别 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（约 ",
+  "files": [
+   "DeviceTools.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "LIMITED（受限）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "FULL（完整）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "LEGACY（旧版兼容）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "LEVEL_3（扩展）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "EXTERNAL（外置）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "未知（level=",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "不可用（",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "属性读取失败",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "不可用（属性未设置）",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "（推测：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "）：总计 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "，可用 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "，已用 ",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "：不可用（读取失败：",
+  "files": [
+   "DeviceTools.java"
+  ]
+ },
+ {
+  "s": "offset 错误 / profile 不匹配",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "符号缺失",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "SELinux 拒绝",
+  "files": [
+   "DiagEngine.java",
+   "GpuClockPolicy.java"
+  ]
+ },
+ {
+  "s": "补丁已修（漏洞链不适用）",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "权限不足",
+  "files": [
+   "DiagEngine.java",
+   "GpuClockPolicy.java"
+  ]
+ },
+ {
+  "s": "驱动 / 内核不匹配",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "挂载失败",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "补丁 / 版本冲突",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "厂商节点拒绝 / 节点不允许访问",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "规则库未命中",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "内置 profile 与当前内核不完全一致。GhostLock 只执行精确匹配，不要手改 offset 强行注入。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "目标内核缺少引擎依赖的符号或导出方式不同，通常说明 profile/内核不匹配。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "SELinux 拒绝了某一步；先确认拒绝域与权限，不要直接关闭 SELinux。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "该漏洞可能已被内核补丁修复，继续尝试同一路径的价值很低。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "当前通道权限不足；切换到已授权的 Root/Shizuku 通道后再试。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "内核版本、驱动或模块签名不匹配；核对完整内核 release 与模块 vermagic。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "挂载失败；检查挂载点、只读文件系统、模块依赖与 SELinux 上下文。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "补丁级别或版本与方案假设冲突；不要套用邻近版本的参数。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "厂商内核节点/驱动拒绝了这次访问；可能是该机型 OEM 节点限制或接口已变更，先只读核对该节点与调用进程，不要靠放宽全局权限硬闯。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "规则库没有命中这段日志；保留完整日志和失败阶段，可查看本机历史或导出诊断摘要。",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "只读核对完整内核 release|重启后再触发一次并保存日志|改用 Shizuku/ADB 降级通道",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "只读查看 kallsyms 是否含所需符号|核对 profile 版本区间|不要逐个 offset 盲试",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "查看完整 avc 拒绝上下文|核对引擎要求的域/权限|换已验证的 profile 或通道",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "确认安全补丁日期|停止重复注入|改用不依赖该漏洞的通道",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "确认当前 uid|检查 Shizuku/Root 授权|重试一次或走工具箱降级",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "核对 uname -r 与模块 vermagic|只使用精确匹配 profile|换用已支持的通道",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "核对挂载点是否只读|查看模块依赖与脚本|确认 SELinux 上下文",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "核对补丁级别与版本的组合|不要套用邻近版本参数|考虑回报兼容性问题",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "只读核对被拒节点路径与调用进程|确认该机型/内核是否允许该接口|换用官方支持的接口或回滚本应用改动|单次复测并保存日志",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "粘贴完整日志并标注失败阶段|查看本机成功/失败记忆|导出脱敏诊断包",
+  "files": [
+   "DiagEngine.java"
+  ]
+ },
+ {
+  "s": "非官方签名，已禁用诊断页",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "本地诊断",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "规则匹配完全在 APK 内完成：正则 + 关键词优先级 + 特征哈希；本地诊断不联网、不调用 API。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "粘贴内容只在内存中分析，不保存。可选 AI 复核默认关闭，需预览确认后才联网。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "规则库与设备",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "正在加载内置规则…",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "粘贴日志分析",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "建议包含 avc denied、errno、Unknown symbol、module verification、ksud/挂载失败等完整行。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "粘贴 dmesg / logcat / SELinux / 引擎输出…",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "分析文本",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "最近向导日志",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "分析结果",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "还没有分析。粘贴日志后点“分析文本”，或载入最近一次向导日志。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "安全自愈（白名单 + 快照回滚）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "只执行本应用已有、可回滚、有快照的动作；不是内核修复。点击后先列出将执行项并要求确认，",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "确认后才会执行，失败/跳过逐项报告，不会说成成功。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "先做一次本地分析，才会给出对应的安全动作或“无安全自动修复”。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "查看并执行安全恢复（走快照/回滚）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "导出脱敏诊断包",
+  "files": [
+   "DiagnosticActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "导出复用现有 DiagnosticPack.build + share：只含脱敏摘要与有限日志，不含本次粘贴的日志原文；",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "仍建议分享前人工复核。AI 增强保持默认关闭，发送前预览脱敏摘要，失败回退本地诊断。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "本机成功/失败记忆",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "只保存哈希后的设备键、引擎、profile 和计数；不保存日志、序列号或账号。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "清空本机记忆",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "候选 profile（只读）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "正在排序…",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 候选 profile 建议（先预览）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 只能根据本地候选给出核对顺序和所需证据；不生成 offset，不把相近候选标成可执行。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "默认关闭，发送前会展示脱敏摘要并需手动确认。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 深度分析（可选，默认关闭）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "仅当你自行配置 OpenAI 兼容接口并开启后可用；只用于复核本地诊断结果，不替代本地规则。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "每次发送前会展示将要发送的脱敏摘要与日志摘录，必须手动确认。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强默认关闭；本地诊断无需联网。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 深度分析（先预览）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强设置",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "边界：本页只给匹配建议，不代表内核可利用，也不会执行注入。AI 结果仅供复核参考，",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "模型可能出错或产生费用；本地匹配结果是主依据。真实执行仍走“一键向导”的精确匹配与二次确认。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "规则库加载失败：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n请重新安装官方 APK；此页不会联网下载规则。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "规则数：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "（跳过无效规则 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " 条）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n分类：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n内核：",
+  "files": [
+   "DiagnosticActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "\n设备键：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "无法读取内置 profile 索引。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "当前内核：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "无法解析",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "没有可比较的内置 profile。\n",
+  "files": [
+   "DiagnosticActivity.java",
+   "EngineWizardActivity.java"
+  ]
+ },
+ {
+  "s": "说明：",
+  "files": [
+   "DiagnosticActivity.java",
+   "MainActivity.java",
+   "PersistDryRun.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "规则库尚未加载",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "还没有向导日志；先执行一次一键向导",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "请先粘贴日志",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "正在本地匹配 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " 条规则…",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "请先做一次本地分析",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "确认执行安全恢复？",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "确认执行",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "正在执行安全恢复（仅本应用快照/回滚）…\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "不会执行任意 shell；每项结果完成后逐项展示。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "安全恢复有失败项，请逐项核对",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "安全恢复已执行，结果逐项列出",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "没有执行可用的安全动作",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "正在生成脱敏诊断包…",
+  "files": [
+   "DiagnosticActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "诊断包生成失败",
+  "files": [
+   "DiagnosticActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "无法打开分享面板",
+  "files": [
+   "DiagnosticActivity.java",
+   "MainActivity.java"
+  ]
+ },
+ {
+  "s": "本地诊断页导出（不含本次粘贴日志原文）\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "定位：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "命中：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " 条规则\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "尚未在本地诊断页分析日志。\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "安全自愈结论：",
+  "files": [
+   "DiagnosticActivity.java",
+   "SelfHealPlan.java"
+  ]
+ },
+ {
+  "s": "当前可执行安全动作：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "无\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "安全自愈：尚未分析。\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强：",
+  "files": [
+   "DiagnosticActivity.java",
+   "SessionActivity.java"
+  ]
+ },
+ {
+  "s": "已开启（发送前仍需预览确认）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "默认关闭",
+  "files": [
+   "DiagnosticActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "说明：诊断包由 DiagnosticPack 生成，仍可能含有限日志与设备指纹，分享前请人工复核。\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "没有分析结果。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " 条规则　特征哈希：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n原因分布：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n建议：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n下一步：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n命中规则：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "（优先级 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "，分数 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "，正则",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "，关键词",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n提示：多条规则同时命中时，按分数取主因；关键仍要结合失败阶段人工判断。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强已开启：只在预览确认后发送；失败时保留本地诊断结果。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 设置",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强未开启",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强默认关闭，所有本地诊断无需联网。\n\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "开启后仍需在每次发送前预览将要发送的脱敏内容并手动确认；",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "接口由你自己填写，不经过官方服务器。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "请先粘贴日志并做一次本地分析",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "请先点“分析文本”对当前日志做本地诊断，再发起 AI 复核",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 接口地址无效",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n请到 AI 设置里修改 Base URL。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "未配置模型",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "请到 AI 设置里填写模型名（多个用英文逗号分隔）。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "未配置 API Key",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "当前接口不是本机回环地址，但还没有 API Key。\n\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "未配置时不会发送任何数据，本地诊断结果保留；请到 AI 设置填写 Key 或改成本机接口。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "接口：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "模型（按顺序回退）：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "输入约 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " tokens；输出上限 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "费用上限估算：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "（按你填写的单价/百万 token；仅为本地估算）\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "未填写单价：不估算费用。\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "另会发送固定系统提示（只要求复核本地诊断、不提供利用代码，不含你的设备数据）。\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n以下是将要发送的全部用户数据（本地自动脱敏，不保证无遗漏，请人工复核）：\n\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "发送给 AI 前确认",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "发送本次",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 增强默认关闭。开启后仍需每次预览确认；本功能只发送设备摘要与本地候选 profile，",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "不发送日志，也不会执行任何 profile。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "本地候选 profile 尚未就绪",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "未配置时不会发送任何数据，本地候选列表保留；请到 AI 设置填写 Key 或改成本机接口。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "系统提示：只要求对本地候选做只读核对建议，不生成利用代码/offset，不含你的设备数据。\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n以下是将要发送的全部用户数据（不包含日志；仍建议人工复核）：\n\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "发送给 AI 前确认（候选 profile）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "【设备摘要】\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n【本地候选 profile（只读匹配，不构成支持保证）】\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "当前内核解析：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": ". [分数 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "本地说明：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "约束：只有完整 release 的精确匹配才可能在本地执行；相近候选只能用于人工核对。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "请给出还需要核对什么证据，不要编造 offset/符号/支持状态。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n【本地规则诊断】\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "原因分布：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "下一步：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "命中规则：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n【日志摘录（已本地脱敏；",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "仅末尾 3600 字符",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "全文",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 处理中…（可返回页面，结果只在内存中显示）",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "正在请求 ",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 候选建议",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 复核",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": " · 仅供参考】\n\n",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "完成；本地结果是主依据，模型可能出错。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "未完成：",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "\n\n本地诊断结果仍保留，可继续使用。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "AI 不可用，已回退本地诊断；可稍后重试。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "清空本机成功/失败记忆？",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "只删除本机的引擎/profile 成功失败计数和最近向导日志；不会卸载模块、不会改变 Root 状态，也不会恢复。",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "清空",
+  "files": [
+   "DiagnosticActivity.java",
+   "GlassSheet.java",
+   "MainActivity.java",
+   "ToolboxActivity.java"
+  ]
+ },
+ {
+  "s": "本机记忆已清空",
+  "files": [
+   "DiagnosticActivity.java"
+  ]
+ },
+ {
+  "s": "复制诊断失败",
+  "files": [
+   "DiagnosticClipboard.java"
+  ]
+ },
+ {
+  "s": "已复制脱敏诊断",
+  "files": [
+   "DiagnosticClipboard.java"
+  ]
+ },
+ {
+  "s": "无法创建诊断目录",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "提权tools 脱敏诊断包\n生成时间：",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "\n内容：设备摘要、Root/SELinux 状态、最近日志、执行前快照、dmesg/模块摘要（如可用）、",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "通道热备与启动守卫状态、GPU 频率采样（来源节点/最近成功/失败原因）、",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "本地自动化状态（规则/基线/脱敏失败建议）、",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "会话伪装/反检测摘要（仅隔离命名空间/内存属性/看门狗与前后分，无原始属性值）、",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "触发任务摘要、最近一次向导日志（含失败时的本地规则诊断）。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "能力包执行/回滚报告（capability-report.txt）：仅最近 20 次，已脱敏，",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "不含 hosts 原始字节、属性/调度原值或令牌。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "持久化路线摘要（persist.txt）：仅最近一次 Dry-Run 的脱敏结论，不含 boot_id；本版没有持久化执行器。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "常见 serial/IMEI/Android ID/MAC/IP 已自动替换；设备指纹可能仍在 device.txt 中，分享前请复核。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "AI 增强默认关闭；当前 enabled=",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "。诊断包不包含 API Key 或调用原文。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "尚无已抓取日志。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "日志读取失败。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "本次未获取到 dmesg（可能需要 Root/受限）。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "未读取到模块列表。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "模块列表读取失败。\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "最近一次探测记录（读取自本机偏好，不在此重新探测；可能已过期）\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "当前主通道：",
+  "files": [
+   "DiagnosticPack.java",
+   "PhoenixActivity.java"
+  ]
+ },
+ {
+  "s": "；可用性失败=",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "；命令失败=",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "切换事件（最近）：\n",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "通道状态读取失败：",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "启动守卫状态读取失败：",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "\n\n最近结果：",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "尚无",
+  "files": [
+   "DiagnosticPack.java",
+   "GpuClockSampler.java"
+  ]
+ },
+ {
+  "s": "触发任务状态读取失败：",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "提权tools 脱敏诊断包",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "分享诊断包",
+  "files": [
+   "DiagnosticPack.java"
+  ]
+ },
+ {
+  "s": "提权tools 本机诊断摘要（不联网、不含 API Key / token）",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "生成时间：",
+  "files": [
+   "DiagnosticsSummary.java",
+   "QuickCenterActivity.java"
+  ]
+ },
+ {
+  "s": "应用版本：",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "应用版本：读取失败",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ },
+ {
+  "s": "【设备】",
+  "files": [
+   "DiagnosticsSummary.java"
+  ]
+ }
+]

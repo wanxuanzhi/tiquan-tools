@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="engaged" value="false" />
+    <int name="threshold_c" value="75" />
+    <string name="last_result">已关闭本地自动化</string>
+    <long name="boot_id" value="1797587480654" />
+    <boolean name="rule_thermal" value="false" />
+    <string name="last_target"></string>
+    <boolean name="rule_game" value="false" />
+    <string name="game_packages"></string>
+    <boolean name="enabled" value="false" />
+</map>
