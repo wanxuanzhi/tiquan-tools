@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "local.fail.rollback",
+  "name": "失败回滚测试",
+  "version": "1.0",
+  "description": "测试：先写调试属性，再写非法调度值触发失败，用于验证自动回滚。不要长期启用。",
+  "minSdk": 24,
+  "maxSdk": 1000,
+  "actions": [
+    {"type": "prop.set", "key": "debug.dsh.selftest", "value": "1"},
+    {"type": "scheduler.set", "path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor", "value": "zzzz"}
+  ]
+}

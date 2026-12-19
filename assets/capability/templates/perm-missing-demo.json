@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "local.perm.fail",
+  "name": "权限条目缺失测试",
+  "version": "1.0",
+  "description": "测试：目标应用未声明 CAMERA 权限，预检应失败并提示权限条目不存在；不修改任何系统状态。",
+  "minSdk": 24,
+  "maxSdk": 1000,
+  "actions": [
+    {"type": "authorize.package", "package": "com.dsh.perf.root", "permission": "android.permission.CAMERA"}
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "id": "dirtyfrag-lkm",
+  "version": 1,
+  "title": {
+    "zh": "DirtyFrag + KernelSU LKM（冷启动候选，未验证）",
+    "en": "DirtyFrag + KernelSU LKM (cold-boot candidate, unverified)"
+  },
+  "summary": "候选的冷启动持久化路线：假设重启后重新触发 DirtyFrag 并 late-load KernelSU LKM。本仓库没有该实现，也没有可验证的冷启动载体；仅作模板/契约，未真机验证。",
+  "scope": "COLD_BOOT",
+  "carrier": "KERNEL_MODULE",
+  "evidenceLevel": "BLOCKED",
+  "risk": "HIGH",
+  "requiresRoot": true,
+  "requiresReboot": true,
+  "kernel": {
+    "release": "6.1.*",
+    "kmi": "ANY",
+    "patch": "UNPATCHED",
+    "soc": "ANY",
+    "bl": "ANY",
+    "gki": "ANY"
+  },
+  "sources": [
+    {
+      "repo": "DirtyFrag-Android-Root-Jailbreak",
+      "ref": "UNVERIFIED",
+      "sha256": "",
+      "license": "UNKNOWN"
+    }
+  ],
+  "preconditions": [
+    {
+      "type": "CHANNEL_AVAILABLE",
+      "arg": "ROOT",
+      "detail": "需要已有一个可用的 Root 通道来装载 LKM；没有通道时不能继续。"
+    },
+    {
+      "type": "BOOT_GUARD_STATE",
+      "arg": "CLEAN",
+      "detail": "Boot Guard 提示安全模式时禁止尝试，避免反复 bootloop。"
+    },
+    {
+      "type": "BOOT_ID_MATCH",
+      "arg": "ANY",
+      "detail": "记录本次 boot_id；重启后旧记录视为失效，不自动重放。"
+    },
+    {
+      "type": "USER_CONFIRM",
+      "arg": "REQUIRED",
+      "detail": "涉及内核漏洞，必须由用户逐次确认；Dry-Run 不代替确认。"
+    }
+  ],
+  "steps": [
+    {
+      "adapter": "CHANNEL_PROBE",
+      "label": "检查可用 Root 通道（只读探测）"
+    },
+    {
+      "adapter": "BOOT_STATE_READ",
+      "label": "读取 boot_id 与启动状态"
+    },
+    {
+      "adapter": "MODULE_LIST_READ",
+      "label": "读取 /data/adb/modules 列表"
+    },
+    {
+      "adapter": "MODULE_PROBE_READ",
+      "label": "读取目标模块的只读信息"
+    },
+    {
+      "adapter": "SELINUX_SNAPSHOT_READ",
+      "label": "记录 SELinux 基线"
+    },
+    {
+      "adapter": "CAPABILITY_APPLY",
+      "label": "按白名单能力装载 late-load LKM（本版未实现）",
+      "note": "本版没有执行器；这里只声明将调用的适配器。"
+    },
+    {
+      "adapter": "CURRENT_BOOT_VERIFY",
+      "label": "回读本次开机 Root 状态与证据"
+    }
+  ],
+  "snapshot": [
+    "boot_id",
+    "/data/adb/modules 目录列表",
+    "SELinux 状态与策略版本",
+    "已加载模块列表（只读）"
+  ],
+  "rollback": [
+    {
+      "adapter": "CAPABILITY_ROLLBACK",
+      "label": "卸载本次 late-load 的 KernelSU 模块（本版未实现）"
+    },
+    {
+      "adapter": "CURRENT_BOOT_VERIFY",
+      "label": "回读确认恢复到无 Root 状态"
+    }
+  ],
+  "monitor": [
+    "重启后检查 /data/adb/modules 与 late-load 状态是否仍然存在",
+    "启动失败时由 Boot Guard 记录并提示安全模式"
+  ],
+  "signature": {
+    "alg": "SHA256withECDSA",
+    "keyId": "p256-031af9cefa39c3e5",
+    "sig": "30440220522fccad06d32075009acd8e70ba1f8fc0ffdad03d61d8f7f0b24f648ef21f260220474960e23c9a89b8266acb68840f394da85d660db02599c4401d6829e458918f"
+  }
+}

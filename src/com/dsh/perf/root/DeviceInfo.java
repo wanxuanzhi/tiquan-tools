@@ -2,6 +2,8 @@ package com.dsh.perf.root;
 
 import android.content.Context;
 import android.os.Build;
+import android.system.Os;
+import android.system.OsConstants;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -13,10 +15,12 @@ final class DeviceInfo {
     final String androidVersion, sdk, securityPatch, kernel, abis;
     final String soc, selinux, bootLocked, verifiedBoot;
     final String fingerprint;
+    final String pageSize, display;
 
     private DeviceInfo(String model, String brand, String device, String product, String hardware,
                        String androidVersion, String sdk, String securityPatch, String kernel, String abis,
-                       String soc, String selinux, String bootLocked, String verifiedBoot, String fingerprint) {
+                       String soc, String selinux, String bootLocked, String verifiedBoot, String fingerprint,
+                       String pageSize, String display) {
         this.model = model;
         this.brand = brand;
         this.device = device;
@@ -32,6 +36,8 @@ final class DeviceInfo {
         this.bootLocked = bootLocked;
         this.verifiedBoot = verifiedBoot;
         this.fingerprint = fingerprint;
+        this.pageSize = pageSize;
+        this.display = display;
     }
 
     static DeviceInfo collect(Context c) {
@@ -62,11 +68,16 @@ final class DeviceInfo {
             }
             abis = sb.toString();
         }
+        String page = "";
+        try {
+            page = String.valueOf(Os.sysconf(OsConstants._SC_PAGESIZE));
+        } catch (Throwable ignored) {}
+        if (page.length() == 0 || "0".equals(page) || "-1".equals(page)) page = "未知";
         return new DeviceInfo(
                 nz(Build.MODEL), nz(Build.BRAND), nz(Build.DEVICE), nz(Build.PRODUCT),
                 nz(Build.HARDWARE), nz(Build.VERSION.RELEASE), String.valueOf(Build.VERSION.SDK_INT),
                 nz(Build.VERSION.SECURITY_PATCH), nz(kernel), abis, nz(soc), nz(sel),
-                nz(locked), nz(boot), nz(Build.FINGERPRINT));
+                nz(locked), nz(boot), nz(Build.FINGERPRINT), page, nz(Build.DISPLAY));
     }
 
     private static String nz(String s) {
@@ -98,6 +109,7 @@ final class DeviceInfo {
                 + "安全补丁：" + (securityPatch.length() == 0 ? "未知" : securityPatch) + "\n"
                 + "内核：" + kernel + "\n"
                 + "SoC：" + soc + "　ABI：" + abis + "\n"
+                + "页大小：" + pageSize + " B　构建显示：" + display + "\n"
                 + "SELinux：" + selinux + "\n"
                 + "Bootloader：" + lockedText()
                 + (verifiedBoot.length() > 0 ? "（verifiedboot=" + verifiedBoot + "）" : "") + "\n"

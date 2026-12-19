@@ -1,2 +1,24 @@
+# 构建产物
 out/
+gen/
 *.apk
+*.aab
+
+# 构建工具与缓存
+r8.jar
+build.log
+*.log
+
+# QA 报告与截图（不随源码分发）
+reports/
+monitor-later.png
+
+# 签名密钥（绝不入库）
+dsh.keystore
+*.keystore
+*.jks
+*.p12
+
+# 系统
+.DS_Store
+Thumbs.db

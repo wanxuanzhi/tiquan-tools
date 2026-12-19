@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "local.debug.marker",
+  "name": "调试标记示例",
+  "version": "1.0.0",
+  "description": "设置一个仅供调试的声明式属性，用于验证本地能力包解析，不执行脚本或 shell。",
+  "minSdk": 24,
+  "maxSdk": 1000,
+  "actions": [
+    {
+      "type": "prop.set",
+      "key": "debug.dsh.capability.marker",
+      "value": "on"
+    }
+  ]
+}

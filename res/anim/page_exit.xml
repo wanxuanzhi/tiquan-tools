@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 页面退场：淡出 + 极轻微上移，200ms 加速曲线，不做夸张缩放。 -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/accelerate_cubic">
+    <alpha
+        android:duration="200"
+        android:fromAlpha="1.0"
+        android:toAlpha="0.0" />
+    <translate
+        android:duration="200"
+        android:fromYDelta="0"
+        android:toYDelta="-2%p" />
+</set>

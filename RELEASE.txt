@@ -1,0 +1,26 @@
+提权tools 0.35.2 发布清单
+生成时间(UTC): 2026-12-19 11:55:49
+包名: com.dsh.perf.root
+versionCode: 60
+APK SHA-256: c12eda98640fd27d3a5c9340231f3e00dfb0ecb41b80744f5b6b723dc34ce334
+未签名 APK SHA-256: 7c91f048c43c4ace836200dd45a33a0ff5c1649bcb8608c9a973a68afa5c25c4
+APK 大小: 2377712 bytes
+源码 git HEAD: 93a13b424cf049fb5f92129db42b3427b0559ab4
+工作区 dirty: yes（本轮全部改动未提交）
+构建日志: build.log（sh build.sh 退出码 0）
+静态 QA: 见 reports/qa-static-0.35.2.md（本轮最终静态 QA）
+签名证书 SHA-256: c5b6f8c22d70a8578a631722466c63b64a70c86f55e55bc367bc56bc54ae8301
+仓库地址: https://github.com/placeholder/root-tools（占位地址，唯一代码来源是 AboutActivity.REPO_URL；正式发布前替换并同步 README/SECURITY/RELEASE）
+官方发布渠道: 尚未上线；上述占位 URL 不是已发布的官方仓库
+
+0.35.2 本轮交付:
+- 引擎中心顶部新增“实验性能力（极客模式）”总闸（默认关闭）；开启需 GlassSheet 风险确认 + 滑动确认；关闭/一键全部停用并清理还原会调用 SessionSpoofManager.restoreAll 结束私有挂载/隐藏 helper 并恢复临时属性，失败保留状态供重试。
+- 4 张会话伪装卡（overlay_session / prop_spoof / selinux_session / anti_detect）：状态文案区分为 未启用·实验 / 已启用·实验 / 只读·检查；每卡开关 + 毛玻璃详情抽屉（作用域、前置条件、动作、快照/回滚、当前会话状态、启用/停用清理/打开完整会话面板）；无 Root/无载体/未匹配 profile 置灰并显示原因。
+- 总闸未开时点击启用弹可点击毛玻璃 Snackbar“前往启用”，先完成总闸滑动确认，再继续该项的启用滑动确认；不直接写入。
+- 控制台首页与引擎页显示“实验已开 x/4”角标，点按直达引擎中心总闸；引擎中心与设置页搜索支持 OverlayFS / 属性伪装 / 反检测 / SELinux / 实验 关键词直达对应总闸或卡片抽屉；启用/停用带触感反馈。
+- 复用 v0.30.1 SessionSpoofManager：写入前快照/保存旧值、写后回读校验、失败自动回滚、停用/退出/超时恢复；SELinux 仍只做 ksud sepolicy check 语法检查，不 apply 全局策略；不承诺冷启动持久化；不改本应用自身权限。
+- 新增纯 JVM test/experimental/run.sh（87 项，已接入 build.sh）；静态 QA 全绿；真机冒烟记录见 reports/qa-static-0.35.2.md 同目录验证说明。
+
+明确未做/高风险未真机验证:
+- bootloop/early boot、重启后挂载残留、其它进程 namespace 观测、真实 AppOps 破坏性分支：仍只用后台隔离/JVM 覆盖，真机不触发。
+- 持久化执行器仍无冷启动载体，执行与一键撤销保持置灰 Dry-Run；SELinux 仍只检查不 apply。

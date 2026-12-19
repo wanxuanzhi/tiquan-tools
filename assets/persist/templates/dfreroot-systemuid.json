@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "id": "dfreroot-systemuid",
+  "version": 1,
+  "title": {
+    "zh": "DFReroot system-UID 持久化（候选，未验证）",
+    "en": "DFReroot system-UID persistence (candidate, unverified)"
+  },
+  "summary": "候选的系统 UID / packages.xml 路线：假设通过系统 UID 应用在冷启动时获得持久 Root。本仓库没有 DFReroot 或 packages.xml 写入实现，也没有真实冷启动载体；仅作模板/契约，未真机验证。",
+  "scope": "COLD_BOOT",
+  "carrier": "SYSTEM_UID_APP",
+  "evidenceLevel": "BLOCKED",
+  "risk": "CRITICAL",
+  "requiresRoot": true,
+  "requiresReboot": true,
+  "kernel": {
+    "release": "ANY",
+    "kmi": "ANY",
+    "patch": "ANY",
+    "soc": "ANY",
+    "bl": "ANY",
+    "gki": "ANY"
+  },
+  "sources": [
+    {
+      "repo": "DFReroot",
+      "ref": "UNVERIFIED",
+      "sha256": "",
+      "license": "UNKNOWN"
+    }
+  ],
+  "preconditions": [
+    {
+      "type": "CHANNEL_AVAILABLE",
+      "arg": "ROOTD",
+      "detail": "该路线假设开机后有 rootd 可调起，但本机 rootd 没有开机自启。"
+    },
+    {
+      "type": "FILE_EXISTS",
+      "arg": "/data/system/packages.xml",
+      "detail": "需要系统 UID 的 packages.xml（只读存在性检查，不修改）。"
+    },
+    {
+      "type": "BOOT_GUARD_STATE",
+      "arg": "CLEAN",
+      "detail": "Boot Guard 提示安全模式时禁止尝试。"
+    },
+    {
+      "type": "USER_CONFIRM",
+      "arg": "REQUIRED",
+      "detail": "涉及系统 UID 与 packages.xml，风险极高，必须由用户逐次确认。"
+    }
+  ],
+  "steps": [
+    {
+      "adapter": "CHANNEL_PROBE",
+      "label": "检查可用 Root 通道（只读探测）"
+    },
+    {
+      "adapter": "BOOT_STATE_READ",
+      "label": "读取 boot_id 与启动状态"
+    },
+    {
+      "adapter": "MODULE_LIST_READ",
+      "label": "读取 /data/adb/modules 列表"
+    },
+    {
+      "adapter": "SELINUX_SNAPSHOT_READ",
+      "label": "记录 SELinux 基线"
+    },
+    {
+      "adapter": "CAPABILITY_APPLY",
+      "label": "按白名单能力写入系统 UID 路线（本版未实现）",
+      "note": "packages.xml 仍在敏感路径清单中，本版没有写入器。"
+    },
+    {
+      "adapter": "CURRENT_BOOT_VERIFY",
+      "label": "回读本次开机 Root 状态与证据"
+    }
+  ],
+  "snapshot": [
+    "boot_id",
+    "/data/adb/modules 目录列表",
+    "SELinux 状态与策略版本",
+    "/data/system/packages.xml 只读摘要（若可读）"
+  ],
+  "rollback": [
+    {
+      "adapter": "CAPABILITY_ROLLBACK",
+      "label": "移除系统 UID 相关设置（本版未实现）"
+    },
+    {
+      "adapter": "CURRENT_BOOT_VERIFY",
+      "label": "重启后回读确认恢复到无 Root 状态"
+    }
+  ],
+  "monitor": [
+    "重启后检查系统 UID 设置与 Root 状态是否仍然存在",
+    "启动失败时由 Boot Guard 记录并提示安全模式"
+  ],
+  "signature": {
+    "alg": "SHA256withECDSA",
+    "keyId": "p256-031af9cefa39c3e5",
+    "sig": "3045022100f6055867ccbf9acc01f045e00822616d0f8fd943825571bb0a2713aa2938bc4f02200c19acd7813a30cf0068b372eedb2486a4eedea2b23c562e18fc523995761558"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "local.cpu.governor",
+  "name": "CPU0 调速器示例",
+  "version": "1.0.0",
+  "description": "将 CPU0 的 scaling_governor 设为 schedutil；需要设备存在该节点，执行失败会回滚。",
+  "minSdk": 24,
+  "maxSdk": 1000,
+  "actions": [
+    {
+      "type": "scheduler.set",
+      "path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor",
+      "value": "schedutil"
+    }
+  ]
+}

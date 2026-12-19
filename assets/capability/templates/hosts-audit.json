@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "local.hosts.audit",
+  "name": "hosts 挂载示例",
+  "version": "1.0.0",
+  "description": "声明一条 hosts 注入（127.0.0.1 → ads.example.com）。本版会先读取原 hosts、生成 /data/adb/capability/local.hosts.audit/hosts 并 mount --bind 到 /system/etc/hosts；需 Root、二次滑动确认、写前快照，回滚时仅在挂载源仍属于本包时 umount。仅在本次开机有效，默认不安全用于生产；来源不明不要启用。",
+  "minSdk": 24,
+  "maxSdk": 1000,
+  "actions": [
+    {
+      "type": "hosts.add",
+      "ip": "127.0.0.1",
+      "host": "ads.example.com"
+    }
+  ]
+}

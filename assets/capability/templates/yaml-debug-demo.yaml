@@ -1,0 +1,12 @@
+# v0.34 能力包 YAML 演示（与 JSON 同等严格校验）
+format: 1
+id: local.yaml.demo
+name: YAML 调试标记演示
+version: "1.0"
+description: "演示 YAML 清单：仅设置一个 debug 属性，重启后恢复。"
+minSdk: 24
+maxSdk: 1000
+actions:
+  - type: prop.set
+    key: debug.dsh.yamltest
+    value: "1"

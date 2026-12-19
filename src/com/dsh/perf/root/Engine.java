@@ -42,8 +42,8 @@ final class Engine {
         sb.append("\n下一步：\n");
         sb.append("1. 到「方案」页在线检索本机代号/内核关键词，核对项目的 uname -r 白名单与构建号；\n");
         sb.append("2. 只打开来源明确、有校验值的公开项目；不要直接运行来源不明的二进制；\n");
-        sb.append("3. 任何提权前先备份并确认设备归属与授权，遵守《临时 Root 风险告知与专项授权书》。\n");
-        sb.append("\n说明：离线规则不联网，不掌握最新机型支持情况，也不自动下载/执行方案。");
+        sb.append("3. 任何提权前先备份并确认设备归属与授权；临时 Root 与热启动模块仅在当前开机有效，冷重启会失效。\n");
+        sb.append("\n说明：离线规则不联网，不掌握最新机型支持情况；方案索引与临时 Root 引擎按你的点击执行，风险自担。");
         return sb.toString();
     }
 
@@ -51,6 +51,8 @@ final class Engine {
                                  List<RootBridge.ModuleInfo> modules, String baseUrl, String modelsCsv,
                                  String apiKey, String question) {
         String base = baseUrl == null ? "" : baseUrl.trim();
+        String policyError = UrlPolicy.checkBase(base);
+        if (policyError != null) return "模型接口地址无效：" + policyError;
         while (base.endsWith("/")) base = base.substring(0, base.length() - 1);
         if (base.length() == 0) return "请先填写模型接口地址（Base URL）。";
         String endpoint = base.endsWith("/chat/completions") ? base : base + "/chat/completions";
@@ -102,8 +104,11 @@ final class Engine {
 
                 Net.Resp r = Net.request("POST", endpoint, req.toString(), apiKey, "application/json", 65000);
                 if (!r.ok()) {
-                    lastErr.append(model).append(": HTTP ").append(r.code).append(" ")
-                            .append(shorten(r.body, 160)).append("；");
+                    String detail = r.error.length() > 0 ? r.error : errorDetail(r.body);
+                    lastErr.append(model).append(": ");
+                    if (r.code == -1) lastErr.append(detail);
+                    else lastErr.append("HTTP ").append(r.code).append(" ").append(detail);
+                    lastErr.append("；");
                     continue;
                 }
                 JSONObject o = new JSONObject(r.body);
@@ -127,12 +132,30 @@ final class Engine {
                 }
                 return "【联网模型诊断 · " + model + "】\n\n" + content.trim();
             } catch (Exception e) {
+                String message = e.getMessage();
                 lastErr.append(model).append(": ").append(e.getClass().getSimpleName()).append(" ")
-                        .append(shorten(e.getMessage(), 120)).append("；");
+                        .append(message == null ? "" : shorten(message, 120)).append("；");
             }
         }
         if (!tried) return "请填写至少一个模型名（多个用英文逗号分隔）。";
         return "联网诊断失败：" + lastErr;
+    }
+
+    private static String errorDetail(String body) {
+        if (body == null || body.trim().length() == 0) return "无响应内容";
+        try {
+            JSONObject o = new JSONObject(body);
+            Object err = o.opt("error");
+            if (err instanceof JSONObject) {
+                String m = ((JSONObject) err).optString("message", "");
+                if (m.length() > 0) return shorten(m, 180);
+            } else if (err instanceof String && ((String) err).length() > 0) {
+                return shorten((String) err, 180);
+            }
+            String m = o.optString("message", "");
+            if (m.length() > 0) return shorten(m, 180);
+        } catch (Exception ignored) {}
+        return shorten(body, 180);
     }
 
     private static String shorten(String s, int n) {

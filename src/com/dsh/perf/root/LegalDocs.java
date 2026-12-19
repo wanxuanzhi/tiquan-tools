@@ -9,26 +9,16 @@ import java.nio.charset.StandardCharsets;
 
 /** 协议文件（assets/legal）的读取、哈希与版本。 */
 final class LegalDocs {
-    static final String TERMS_VERSION = "0.1-draft";
+    static final String TERMS_VERSION = "0.3.3";
 
     static final String[] FILES = {
-            "01-terms.md",
-            "02-root-risk.md",
-            "03-owner-auth.md",
-            "04-permissions.md",
-            "05-privacy.md",
-            "06-third-party.md",
-            "07-automation.md"
+            "01-device-auth.md",
+            "02-risk.md"
     };
 
     static final String[] TITLES = {
-            "用户服务总协议",
-            "临时 Root 风险告知与专项授权书",
-            "设备所有者授权确认书",
-            "设备权限与数据操作授权书",
-            "隐私与数据安全政策",
-            "第三方开源组件与漏洞方案声明",
-            "自动化诊断与人工接管同意书"
+            "设备授权声明（简版）",
+            "风险自担声明（简版）"
     };
 
     private LegalDocs() {}
@@ -55,7 +45,7 @@ final class LegalDocs {
         }
     }
 
-    /** 7 份协议文件的整体哈希；文件被替换或改动后，已保存的同意自动失效。 */
+    /** 协议文件的整体哈希；文件被替换或改动后，已保存的同意自动失效。 */
     static String hashDocs(Context c) {
         try {
             MessageDigest md = MessageDigest.getInstance("SHA-256");
