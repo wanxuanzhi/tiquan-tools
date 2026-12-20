@@ -10,7 +10,7 @@ const SITE_CONFIG = {
   version: "v0.35.2",
   releasedAt: "2026-12-19",
   apkSizeBytes: 2377712,
-  apkUrl: "https://pan.baidu.com/s/1HvOQ-E0haWZJDKeKLoJYkg",
+  apkUrl: "https://pan.baidu.com/s/1ZhY_J7UazUq-S0V5SYsl3Q?pwd=893n",
 
   // 下载后用于核对；取 out/root.apk 的 sha256sum。
   sha256: "a265c824ae344fbad87a603779e44e048f0611b4d0c0a27402cfa4c1dffc723b",
