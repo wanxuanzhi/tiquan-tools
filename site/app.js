@@ -10,10 +10,10 @@ const SITE_CONFIG = {
   version: "v0.35.2",
   releasedAt: "2026-12-19",
   apkSizeBytes: 2377712,
-  apkUrl: "https://github.com/wanxuanzhi/tiquan-tools/releases/download/v0.35.2/root.apk",
+  apkUrl: "https://pan.baidu.com/s/1HvOQ-E0haWZJDKeKLoJYkg",
 
   // 下载后用于核对；取 out/root.apk 的 sha256sum。
-  sha256: "d77ed6c0986640892adfc3efe529879888d0101d65303739ab16368d425f5bc1",
+  sha256: "a265c824ae344fbad87a603779e44e048f0611b4d0c0a27402cfa4c1dffc723b",
 
   packageName: "com.dsh.perf.root",
   minAndroid: "Android 7.0 (API 24)",
